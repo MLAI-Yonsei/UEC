@@ -1,0 +1,78 @@
+{
+  "verified_utc": "2026-11-28T13:10:24Z",
+  "status_at_publication": "code_verified_full_evaluation_running",
+  "tests": {
+    "root": 164,
+    "reference": 70,
+    "total": 234,
+    "failures": 0,
+    "skipped": 0
+  },
+  "evaluation_sources": {
+    "original_uec_tasks": 20,
+    "additional_tasks": [
+      "MedicalQARetrieval",
+      "NFCorpus",
+      "BIOSSES"
+    ],
+    "task_count": 23,
+    "official_shards": 556,
+    "role_rows": 1503729,
+    "mteb": "1.38.9",
+    "datasets": "2.21.0",
+    "native_mteb_parity_all_passed": true,
+    "source_manifest_sha256": "4084f2f73cc3d1846b76833776fab8ee602106ec5e21a547e58b6ee880475471",
+    "source_audit_manifest_sha256": "c6546b03d0fdcc3f8a5d92882a608e4c62801dcdbd754bba88314b231e4c7e25",
+    "official_evaluation_rows_preserved": true
+  },
+  "input_pools": {
+    "original_model_occurrences": 4511187,
+    "unique_model_rows": 2864276,
+    "pages": 355,
+    "mean_plus_variance_bytes": 37151569920,
+    "manifest_sha256": "48a172c499601f4b16f473c0fdc71ad78d0bddaab90ef914f4df8d518ad3e67d"
+  },
+  "numerical_source_hashes": {
+    "caia.py": "ddc81d148e6493ac262c0730135d9d4069677b62756325779351fc6b0189db3d",
+    "covariance_ops.py": "b5718f60224cdccf743de2e028525f1948198fcfdf7525816b4f75c5dbaf5c0c",
+    "tools/uec_bridge.py": "99e005b89774b30f30454bd824de2ffd9a93ec74da277e7aba938e0e8527c464",
+    "tools/suite_evaluation.py": "f12bf58b1a8c62c80067bd791d7757e89ff0cb180237d068b3f8a909ac67f81d",
+    "tools/suite_pools.py": "c815f0e4139f276d8119400c0280024caeea6b5acb77f7959178e74b2339a067",
+    "tools/run_uec_suite.py": "f36c592ab99bc35b1813af61442323da064b5b52e30c286c86f21e389ac658ce"
+  },
+  "gpu_validation": {
+    "all_three_models_mean_variance_passed": true,
+    "optional_gte_float32_compared_against_float64": true,
+    "reference_report": "precision_option_validation.json"
+  },
+  "source_seeds": {
+    "uec_fit_selection": 2025,
+    "mteb_evaluation": 42,
+    "caia_split": 42,
+    "frozen_teacher_probe": {
+      "qwen": 241241,
+      "harrier": 241301,
+      "gte": 241128
+    }
+  },
+  "scientific_scope": {
+    "encoder_weights_fixed": true,
+    "existing_gaussian_reused": true,
+    "existing_alignment_maps_reused": true,
+    "evaluation_data_used_for_alignment_fit": false,
+    "method": "frozen-teacher curvature approximation + CAIA SVD v3 + published UEC trace weights and score",
+    "temperature": 1.8,
+    "beta": 0.01,
+    "original_uec_la_posterior_equivalence_claimed": false,
+    "original_paper_scores_reproduced_claimed": false
+  },
+  "full_run": {
+    "pid": 3756111,
+    "phase_at_publication": "extract",
+    "source_snapshot": "/data1/claire/tmp/xuec-full-suite-20261128-v1/x_uec",
+    "gte_variance_dtype": "float32 with fixed per-chunk FP64 checks and full-chunk fallback",
+    "mean_dtype": "float64",
+    "full_evaluation_complete": false,
+    "status_file": "/data2/claire/UEC/runs/x_uec_suite_20261128/full/pipeline_status.json"
+  }
+}

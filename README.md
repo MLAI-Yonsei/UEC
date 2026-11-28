@@ -8,6 +8,7 @@
 - 기존 UEC와 연결하기: [연결 가이드](x_uec/docs/integration.md)
 - 목적함수와 SVD 갱신식: [수식 설명](x_uec/docs/math.md)
 - 전체 MS MARCO/SNLI 실행: [실험 결과](x_uec/docs/uec_main_results.md)
+- UEC와 동일한 평가 데이터 + 의료 3개: [전체 평가·입력 생성](x_uec/docs/full_evaluation.md)
 
 공개 데이터 다운로드부터 새 불확실성 피팅·정렬까지 실행하려면 [X-UEC 설치·실행 안내](x_uec/README.md)를 따르세요. 기존 실험 폴더는 필요하지 않습니다. 아래는 원래 UEC의 설치·평가 안내입니다.
 

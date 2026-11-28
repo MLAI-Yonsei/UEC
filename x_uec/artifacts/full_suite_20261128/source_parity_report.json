@@ -1,0 +1,5081 @@
+{
+  "schema_version": 1,
+  "mteb": "1.38.9",
+  "registry_sha256": "ff2ad7c961f22cc8e1fc6ad6044fc78f29005009dc6d4ad47e69becd86db5f75",
+  "implementation_sha256": "d9c60bd13658a615f37231507cad83f3cd5b7fc5e07896e84db7974f4eed224d",
+  "tasks": {
+    "SCIDOCS": {
+      "shards": [
+        {
+          "subset": "default",
+          "split": "test",
+          "role_counts": {
+            "corpus": 25657,
+            "queries": 1000
+          },
+          "sha256": "82f0b1a1d3a49529dbcabfdf1708e2f98d6d7d128898ba061d9cad59110e70a8"
+        }
+      ],
+      "checks": "native loaded source identity/order, exact text, role labels/support trials/pairs or qrels, native corpus_to_str, immutable hashes"
+    },
+    "LegalBenchCorporateLobbying": {
+      "shards": [
+        {
+          "subset": "default",
+          "split": "test",
+          "role_counts": {
+            "corpus": 319,
+            "queries": 340
+          },
+          "sha256": "db5dce22f09542fd9b9196b2e0104c41c10886250c0f2ef9a6392b385f33448c"
+        }
+      ],
+      "checks": "native loaded source identity/order, exact text, role labels/support trials/pairs or qrels, native corpus_to_str, immutable hashes"
+    },
+    "BelebeleRetrieval": {
+      "shards": [
+        {
+          "subset": "acm_Arab-acm_Arab",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "ecec9fb50fa0a720115481a751e9461ed65c2cde52fc0663f2d0ffbadc5e185d"
+        },
+        {
+          "subset": "acm_Arab-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "1a2fd8238a031f31cd56def6cebe28424fe8298a8a04c13e383b6b549fcfd786"
+        },
+        {
+          "subset": "eng_Latn-acm_Arab",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "d832a8c0d76acce3b7e9838442c05d25e532822e0e295ea522591bc727693f6b"
+        },
+        {
+          "subset": "afr_Latn-afr_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "5db218ba0019edb9f13fa1f8efbff12f2246ba942a25fa2af66c01184abc4fd2"
+        },
+        {
+          "subset": "afr_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "adb8534efc97172005715d2be8c58bd085eb84aaca7017d82cd575d5720db4a0"
+        },
+        {
+          "subset": "eng_Latn-afr_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "2615c0d577e33b79706903a6af03253b27a7f8849d54ae1b88065666d71b9924"
+        },
+        {
+          "subset": "als_Latn-als_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "fa55fff7aca7da78f7b02df49318b5b070c07a3ee0358f7971c9daed7807ee0a"
+        },
+        {
+          "subset": "als_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "25ee90f2f1c120611668d0b33e61b6e2ea36534b60fc5a1dc5e574a539400d5c"
+        },
+        {
+          "subset": "eng_Latn-als_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "b6299b026a6076559efb343345d230230e968d90c7f1d153719e9c82129ed029"
+        },
+        {
+          "subset": "amh_Ethi-amh_Ethi",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "bd11cb781fc1cbebfa7da4128b5712e6b9bad8e2086b08457de6517b549e2c78"
+        },
+        {
+          "subset": "amh_Ethi-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "9fe176d09eb607b2be35ce38501846479540aa352031911cf46bdadd69a91b49"
+        },
+        {
+          "subset": "eng_Latn-amh_Ethi",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "461733cde3392f7f83c746f78fbc33517dd0b0903525f8d2fbb5e4206b4ac712"
+        },
+        {
+          "subset": "apc_Arab-apc_Arab",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "3b64f2cbbb47a8fb9d9d1ce40019649e1162e524679c1abafff16d094334aa9d"
+        },
+        {
+          "subset": "apc_Arab-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "7164fa73a887c8e217c7ccb212ae666df8675510c1706df9f82a3b39eeb71f73"
+        },
+        {
+          "subset": "eng_Latn-apc_Arab",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "03dd81888319568ed9722db339dfec16b98d241c89420056c66a8955a460e7e5"
+        },
+        {
+          "subset": "arb_Arab-arb_Arab",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "a3aa4bcf2518d1a11768b4ab468f20f750c7b7e90c6f7d4abaf86b299e1d80af"
+        },
+        {
+          "subset": "arb_Arab-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "62d7f65d4cef99138962e6494232a50bffdd0e54c253a71f2dd9a42e67fa8d46"
+        },
+        {
+          "subset": "eng_Latn-arb_Arab",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "5b0821678d240425e8386cf61c8828a2e47e75c7a25b924fc34aae6fa6257612"
+        },
+        {
+          "subset": "arb_Latn-arb_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "8eb3d0256472fe51213ef7effdbdec68cee749cdf32ab17d45264d8c4e59f2f7"
+        },
+        {
+          "subset": "arb_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "ae2ac82b1e109b15a8920cd09683e854bd56ba153ba2061c31edc913ea39ff31"
+        },
+        {
+          "subset": "eng_Latn-arb_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "2ebb42330354af0870fc1ae90d14a191bf9ac1a23ab91a510a7e4c68b3281ebf"
+        },
+        {
+          "subset": "ars_Arab-ars_Arab",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "39235cdabc233c1b8175533b4dd51c33f58980cd3d7f4d652b5a4e6076feccf0"
+        },
+        {
+          "subset": "ars_Arab-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "67658b146aa98e10bf1a53c58722da3e7f7233894ee58b07a31ecef0cc26d2cd"
+        },
+        {
+          "subset": "eng_Latn-ars_Arab",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "ac34612b350f29529911b827becf8e572a36ee709aa2542f8ba96e1ff8e57e11"
+        },
+        {
+          "subset": "ary_Arab-ary_Arab",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 898
+          },
+          "sha256": "a24290ad3c83d03c67906ad040a06fc7a17969fc75949580c152a6877d9cb73b"
+        },
+        {
+          "subset": "ary_Arab-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "4bcfed473a0ea65d07e1120c554bd2cdb3debe6cc416bfeaf868b0a24ca93cf6"
+        },
+        {
+          "subset": "eng_Latn-ary_Arab",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 898
+          },
+          "sha256": "505049426d9ae463f1f63869ef15a0c6958aaa9dd88231aa2734b26bba7f765e"
+        },
+        {
+          "subset": "arz_Arab-arz_Arab",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "e381e0d0b14c2fdca00e2ede9af97583fc160febe42507e9f71f13f13e471bdf"
+        },
+        {
+          "subset": "arz_Arab-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "62b4d38c126ee5a74bc8d6dac3446aed717f9f3a4c58c1f31978c512e9307829"
+        },
+        {
+          "subset": "eng_Latn-arz_Arab",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "0dff1187e8a21e59226a552c85f885c7e6dcf6540101a939847b6140bfc1f5ee"
+        },
+        {
+          "subset": "asm_Beng-asm_Beng",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "a744b507b74d05ee4f46b9f5b1b54e46f55bc393748cb7b339821cbd48d8d2fd"
+        },
+        {
+          "subset": "asm_Beng-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "a33b55a8a48c9e062565052d1cf05a6fd59f7b02d23fe15c3a3fcfdda6778ea4"
+        },
+        {
+          "subset": "eng_Latn-asm_Beng",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "0627b10b071e1d1971d7df4e31f781488904acfabe2f2cefe396cfb0f2a5af84"
+        },
+        {
+          "subset": "azj_Latn-azj_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "44dbd5a1ea40e70726e260e6f7996c878f81f78ef596ff8eea821df43ce3f339"
+        },
+        {
+          "subset": "azj_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "39e8036a3042ff04fc77be448f05fece5c233a01573071437f9930beb9c46262"
+        },
+        {
+          "subset": "eng_Latn-azj_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "5775f8885daf3eed469f5580a6a6d2bf1a65a3edd75902cade67e71de13d857c"
+        },
+        {
+          "subset": "bam_Latn-bam_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "befc54e6a791e559b3eebb4a1fbcd16035b406ffb58c72d42cb0d1de0d703d57"
+        },
+        {
+          "subset": "bam_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "f8bbbd34e416b12ae1368aea83028d7f8ac60635e260ca0a9b0e050697d8d5d6"
+        },
+        {
+          "subset": "eng_Latn-bam_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "c3c367a6a4b15797b54378f96a4fca8ce6d50875c86a237847ac45fcb40fcdfc"
+        },
+        {
+          "subset": "ben_Beng-ben_Beng",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "ef568fa3c67f76a05790a005945d80cf0d15965cb2bfa0be02cc226f163e5d9d"
+        },
+        {
+          "subset": "ben_Beng-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "1d9303ac04980d29170a1d37962c934abda1b4983f20688f831168065271a3ad"
+        },
+        {
+          "subset": "eng_Latn-ben_Beng",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "7420e65022a6daa380d745c90574e332b9da0dd70faac19d2bd52e8ef6c8df9e"
+        },
+        {
+          "subset": "ben_Latn-ben_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "09b6aa966841ac499e2d8ebb5317def0b72f186a3d804432a3d3959a65c71b29"
+        },
+        {
+          "subset": "ben_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "b38ab3af00b1729811f5aac42974665ed4ec8e430bce2a00cef127ca8122f244"
+        },
+        {
+          "subset": "eng_Latn-ben_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "2ef15413c3f27825861bfff8a7f79ff93aaefa9bc1de1557dab4467bce29e3c6"
+        },
+        {
+          "subset": "bod_Tibt-bod_Tibt",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "67c71c8878e35e269f71155df1443877b6f4127426613cfbaa5a01b05c9eedc7"
+        },
+        {
+          "subset": "bod_Tibt-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "e7e648eece0f453821527604906119f5a013d286dd89ac1c9af6d2cb1879457e"
+        },
+        {
+          "subset": "eng_Latn-bod_Tibt",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "e4d83aa2ddbd8395866cd67bac5998de4d67d90c9067eafc167abbe161fd64a6"
+        },
+        {
+          "subset": "bul_Cyrl-bul_Cyrl",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "f2802fd5d5c4fa9920d21535be37ae847ca92b48922f004984980dee0bed4b47"
+        },
+        {
+          "subset": "bul_Cyrl-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "cdcc203f7f54e359df3436fe9345307a67fae567fac5cdaa0856c063ad5f178d"
+        },
+        {
+          "subset": "eng_Latn-bul_Cyrl",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "974821f74d365c7a197e9d2028d07f87ef2d6af29b0bd9bfb037892821240027"
+        },
+        {
+          "subset": "cat_Latn-cat_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "3bc7d100f388ae77e9d2aa711191db79aa068ac97114d2a129ce906ea43d471f"
+        },
+        {
+          "subset": "cat_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "eefe021ab84637b9715723cf820998d8d783e991f8147ab99004e1ee5782f3e1"
+        },
+        {
+          "subset": "eng_Latn-cat_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "0e8025e1c6af2b8e73565c8ae0067a84ec7d448ad35d9ec1e8c21b8384ca456f"
+        },
+        {
+          "subset": "ceb_Latn-ceb_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "7c18f2321162adfea2247c14c0fb48eab55d622fd8ede926a3ce35db2db790e0"
+        },
+        {
+          "subset": "ceb_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "93404c4aaa61060658cfc6f1465c679c1334f90c4d5671d7dcd8d5deb2dc7dd7"
+        },
+        {
+          "subset": "eng_Latn-ceb_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "adac03ec47362acbcbbd476d0669c3e9640cd8ef8b8a87e5e2a2049cdf5d6744"
+        },
+        {
+          "subset": "ces_Latn-ces_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "8931668dbaafaaa30088ae0b2164e584db5aae1379fdd0d9da1a6a8ce9ebdc05"
+        },
+        {
+          "subset": "ces_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "5e17ec149b9a2b1b496e1564101592f27f3804b7a512844770f3160ce6ea1aa9"
+        },
+        {
+          "subset": "eng_Latn-ces_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "d86b6edb407441bef223dc933dc2e6b30df8bf41a25a0823daf841c4ac96038c"
+        },
+        {
+          "subset": "ckb_Arab-ckb_Arab",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "dcdcb437833b0f7fd4f77783fd0b3044ea7c46b04465ef2b4afeb650faf0575e"
+        },
+        {
+          "subset": "ckb_Arab-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "29d227a4a48508710a8a8707bac0b39baec9283f618ab3f8a11263097261f8ca"
+        },
+        {
+          "subset": "eng_Latn-ckb_Arab",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "219edd259463efa8bf14a200933a71549638751b46ca3c57c577e2dd6db73a6d"
+        },
+        {
+          "subset": "dan_Latn-dan_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "aa9e7cdde280721a45c8ba885ecefaaee426d17adcf4e20b375aad5041ee6f2f"
+        },
+        {
+          "subset": "dan_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "da9ea835b0b77c255785103d3eb2a9351fd4ebbb10ba331ff200eb2994c45861"
+        },
+        {
+          "subset": "eng_Latn-dan_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "3452ba5b19264c7cbad98b542d8e06e673bd995f6e462493c72f3847b590ee74"
+        },
+        {
+          "subset": "deu_Latn-deu_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "7f0c276433341baf913edc2fd4c600ab5feaefc3ca9ef6b195b653783c034b3a"
+        },
+        {
+          "subset": "deu_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "116dbec0d2e07871230d7d04219a63e161f22a24307989a1365abdb8a841d215"
+        },
+        {
+          "subset": "eng_Latn-deu_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "5ef31f7bc30b9f6bc4f6272ec19f2a67275cfd7d70df4c18d4e9d0e8fa1247ae"
+        },
+        {
+          "subset": "ell_Grek-ell_Grek",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "392ecfc838145409566699a70c6ffbb53b83e78629e4dbf1bb3149582427feaf"
+        },
+        {
+          "subset": "ell_Grek-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "ca35f88cff338097560a8f5add3bdcad45aa4d23c90c797bce6f7d2230ec1f43"
+        },
+        {
+          "subset": "eng_Latn-ell_Grek",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "5013ad01cd8e49cc67fe14808e4279977567196b5c0ac598105bc79c9e65ae86"
+        },
+        {
+          "subset": "eng_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "5cc6cc32cc04e6fe5a730b984a33eac60dbee2240260f04a4991d956e80f4cb5"
+        },
+        {
+          "subset": "est_Latn-est_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "f681daf9b39dc19f767321b1c4c8c48e06d944cd4e393051b132f755d6007838"
+        },
+        {
+          "subset": "est_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "4d27f2be85dca60b95487ac55ce778c83e294705146aa021f4e713ac2c3903f0"
+        },
+        {
+          "subset": "eng_Latn-est_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "ec9ca93e1edea38a325e4ca80dbbb6659d3d400630e7bba7538a325df2e8989a"
+        },
+        {
+          "subset": "eus_Latn-eus_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "2c442d829ad31a81c02169ffb4034527f7f338bab737ffec2e5f6fc9a7d8c4c9"
+        },
+        {
+          "subset": "eus_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "978d5cfab2adf921c1aea3ad366f484731d035094366627395af0e796f6d65a8"
+        },
+        {
+          "subset": "eng_Latn-eus_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "9c640f59fd108a9c5e54185db1be24aea92db2424369638d436cc256531af47e"
+        },
+        {
+          "subset": "fin_Latn-fin_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "da97f0c5d9fa1b792de1b51cdf08265330d591b58f383fb2c7f075d9605f15e3"
+        },
+        {
+          "subset": "fin_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "448b7824f7af969e80e69bfd325219486f9498840c79f2e0ffe1f57f678a253b"
+        },
+        {
+          "subset": "eng_Latn-fin_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "5e8439643bbd708457e762d3478cf6994e1841c076eb32245c418cf1f6a7c6c1"
+        },
+        {
+          "subset": "fra_Latn-fra_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "09cb4ac7c6df0ad8256ec5a023e4111778e8ae87f988c335370dc2184ab6ac76"
+        },
+        {
+          "subset": "fra_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "58841ab222770056c6be22ffa97b15753e1e9364ef8dc323c4a8f00d0a47cec7"
+        },
+        {
+          "subset": "eng_Latn-fra_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "d2f82ebbda36e1c7332551396c921d444e6ef70ff30afc83daf9a3576580b07e"
+        },
+        {
+          "subset": "fuv_Latn-fuv_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "97197cb4571c90bf4ffa22f1af1dd3e9b84d0ac8cb4779f6c8e154b45dc1e866"
+        },
+        {
+          "subset": "fuv_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "e86306b4497b036293690a7105d6a52cb7890adc55ff86d1725a83b2b03dda78"
+        },
+        {
+          "subset": "eng_Latn-fuv_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "d4846c76a9060ac7f9c7369ae7fd7913fd1e36fc5108b8505352f0a6f43c3586"
+        },
+        {
+          "subset": "gaz_Latn-gaz_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "6ba6381a70cf9a0cc59315e94e60891f1eec6ed72f6fed3c7f0fd410d948b31f"
+        },
+        {
+          "subset": "gaz_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "bf3b267b10383430b6687156130c623e4ca8bd2a9fec6a8755940932228137e5"
+        },
+        {
+          "subset": "eng_Latn-gaz_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "b05d70af707dfabf42b174635feae6008422909aa4f321436cf9e4ab7dbdb540"
+        },
+        {
+          "subset": "grn_Latn-grn_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "4c6747d4b5d630427dabb7e3b447c75f987ca433ad554634438213613954ead8"
+        },
+        {
+          "subset": "grn_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "c892ed10dd6878c835f77b40ad06d603aa2b79236e725cf668464709ed51fa88"
+        },
+        {
+          "subset": "eng_Latn-grn_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "6218ed4a68b6373428b4c29c2e5b85d5458de96e49e767b3a5a731a84d24d8df"
+        },
+        {
+          "subset": "guj_Gujr-guj_Gujr",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "a2a9d10cbdf00f4e917e53af79c652f084d8ad401341afcbb5ba183f8b595af8"
+        },
+        {
+          "subset": "guj_Gujr-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "7ba8f3e9b01e12e393a82e9d9a555e285b48e40f353e7957e7619bbecc61ec23"
+        },
+        {
+          "subset": "eng_Latn-guj_Gujr",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "1da94befa3986e98f2a10e2c8bef90a5edbcb38e010eb431563e86f8fc2f9c44"
+        },
+        {
+          "subset": "hat_Latn-hat_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "baeaf9b69da21617b881e4e49be7e3450be176cec3e4d6c2f80a510e66735d24"
+        },
+        {
+          "subset": "hat_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "8c503c107f26e5eace2971a0ade34fc0ac327da04b1a960119135200ef48f92f"
+        },
+        {
+          "subset": "eng_Latn-hat_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "6788e9c27e6fe4034b75fa623d16ed3de5bae90eba9df986d4340febd506073d"
+        },
+        {
+          "subset": "hau_Latn-hau_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "1709fa928b82c024db7e38dc86715b879afd5113c9ee763f68eccabac05d0910"
+        },
+        {
+          "subset": "hau_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "430f62b0ff4e468ce079e222d232ea592710e715160504ef8c0543311654fa64"
+        },
+        {
+          "subset": "eng_Latn-hau_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "1bb699dfa3f78e632645982becca4e3dd662beba9ed9d22ee0fac1f93f96d95d"
+        },
+        {
+          "subset": "heb_Hebr-heb_Hebr",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "fe52fdbd205c833ba15c1eb7ee40e1ec284f87c0ca649d050d178216de41e896"
+        },
+        {
+          "subset": "heb_Hebr-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "1378bd5f45c5291c382bc2c43f16c4ef7bd86de29262bfffb37d0e40825990a7"
+        },
+        {
+          "subset": "eng_Latn-heb_Hebr",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "5d84c1a25a6b8eaf643ded21c9fe3cc7fbf2626d5709fcf59ab20bd4f8357945"
+        },
+        {
+          "subset": "hin_Deva-hin_Deva",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "6f6ad15f081f13904992e1999c897e29dacdbff553825f80c3d27fd0be01b407"
+        },
+        {
+          "subset": "hin_Deva-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "1c1a2ee896ec4754d679e2672735de7ed1e3862d3ab251729ce8c41da9d545f4"
+        },
+        {
+          "subset": "eng_Latn-hin_Deva",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "13e7bba213ad531299629a1a5674dff60e611cc523ce0948cfb3ab7294039e34"
+        },
+        {
+          "subset": "hin_Latn-hin_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "0b336a640d63155aac41ae79b1b31ea0d498ad32d86469a69cae6bd6357bca7e"
+        },
+        {
+          "subset": "hin_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "b7bcb3544e27e85464dfe35cb2fad52219cdd77ebcce4838863cc962149687b7"
+        },
+        {
+          "subset": "eng_Latn-hin_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "495ba3d456055edc5b7da0a716130aa13ad8fac82d62804a9b3df0b9a0ffa466"
+        },
+        {
+          "subset": "hrv_Latn-hrv_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "47c69ed7e8f35b528ace6820ad482941bda5a379e78e37a2673c77935421148f"
+        },
+        {
+          "subset": "hrv_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "cda45f97ea169bb8690f2cdb77578023d9b79e36a161f57ccd488d2af5e70316"
+        },
+        {
+          "subset": "eng_Latn-hrv_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "2f359a5ea7d7c727742b806a20f42fa60773ebc37235288641b0dbcf0aa7b7bf"
+        },
+        {
+          "subset": "hun_Latn-hun_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "938cccb3d84c4f952ab2f241525f656e1a9da728bbba9b6336e5893704379fd7"
+        },
+        {
+          "subset": "hun_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "946e23e78e9c7cc55db32e8f6beb7a6b470a324ecfa621824d932dabf26e4bdc"
+        },
+        {
+          "subset": "eng_Latn-hun_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "4c98c9acf029bbc00317849acef5aced98a056eae7bc74a435394e82d953a74b"
+        },
+        {
+          "subset": "hye_Armn-hye_Armn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "c2b79800136a9dbf5c3048650f81cbeb897f546a4653f54e46c0cbcd43890ef3"
+        },
+        {
+          "subset": "hye_Armn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "1a87ac2d81a0fe92fea5fe577836a0f217c6fca4179b059a44ba6bffc053eb9b"
+        },
+        {
+          "subset": "eng_Latn-hye_Armn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "6e4d3ea9731e00c9f2d76b1133cb586d32056092c48d45255e0beee1c4cf8308"
+        },
+        {
+          "subset": "ibo_Latn-ibo_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 899
+          },
+          "sha256": "401d9535e67aaeb926359b2fde97087b4310692445cb9fbf48789c6eb3c5bf9d"
+        },
+        {
+          "subset": "ibo_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "d51102a57c9040bac96c2d65a3fc4c315b167fb26e9ef8aea94a2004c169ac72"
+        },
+        {
+          "subset": "eng_Latn-ibo_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 899
+          },
+          "sha256": "81e9af1ccc789f8e69555668f175b7a78ce359129d8edff6ccfab4d99f714850"
+        },
+        {
+          "subset": "ilo_Latn-ilo_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "5000485c0d066fe3cd5e8c4a1531877e2ab0bf4b852e06067a4067abf78431eb"
+        },
+        {
+          "subset": "ilo_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "36951fc62f9c924ee0cc5e84374ffc3fa5a8df4d998fac5e1f85716c93fcb7eb"
+        },
+        {
+          "subset": "eng_Latn-ilo_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "268f839e415ddcbd1d39e68682ac2207a34e747bda44ad86bc3a3d10414cba9c"
+        },
+        {
+          "subset": "ind_Latn-ind_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "d650682173b6a710589dd92fa9ec4598b47117105435912f9a3d3aaee95005ec"
+        },
+        {
+          "subset": "ind_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "582ae5965438f0870e8f5dafcfd26d1c85d7fbd7c3ad327655c6bc7153de35b5"
+        },
+        {
+          "subset": "eng_Latn-ind_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "77d15b51902ad8050f58e882ea374953afd81b78ff70a0a5dec38c8c17e88882"
+        },
+        {
+          "subset": "isl_Latn-isl_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "c2643945d449122738fc9e3806b4c1dfcdb7cb5f8c01430fcd9b0d6ec98d5853"
+        },
+        {
+          "subset": "isl_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "9d14b46c59a808d852e9ae4d90521a4399c98ce32b12d69487a9b7b2b0409b9b"
+        },
+        {
+          "subset": "eng_Latn-isl_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "8e7917ea6ded45703b7eefd9e39a107a46d6b9dd33599d6761adefb70c7f8844"
+        },
+        {
+          "subset": "ita_Latn-ita_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "8f0c146a052fca7332c93aac35959b1ee6d2b711bea819e561177bfb1b889921"
+        },
+        {
+          "subset": "ita_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "ddf86f4380a8d33142e1aa07d4cb16c4c9f239396bc4395ffeeed528abc9af6c"
+        },
+        {
+          "subset": "eng_Latn-ita_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "a6b6d3aa4add18d22593c92441415c534e0bc6999f2044f3cd8d0a6be5c2ba6f"
+        },
+        {
+          "subset": "jav_Latn-jav_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "797419a5f47ab70a38f240776c2eb058882f316f6d2734d8f41c92bc6b3b4536"
+        },
+        {
+          "subset": "jav_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "58d8f6a8df0c793588ae7a549f1738218e1145735fe87a42aca3f6949752fe65"
+        },
+        {
+          "subset": "eng_Latn-jav_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "697c479d1f74719b1d75551e2b66dcee764743e9de110e33d1aeb5086fa0321b"
+        },
+        {
+          "subset": "jpn_Jpan-jpn_Jpan",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "1c5ac6e94508d8817261b02f4ebfa4398ce0f52364cb0552c27abf69a95e8ccc"
+        },
+        {
+          "subset": "jpn_Jpan-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "6f4544e0abd76b90252a6a070434980c63b3b3be947c67b2258b6a6882a19613"
+        },
+        {
+          "subset": "eng_Latn-jpn_Jpan",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "3db8c6afd6b4e786478f80084c0645a906874ca7e55d75ad2fa6b5e9d6a2fdf8"
+        },
+        {
+          "subset": "kac_Latn-kac_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 899
+          },
+          "sha256": "7636a2895c7960e2d1a835be726a1f97a1f8edf0f449380f2b3af20597ffb904"
+        },
+        {
+          "subset": "kac_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "1158a91b24f023146b1da4ae9a5aa0fb4bbae5e319743bdbde63d71fcae1d30b"
+        },
+        {
+          "subset": "eng_Latn-kac_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 899
+          },
+          "sha256": "cf41d0d4616cbdf1944f9bd5b8299dc2733a6f00aebfb73f819e63fe6ca6886e"
+        },
+        {
+          "subset": "kan_Knda-kan_Knda",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "51d94f50b6369902d2b261a0f155e3e2321f69a0ee2f1a793a6619107617c967"
+        },
+        {
+          "subset": "kan_Knda-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "2d92bd15ffc793ed5fdee13ec8f02f3a4756721eb29127f0495064f9af39f740"
+        },
+        {
+          "subset": "eng_Latn-kan_Knda",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "2d9305b9188d492060bd96cd0238b8df4b0a730ffc2b734d2f89921fefa51346"
+        },
+        {
+          "subset": "kat_Geor-kat_Geor",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "53110b85494a3c996734bd62594a4032d3a499805de1d1cc022ce1b2fe8f508f"
+        },
+        {
+          "subset": "kat_Geor-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "ef1f66d7838795449b1baf951a991c83670c095edba5d797dcdb4f23880f61e6"
+        },
+        {
+          "subset": "eng_Latn-kat_Geor",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "aaf8ae08a618c09217bad4a517bde01dbf6c9d3340118890a6188a026f452683"
+        },
+        {
+          "subset": "kaz_Cyrl-kaz_Cyrl",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "34cb86c836849f478a30b25284810dc1fad3168701b7d211c2948a10c446722a"
+        },
+        {
+          "subset": "kaz_Cyrl-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "3188f6e866a9841574276b9f4a490fe357481c0749a3dbf423457ed35349f638"
+        },
+        {
+          "subset": "eng_Latn-kaz_Cyrl",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "7318b4daab77c0344930e726f3770b9d6b4ef7d18b720b92f9ce37ec0415ecb7"
+        },
+        {
+          "subset": "kea_Latn-kea_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "c4d707abc7ad11bc6e4afe6011140416378eacf6b972f8300fef4310524c867d"
+        },
+        {
+          "subset": "kea_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "35d06125a69dd51e08802e7504615eb3cdbaeba7575ea0a0c34c63868ae8274b"
+        },
+        {
+          "subset": "eng_Latn-kea_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "54351c2e534ddeaf40c762976ae1bfcf085844feb1beea6d79cc92b2c8ae3764"
+        },
+        {
+          "subset": "khk_Cyrl-khk_Cyrl",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "7273303717f7abe2f2746d9bb42641c7eebdd760d5d04e16469048932599fc7f"
+        },
+        {
+          "subset": "khk_Cyrl-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "50bcffea27e09c22ff766ec503d6c2b7387883e958823be85eca3a9155a4d775"
+        },
+        {
+          "subset": "eng_Latn-khk_Cyrl",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "7680af6a8f34299b539aa9179ff6ce65baecd0f416293598373dabbf17106cdd"
+        },
+        {
+          "subset": "khm_Khmr-khm_Khmr",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "98b63335ce13f92c009e8346ef1336cb252a8c505d8e41090c6eb6fcf365b1d4"
+        },
+        {
+          "subset": "khm_Khmr-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "f606213968ecd97b09446071721187586e39828d9f57055df59dd65eb5ba94ee"
+        },
+        {
+          "subset": "eng_Latn-khm_Khmr",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "d1a79c3d1902fbef93de7b4f55bb86d8c62783052d854a0fc50a495fd61ddeed"
+        },
+        {
+          "subset": "kin_Latn-kin_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 899
+          },
+          "sha256": "5fde0240878f6d738fdc15ade179e4ff4dd5860f58cc851d0934f7e06ea78a8f"
+        },
+        {
+          "subset": "kin_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "cf66e7561040abd3a0fa892fba49d0d86e9d1a2227bcd41fdff1bffb8715f84f"
+        },
+        {
+          "subset": "eng_Latn-kin_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 899
+          },
+          "sha256": "362e1e2465325258abd3b0ea2dfdd0410fb1387486b2ed2c8cdf6453e57cd852"
+        },
+        {
+          "subset": "kir_Cyrl-kir_Cyrl",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "18c282d2323b450ad74bdede13a0da22f34a2fd729b2702a8f6f755e9d51b46e"
+        },
+        {
+          "subset": "kir_Cyrl-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "d9c2b3677ca810f72c6a4e51e2929dcdadf1a23f091e662887975edcf862cb8a"
+        },
+        {
+          "subset": "eng_Latn-kir_Cyrl",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "0b03aebd7fddaf39c401c272c33c4db0a10a3743e3e912dba1de3936f2fe42dd"
+        },
+        {
+          "subset": "kor_Hang-kor_Hang",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "170f506476cf6aceba01c6a9254ea520f127839ba651f3296d2c8fae9dda8bb7"
+        },
+        {
+          "subset": "kor_Hang-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "697195f5f3eea667a12304532e48a004879735010dac5a74710f57ceb57d2f07"
+        },
+        {
+          "subset": "eng_Latn-kor_Hang",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "ca76add56acfe2cee3d288b3c7701bcdd467706c16b4fd4ca5f7d96568cf9728"
+        },
+        {
+          "subset": "lao_Laoo-lao_Laoo",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "83580caa253bd118d59bfa065903c58e1407697a45c97d60e64a07eeb75c6ba4"
+        },
+        {
+          "subset": "lao_Laoo-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "4bc60f2518f222a5fbe7a8ebc3a45b8e6a3fa17310391af9a37bfbc25337b241"
+        },
+        {
+          "subset": "eng_Latn-lao_Laoo",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "96bb8673c8e1bb8e2f66ccd1167316feccf3f4cc6a6194c9124c9fc33efaabe8"
+        },
+        {
+          "subset": "lin_Latn-lin_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 898
+          },
+          "sha256": "b0454325da717694346fd18ad9bb2b8e95442b6f96f18af33b8bba359baf1e5c"
+        },
+        {
+          "subset": "lin_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "a9bd293cd78448f93582d920e68263bcbe72dd35cc1a274c7b14e6c1bdb7c51f"
+        },
+        {
+          "subset": "eng_Latn-lin_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 898
+          },
+          "sha256": "ad9191571ef82400f2ae8229ebb07520d5f1f00c2b298b0da54997b2cda56842"
+        },
+        {
+          "subset": "lit_Latn-lit_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "0e66a1044c595820f319d983951b9989b56745d2b31b07c24f294bfafab39604"
+        },
+        {
+          "subset": "lit_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "10a16482e714c85f8faeae69bb5b26130058e0c78360460f30f36f18c8b5bc25"
+        },
+        {
+          "subset": "eng_Latn-lit_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "26a36ee5a9186d4bec5d77227cbee59da3f083c0f5897357ec067b55faa1e742"
+        },
+        {
+          "subset": "lug_Latn-lug_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 899
+          },
+          "sha256": "4c05f911b44756e6ccd4cade55fb6feb3e3bb2dea7d9743e0eb4540f44717f30"
+        },
+        {
+          "subset": "lug_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "c224950b050bab5c54bbe8fb1a05321860853ab932eb34dac68f0626dc8fb95e"
+        },
+        {
+          "subset": "eng_Latn-lug_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 899
+          },
+          "sha256": "47ebbd25be29e8c971250606b4a4a9c83614f9c43d9dc825acb3a89e1e7f21cc"
+        },
+        {
+          "subset": "luo_Latn-luo_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "00808681f6545868f911210b56d6618549ea2da8701d1cc18c693976871b4a10"
+        },
+        {
+          "subset": "luo_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "782f012e829e7c4651baaa8be6a2be27e5acd456ab824e6a1877e828f1512744"
+        },
+        {
+          "subset": "eng_Latn-luo_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "458f495268c7411f7be4c105f34e3f3108445ac518fefff12e4642b94c4c2270"
+        },
+        {
+          "subset": "lvs_Latn-lvs_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "88843490be796a95ac9ccccd3bf6109338e86738cbfad7c45242706332600004"
+        },
+        {
+          "subset": "lvs_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "5b5c58df6475692d82c24dabd3ac1991756dcfc7e0019d76dacb2b0a8b778315"
+        },
+        {
+          "subset": "eng_Latn-lvs_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "94701408a625eecef1253ca2c4b806967193e8b4c4998fab5763149ee799a453"
+        },
+        {
+          "subset": "mal_Mlym-mal_Mlym",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "2832c2cf5d6b12f7f3d5c90aad224dcaeb414234d0af0d67bc9f9d12f9d4feff"
+        },
+        {
+          "subset": "mal_Mlym-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "1d794eef64286fa45c3c83589f68e04345b29cb3f60864ae67d5df81886074b2"
+        },
+        {
+          "subset": "eng_Latn-mal_Mlym",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "600b73599b197dbc125912682961e5bccbe42f3cf8c457ce2711d82a93802f5a"
+        },
+        {
+          "subset": "mar_Deva-mar_Deva",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 899
+          },
+          "sha256": "c891ff0628d6dbea8752150e83ede27cabf681cdc73d4c0a78feeb1a3e502f7b"
+        },
+        {
+          "subset": "mar_Deva-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "7c37ad3a9738b7f7b98ce516db411de4f80a0529e8a0b8a4fa4b3a0fe85e9b0b"
+        },
+        {
+          "subset": "eng_Latn-mar_Deva",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 899
+          },
+          "sha256": "e877915a1ce040dc80a8cfd47518ab59f51f6a01769720d141e3e70a4a3d63b4"
+        },
+        {
+          "subset": "mkd_Cyrl-mkd_Cyrl",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "039f2cf0a1d31fd2128c5e84cd524dce1259666fb0efd6c5128baad26cb8b846"
+        },
+        {
+          "subset": "mkd_Cyrl-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "9c090952ea400191dff23f9fa329800ab05480f89e58ace8786175804ab40980"
+        },
+        {
+          "subset": "eng_Latn-mkd_Cyrl",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "497b5d3ce7884e8920caee8c2bdaa64c9e52ca371d344b4673a663de36ac4470"
+        },
+        {
+          "subset": "mlt_Latn-mlt_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "19eb746d8263701a1390c3a2a38acf0b8406f83f4f4c1d458a867fdcb6e6cba9"
+        },
+        {
+          "subset": "mlt_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "504cfa7f3671e15683a9f787301cde560e9dcca4464e26b5db50a517737d7dd6"
+        },
+        {
+          "subset": "eng_Latn-mlt_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "ad06f696a316d55cb808e4f6af0b3a14dec47af35297cc2b9d46718d6a340cf0"
+        },
+        {
+          "subset": "mri_Latn-mri_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "ec26611157bd2471b2f9eac7c36d3ff4d62ca6142605666f61754959a8c9c597"
+        },
+        {
+          "subset": "mri_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "90524155cf2f57d9f551b7a7ef59f0ff5a51d5c823d37d7363f590133b98144c"
+        },
+        {
+          "subset": "eng_Latn-mri_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "d3727b3643bf108781eb701d33d5848ecb7d61e47085a87f279cd1401250319b"
+        },
+        {
+          "subset": "mya_Mymr-mya_Mymr",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "b18f38db600c1d57c1b32442cedb187e69e07ed853fbd4374df58de64e2b1b41"
+        },
+        {
+          "subset": "mya_Mymr-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "870f1b0825a6765b625bfd3c19fbcf3164015a8a5c0dd13f76b12b1505d4ed5c"
+        },
+        {
+          "subset": "eng_Latn-mya_Mymr",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "85dfdfed0c6e2e809fc9e5f0eb8231dc453365761f235ee2613a8545039329a3"
+        },
+        {
+          "subset": "nld_Latn-nld_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "0a5c410b0c4d0911a9ff72649601b212f48cd9fcdede66d7d7ac221e44e9964a"
+        },
+        {
+          "subset": "nld_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "c7c78fb2757247c3e750f0d94fca3309cd1687205c7023d82227e65a07884d75"
+        },
+        {
+          "subset": "eng_Latn-nld_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "802735a09c494c5624e8a6bffada65844c9e62a049f191fe006e3974f0b10723"
+        },
+        {
+          "subset": "nob_Latn-nob_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "5dc0324e8624a5a4de53459318c3ef7642e97bfae59f6f76d336c6fcf08668cb"
+        },
+        {
+          "subset": "nob_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "fcfa028dfd45d428e8ead9b4ff1037b38e1894c5d0352136b47b8b56c55ff640"
+        },
+        {
+          "subset": "eng_Latn-nob_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "896acac5784424639a9687afef037984e689d142c2f3ee1cb3f45efdc2f2ca81"
+        },
+        {
+          "subset": "npi_Deva-npi_Deva",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "7f8650e620a27866ed6cf92e98230a62d268149dda20f6a3035508afe8dbab04"
+        },
+        {
+          "subset": "npi_Deva-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "b6837ceba825fc70372fe30eabd1360268d29a9beafa7d0f36d3b3dc18bb3357"
+        },
+        {
+          "subset": "eng_Latn-npi_Deva",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "5f19910abac1d0a537c1d373492a028589b34ecfdc39f6502ef6e103ee15913c"
+        },
+        {
+          "subset": "npi_Latn-npi_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "543687138a8146a585942725995af19603a4d3d79e30d8dec87c79fd3cbc743f"
+        },
+        {
+          "subset": "npi_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "360647127d0b6a74ae191d3d2a937175d606e9d86c7931425d233604f39130a6"
+        },
+        {
+          "subset": "eng_Latn-npi_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "ad24cf00b0e46782161a3d14c9e2c1e022e5f06470d75ccac0d1753cdf1076d9"
+        },
+        {
+          "subset": "nso_Latn-nso_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "f8b713080742eae68d8bce5ff6eddfee15a4514cb110071c6022193ff0f5c15a"
+        },
+        {
+          "subset": "nso_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "d62ea93c388f0399d03e0b84e127f237e8aac2a39abcccfc974209038e5c1860"
+        },
+        {
+          "subset": "eng_Latn-nso_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "1663be0c8070f2863cce880a968006af7e01cad5b77d1c5cbbcf07c7a52083ad"
+        },
+        {
+          "subset": "nya_Latn-nya_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "17698f3b440ea53508ea57409c12290d9dfe6c0c3acc86f0731218625b49d1c0"
+        },
+        {
+          "subset": "nya_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "e62c59b213b2bb874f6752ede04e2c53c1b4fedd1d54e656b4821df05038fcd1"
+        },
+        {
+          "subset": "eng_Latn-nya_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "c8d65f8bc172ab549ca6fcfc08a10c736afe0fdd14b1ca46ab13d71e730703b9"
+        },
+        {
+          "subset": "ory_Orya-ory_Orya",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "641292bba1c3aa28544b6e25235e68404b95b80ff88aab195587506f53fa076e"
+        },
+        {
+          "subset": "ory_Orya-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "75096cb6228e6e18b5061781365cafe5efd4ac79fa9c603ecd1d048eb0912e60"
+        },
+        {
+          "subset": "eng_Latn-ory_Orya",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "5ce7b42b3b6615bbfd98b19f7a76fc0ff1862b91668c37b47af969cb80b2023a"
+        },
+        {
+          "subset": "pan_Guru-pan_Guru",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "e1ce06a08a73f500371158d3637f12693040df7e64a35c480ebce1edc7f3570f"
+        },
+        {
+          "subset": "pan_Guru-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "6393803c0ef245c6f5aae6ba15446e50e01f22796fa46cd9a28d891dbbc0890e"
+        },
+        {
+          "subset": "eng_Latn-pan_Guru",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "dc94a66fcba5cbd6f08ede29e72132d02ecc67dc30ea44b9d6447f9956143692"
+        },
+        {
+          "subset": "pbt_Arab-pbt_Arab",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "0110e4d4ce26ff54f3541be928219acd69d714009a00515109e754305b1b8251"
+        },
+        {
+          "subset": "pbt_Arab-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "687214a182eb5aefa33c4c061b7a95c8ccda3cb5e89a1482c8fb9e93f1490d9a"
+        },
+        {
+          "subset": "eng_Latn-pbt_Arab",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "e1c4980b40e3b984ae17a33e7a5db9b9e3f458db85753f7722bf84886cd77c29"
+        },
+        {
+          "subset": "pes_Arab-pes_Arab",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "070ff621c0dfc163216b83a2c783ef6b0fa7b97e00d01a4b8f46b65efb794102"
+        },
+        {
+          "subset": "pes_Arab-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "acf6becf9def44283500007b50b8aa48ef43bc0fa97f6d772881c1324dad6439"
+        },
+        {
+          "subset": "eng_Latn-pes_Arab",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "01c097766222e0c2dae260009c6c808617b9a4f94d82734120286e2753d4cc8f"
+        },
+        {
+          "subset": "plt_Latn-plt_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "22a65c8e7b40eb9763dfc82113132e5364bfabb48147c65f263420a9f4feee9c"
+        },
+        {
+          "subset": "plt_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "232b096d709decfca04c1278604a8073d725bc2c1628d89560f57f8cfc323295"
+        },
+        {
+          "subset": "eng_Latn-plt_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "3fb313dddbf3fb1b0300d16480642871766ace9aaa910f458c4489c93d6b0e7d"
+        },
+        {
+          "subset": "pol_Latn-pol_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "9e3e6cc668c708b04a667e8de813d451ebc740e5b6bb49b9013f3f4b1590a1d5"
+        },
+        {
+          "subset": "pol_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "fb83467026389cd47128353f973d9fde5b975639a85198e55b85eb8a9e18884c"
+        },
+        {
+          "subset": "eng_Latn-pol_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "306b7f76a6c650f0c6657469d0ca967236bc20dc8665a912378c400aafae16d5"
+        },
+        {
+          "subset": "por_Latn-por_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "1c745d90a4730f8cc2abb91294c0033ff0629d6a922bb060c053b14f41a73a71"
+        },
+        {
+          "subset": "por_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "36b8ff9f662355f507b29621f653f14db3eabe5e742e1f71169fae9e3f8b8ca6"
+        },
+        {
+          "subset": "eng_Latn-por_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "09b9180f332d20b00a9130a43be0e0c8edc87d1800e34ed10db2d1a5b7d52e4d"
+        },
+        {
+          "subset": "ron_Latn-ron_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "873977b103f867faa299b684238da70890ff4727d340689126f881d11340332d"
+        },
+        {
+          "subset": "ron_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "35c643a49bbc8f70b79f21ed9717c53556fe945068735dcb3f982d139e2f0404"
+        },
+        {
+          "subset": "eng_Latn-ron_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "5c097a43dc187668d927a9e0282a3717509682af7e9c171793c1889b167ada97"
+        },
+        {
+          "subset": "rus_Cyrl-rus_Cyrl",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "066fae435069ef561c11b59fb01b4b2447ef739468f94a3c623bca8b8f4e22a9"
+        },
+        {
+          "subset": "rus_Cyrl-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "a5480e57d82aa6bcfe619c5ef2db0872b236830ae007bcaf071982e5a41de5d0"
+        },
+        {
+          "subset": "eng_Latn-rus_Cyrl",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "2cd8b1cb6288a85eccc3c3fdf9b87fb9cc77942f4d4224d9f2d6c88dcbf2cee6"
+        },
+        {
+          "subset": "shn_Mymr-shn_Mymr",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "637ed5d7d2544f0aaf4a643532d836ba56a5ec6b6e1c9dd628e72c50ec8b1b55"
+        },
+        {
+          "subset": "shn_Mymr-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "9b65dcc43107ea623c2f77e6b26a1906816a3b5148d6540f3d561e2f5a1e61c1"
+        },
+        {
+          "subset": "eng_Latn-shn_Mymr",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "be9ae58ac34383a793184bc1358e1346b6b243e26d5f2c04ed144f3c4acdd902"
+        },
+        {
+          "subset": "sin_Latn-sin_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "08d358aad2f598a30504015f3b128c3a004c8fb6bdec86bb36ddb690b9b703ce"
+        },
+        {
+          "subset": "sin_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "b59ec307fb6f0c0b0ce9cbb36053694e31e97f66b1da412c1826f686dddf17f0"
+        },
+        {
+          "subset": "eng_Latn-sin_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "a4ab93995f71b2d676de6448e60db302e1dec64bb03fc8f53249dc90894ab29e"
+        },
+        {
+          "subset": "sin_Sinh-sin_Sinh",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "a8e1191193e5dac97b06ecfb8eb85cba0023a4dbecea86b91e79750235a0ee32"
+        },
+        {
+          "subset": "sin_Sinh-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "7d1df491154f370454f54bf9e00b4598aeaf67f5a3d39bb053a765fc978a1e23"
+        },
+        {
+          "subset": "eng_Latn-sin_Sinh",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "f305f08a3bee61ed08c39c67d173a8871be324c45e2ab1028d07cbc994cffec5"
+        },
+        {
+          "subset": "slk_Latn-slk_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "d4fa0ae8dcd8abb2821ea191162747524609c819a0b5dd1ddf71268a94ce0b64"
+        },
+        {
+          "subset": "slk_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "d91c2e73d4ea56ac8f353f9028261e9c173910399102596f9ac738751729f5db"
+        },
+        {
+          "subset": "eng_Latn-slk_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "2e99f470040d4aa83cef1b5ea6b9aa983801a1e7b6f2003aab0a3e17f7925f86"
+        },
+        {
+          "subset": "slv_Latn-slv_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "448802fbb80c92252b95978530e887316dae77460f398c03bd2c756256d30b9b"
+        },
+        {
+          "subset": "slv_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "cbdd63ad8167fc61296ec2daf60dad6f8703e168d5124c55bfc9ceb93e4808d5"
+        },
+        {
+          "subset": "eng_Latn-slv_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "c1784bb866cfd7d4cf2c02b293aa479ee2ce00ffbbe63ca0598791998cfb60fd"
+        },
+        {
+          "subset": "sna_Latn-sna_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 899
+          },
+          "sha256": "ef1cdca8a655e38e7b973fcac638f6ad678b5770dffc3b6a0a6015798f184849"
+        },
+        {
+          "subset": "sna_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "3d6a192eebc923beadfb0246c0e9c796c63415a1be3cd2eda4b426c3db931cc0"
+        },
+        {
+          "subset": "eng_Latn-sna_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 899
+          },
+          "sha256": "b00dea9ac57d95b51f4169d8b7028116bc7939b8bea128d9c3d78fd591a73612"
+        },
+        {
+          "subset": "snd_Arab-snd_Arab",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "bbfc09c58d2268a2859448aa03800d53d125e0129e45e2bdc6c829e05aa56109"
+        },
+        {
+          "subset": "snd_Arab-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "d724886771d2caa02f44ba889bd91eb439360f8c37c2abae94b209044b6ff731"
+        },
+        {
+          "subset": "eng_Latn-snd_Arab",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "809816ade770829c755d70189259e9e0e8e240c3471e895762992a48d1900651"
+        },
+        {
+          "subset": "som_Latn-som_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "8b37ae4d4fbbe5ccca79d89bfd2f040ffe597d79a3eff375ed22c6041a911fb9"
+        },
+        {
+          "subset": "som_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "f69f38b31c8904f6e20fd82dc230d80f65d7e30ec929c930eb72995b49bd966a"
+        },
+        {
+          "subset": "eng_Latn-som_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "ffd7ce4df653fd663eeac82b4a8ed39e83b467245bc414a9b869b31dcbc23bec"
+        },
+        {
+          "subset": "sot_Latn-sot_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "6b85d24882a67d64914735d8dbbaba1d165a45d8123cb5f70fc57bd9eb76dbf8"
+        },
+        {
+          "subset": "sot_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "9fa0fe33d6b2db373dbf3f4ef00d474aabcd76bffa895cc072f56201a3bda11d"
+        },
+        {
+          "subset": "eng_Latn-sot_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "4fbac24e99876419506f7146402658e39570e5187a6be8cc8ca982885022686e"
+        },
+        {
+          "subset": "spa_Latn-spa_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "152725a1f962df50a467de2fdedcce8d99ff129134c4eb5424064c44f8b71bf5"
+        },
+        {
+          "subset": "spa_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "8eb2b1000378d4f9e3a11c153e03386875497259fc0e56b919c53609fefeb0f9"
+        },
+        {
+          "subset": "eng_Latn-spa_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "8d284a30ed17571c59bde13d293e7dba0b8de6d5fe028ca9933c0645f873f87e"
+        },
+        {
+          "subset": "srp_Cyrl-srp_Cyrl",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 899
+          },
+          "sha256": "719bc140e0bcd1a2ff679ab2baf246f61fd92d50d311b36abbfac0deaf21fd9d"
+        },
+        {
+          "subset": "srp_Cyrl-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "e3f18d1d84548be2aa9b04a93af8daa1bb59a31e591db789f56105e55bafe953"
+        },
+        {
+          "subset": "eng_Latn-srp_Cyrl",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 899
+          },
+          "sha256": "10f07128935261e13443e4b7fe919788d9616bacf65b4c225764d5a48e961e0c"
+        },
+        {
+          "subset": "ssw_Latn-ssw_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "f2ee609fae10b39cc16f173ac999a2aa5172054e54e1680b40f5cef812fcb52a"
+        },
+        {
+          "subset": "ssw_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "1de2d33322aeb67e140287ff793d6f4aaaff488e24fa0dd915c2bbf6467c5580"
+        },
+        {
+          "subset": "eng_Latn-ssw_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "936ad06e22186e3eafa4ba8f876561f192c06335369905301a3024f823442edf"
+        },
+        {
+          "subset": "sun_Latn-sun_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "d0f335d789b94e892e6c3481185e5f77e4a35c7cb93ed877df691403395da341"
+        },
+        {
+          "subset": "sun_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "f0ace0c6a05bfd60329811a94c66cd7918ddb5f5f9f3b9894e7fc973ddb7995d"
+        },
+        {
+          "subset": "eng_Latn-sun_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "47227b621843126ce23ba5d7be28f3ad55e236ed6c3893c1c8e508b313f84ea0"
+        },
+        {
+          "subset": "swe_Latn-swe_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "69d5c57729d8d7618bff8ed997efeb201b005f1cd3c058d7e11ba7b411eefb2c"
+        },
+        {
+          "subset": "swe_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "0341653207bb8b0353bcd236c835582cf5aebaa7c78632312997f71b7e0b678f"
+        },
+        {
+          "subset": "eng_Latn-swe_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "7b3e0d39d5501cd8e450cd6780db660109b51a86989e60aea22ccb3b4ac927c2"
+        },
+        {
+          "subset": "swh_Latn-swh_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "668f6492bd8843df4e376de990c38c1eff8527643415d9165b464d9804e54c0e"
+        },
+        {
+          "subset": "swh_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "a7e1055242152baa3c8d425a04543e60d13596867755cd708d6ae46657efbb03"
+        },
+        {
+          "subset": "eng_Latn-swh_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "ed03c7711de4b43b47b87e494bdeac001664a1e50227267270a0acc5961ace19"
+        },
+        {
+          "subset": "tam_Taml-tam_Taml",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "8daa4e132623afe47dc2d772559b0a6def25cdca2b0d1b46d935c15a9c9e7cde"
+        },
+        {
+          "subset": "tam_Taml-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "7b868755954372b6010434e180f9518beabdd0240f6c5c7bc14a24ca06745771"
+        },
+        {
+          "subset": "eng_Latn-tam_Taml",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "e5cdffce7d7d27c114090de94beb277c817deb715da707f00f9120b039f4bdf8"
+        },
+        {
+          "subset": "tel_Telu-tel_Telu",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "c4dbeafa53e77f90a61b7f883b7c11cc7f88514cc14ebf99589deba10ea13cd3"
+        },
+        {
+          "subset": "tel_Telu-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "7166185ff9224e6d12c57f2f117bd8a904d9b338372c22c1f28123af886c198e"
+        },
+        {
+          "subset": "eng_Latn-tel_Telu",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "314702c0e1f5bbb63ba174d8d3b9e15d04ad045615174fb352972454973c4e3b"
+        },
+        {
+          "subset": "tgk_Cyrl-tgk_Cyrl",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "8c9e7c568ddb381bfd2382525e2d8f8f6ed9be3e8e6d8fc14499e37633f23319"
+        },
+        {
+          "subset": "tgk_Cyrl-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "39aa4f04d64d77104933cc3d5ec47e3640b57d85413f03a36985dfd743a126de"
+        },
+        {
+          "subset": "eng_Latn-tgk_Cyrl",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "7031ee9e292eabdd0371e317e186d7e32bc1021abfd028aa476cc062633f7edc"
+        },
+        {
+          "subset": "tgl_Latn-tgl_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "932a899aad3331e8b5c0f111edcfaf49d9630c589c86af2381c654e3bcc3bcc0"
+        },
+        {
+          "subset": "tgl_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "3ba2c43a44cf92d6fb5a02c605b5836743a4ecf9a140bbd431066ec39db5a0f6"
+        },
+        {
+          "subset": "eng_Latn-tgl_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "475e57fb0b7e5abc24736081a51ebc4ce9175dd7b49f018ce3953931bff8619b"
+        },
+        {
+          "subset": "tha_Thai-tha_Thai",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "c030941eb76ddecacc14aacc7955e3c0ce0e2d33ecc055c328136091ce59b20f"
+        },
+        {
+          "subset": "tha_Thai-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "7d2fb564397760d973c78696bc17277682430b1efec68f6fe239cfedd02281e3"
+        },
+        {
+          "subset": "eng_Latn-tha_Thai",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "f488d546a1cf032dab89329ae11f5c594df769be4f351eb03ce3f319e70e9c94"
+        },
+        {
+          "subset": "tir_Ethi-tir_Ethi",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "b9cc4e3320ae9fd16db7a6b72e3a12909c9f09e9c138487e61c2b97fd84d3fba"
+        },
+        {
+          "subset": "tir_Ethi-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "1ef3a1816a2bc1027bd13949f3b3813df150a1259d12389e5982fab2de7d0c46"
+        },
+        {
+          "subset": "eng_Latn-tir_Ethi",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "ffba83f4cb176ee1c0bf6380fffefd5a825173b660e643256386ff371bf879ae"
+        },
+        {
+          "subset": "tsn_Latn-tsn_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "7b89481b51f124f4ceb97994e3dd54a9674e2ca7c4bd704feae13149e45dc7cd"
+        },
+        {
+          "subset": "tsn_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "6e94c92759c70d07fda3d652e7cb05a9f83c735298678dee4e82158ddb37613b"
+        },
+        {
+          "subset": "eng_Latn-tsn_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "f8d60083cccbe70500a67148333437dea94b5422b80598ebd7ca9e741d2a50f7"
+        },
+        {
+          "subset": "tso_Latn-tso_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "a4feeafa45733020dbad3f1f0f9d7d720446d4bd5542fbb66d3a19c4a791995b"
+        },
+        {
+          "subset": "tso_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "9cc686a10c0040f3357e1f2244e29f50490e7fc8fb39df54e2affa5fdae5b127"
+        },
+        {
+          "subset": "eng_Latn-tso_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "ea74ac093c4341aed0a294d221c6c9d4c86ab6a55634671722ccb98df7542751"
+        },
+        {
+          "subset": "tur_Latn-tur_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "92bebf54aeb57634618c262733ab52719a6fe4390adec45ab2afffc2ada45e0d"
+        },
+        {
+          "subset": "tur_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "488cea6a3906ef86a1a8ff38a5e563b3b32ec1afb7653279f4d01f59498792bd"
+        },
+        {
+          "subset": "eng_Latn-tur_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "927f6226bf927bba6f6444e712bd044680ca73865391a7ed0e6191eac324cf8b"
+        },
+        {
+          "subset": "ukr_Cyrl-ukr_Cyrl",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "e4a8828ab6c552acb708133bcce5bd8bd61464a65634daab2e01840e0a5f5344"
+        },
+        {
+          "subset": "ukr_Cyrl-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "b1b050a406c065fbf3fa871d8fa198dde28ee4cf96be08379742c1ad7afe54b8"
+        },
+        {
+          "subset": "eng_Latn-ukr_Cyrl",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "06f8bcede4d6c775280beaba36574dc859dce1f3a95e379cb844a8a00aa9539e"
+        },
+        {
+          "subset": "urd_Arab-urd_Arab",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "8de59d5e549c5238a4b3462e28edff289cf79090097eb018064a7b476ee6321d"
+        },
+        {
+          "subset": "urd_Arab-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "61dbcf37c8e9da40ac0b12bc21afde81e22cc25b511705279c53f1673df40982"
+        },
+        {
+          "subset": "eng_Latn-urd_Arab",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "ae1b0a724809efc71ffea28a2b17ddc5338b8f68c6231bfe19331eaca0e237b8"
+        },
+        {
+          "subset": "urd_Latn-urd_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "46ce7c54d882a5de8aed396b155406b45df84e13386fa88916b7dbccd9a0da10"
+        },
+        {
+          "subset": "urd_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "0eea9977f5b484c47424953f9702c9a4ad4b965ee979c8b2288ac43976b3c9ce"
+        },
+        {
+          "subset": "eng_Latn-urd_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "6a31dcc766e74c42f7d68b6fa843eb9715782b7cf6bb4e4b41a40522bafe67e0"
+        },
+        {
+          "subset": "uzn_Latn-uzn_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "a40ca9665f28927a9ae7cf9160523f2de969f8c77e88127834c4cabe3c4ddb00"
+        },
+        {
+          "subset": "uzn_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "8b22c6a0392831bdb4ba1e1a07c8e37ea94f78c6f7aedb8f5f4bcba3bf4ba6a0"
+        },
+        {
+          "subset": "eng_Latn-uzn_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "f89e148dc20fa6109001354b5d1da038b24324db77f21f44c3972f5952866b12"
+        },
+        {
+          "subset": "vie_Latn-vie_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "f79b87974e184121dc7b8a40859ee0169075c9351282eaae9beccec1d96a3468"
+        },
+        {
+          "subset": "vie_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "e9f39577ac4829dcc43ca7f5e94f6e49bf7f8c2ae6cd7ce68fbba10f81dd91f2"
+        },
+        {
+          "subset": "eng_Latn-vie_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "c7bd560f3acfdad80d6080243eadb5fb3777c67e1faea63415045dd39ef9d33c"
+        },
+        {
+          "subset": "war_Latn-war_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "0122c0e7306bdfbf495289f9af1def6e1db24226cd4c8dae5440a09642b2b493"
+        },
+        {
+          "subset": "war_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "60c9e5f142e31ce852c7f79ed2213ed8ecc2e92db923f5a2991e0c088e1d90d5"
+        },
+        {
+          "subset": "eng_Latn-war_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "762a9fa30ca59804651a8c996299292693188322f411e247805f0f6c99b7c4b1"
+        },
+        {
+          "subset": "wol_Latn-wol_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "d0ff325309d7d5dcb5a6a021bca0baf65235e3ba91c819643cbca9f2d88109ff"
+        },
+        {
+          "subset": "wol_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "f5346d360652c435c52e31dee7104b62d9b95a90facb929ec6f92e594a93b777"
+        },
+        {
+          "subset": "eng_Latn-wol_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "cd2c964405fc10934381d557e82aa61a100feb875904d793bd62d78d0c70e66d"
+        },
+        {
+          "subset": "xho_Latn-xho_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "b1bb855ca7b1ebed17a5521499a619d991b24ab7737c57d8bc634fc163c613f3"
+        },
+        {
+          "subset": "xho_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "f60ad2854898a92d2eb63890db99a65b3c9ccdff1ca8a296c0b414e064c0baee"
+        },
+        {
+          "subset": "eng_Latn-xho_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "79b3b37484ec317c822234a98763b19e7eb1b17a60c118b1765e789475c320ce"
+        },
+        {
+          "subset": "yor_Latn-yor_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "91ebea264974cc74c095e652075e8671a50de8b6ae9f0f1b1b51e549ac49d4cf"
+        },
+        {
+          "subset": "yor_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "c7d6754417aebeca115a089e801e55b26afed3bb81799114da102170d5ce8722"
+        },
+        {
+          "subset": "eng_Latn-yor_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "9b94391411cba022332b1c4d211ea3e0edd67b0d5889e3b6cc031f73a15fceac"
+        },
+        {
+          "subset": "zho_Hans-zho_Hans",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "3eb280ac3a0cf556d203362be1e97802857bdf7f6a9d236a1d5e85b4480b9c30"
+        },
+        {
+          "subset": "zho_Hans-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "9695f8c0886bc2dab0844b2bc562b2b860d779a5fee94cce8ef394eeff897d81"
+        },
+        {
+          "subset": "eng_Latn-zho_Hans",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "b72accb1f1c0e865a1e0819b08cdc82c944bebc5c6e330e7f2c71592e2d38087"
+        },
+        {
+          "subset": "zho_Hant-zho_Hant",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "809359ad77c522dd0a1c6c3b3c2a3a8df493550d6141fef4d6101ded02eba58d"
+        },
+        {
+          "subset": "zho_Hant-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "6ecabdc7094d508da50a95e36e540eaefb9755ea63ba4a9551acb1f530ca9540"
+        },
+        {
+          "subset": "eng_Latn-zho_Hant",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "bc684a20206e192a636171227a8bf042691e8d95d82cbf3e409f48934b662722"
+        },
+        {
+          "subset": "zsm_Latn-zsm_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "2c086ba2ecd18fba5c4a97ec1d0c4fe0b7e4cc54086980a1caf0001f4227c436"
+        },
+        {
+          "subset": "zsm_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "4a5e5869a3a92ccbfde02b14b0a9d4e715458ce3733870ad554f4e3378a17d57"
+        },
+        {
+          "subset": "eng_Latn-zsm_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "e7b5e6cd0fa6cab7a30266038ae0077f90e8a5893c117c0d94f1e6bc1147d66c"
+        },
+        {
+          "subset": "zul_Latn-zul_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "11a4c273cce556c58a0293bd4f7a1ff693d62feff99edbb1bb3fe6af6025d5b9"
+        },
+        {
+          "subset": "zul_Latn-eng_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "77b7048726706910a36bbfcf3bdf4680ece963b387fdf8bba72df55020565ac8"
+        },
+        {
+          "subset": "eng_Latn-zul_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "3a55469c4eb56ded4f5e12ef543d78dec557926ae469e9e2685975828e1f987b"
+        },
+        {
+          "subset": "arb_Arab-arb_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "2559c9373c9fbb0b8104037034b8edd95cd5df005acf00bae582e5c3b6acf44a"
+        },
+        {
+          "subset": "arb_Latn-arb_Arab",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "e87a2070cd8b2a4a027c31c0f0b8dffaa808db6c9333c6e280d5f61a02b1a09a"
+        },
+        {
+          "subset": "ben_Beng-ben_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "09166a7bbd25f32f21e71a10272f2207231bb466f5858679a3aa9fe49be6963d"
+        },
+        {
+          "subset": "ben_Latn-ben_Beng",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "377a0d804a86c3d4b758880fe1841dae004c4126a4b33eb786d5f1a9d54f6b0f"
+        },
+        {
+          "subset": "hin_Deva-hin_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "f22f4bcc32780f375c86314c7e7429f0cb85b61029243b71d5bc1c0d5d6445e0"
+        },
+        {
+          "subset": "hin_Latn-hin_Deva",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "309c5551f25d552827ba8d28c83e46f3e68779b9111ea935d9a31ac0b3579fbb"
+        },
+        {
+          "subset": "npi_Deva-npi_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "12769d4161f2ce174144ef51d0f01bcc7ec5ecadd99df03e1ae20d89a8958753"
+        },
+        {
+          "subset": "npi_Latn-npi_Deva",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "d29b1d18234154040dcad0f5ecfebf7e291a91229c7c572d4b50c41d5e52aa56"
+        },
+        {
+          "subset": "sin_Sinh-sin_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "1e9cbf7c100235126d9b8de4e2ff2c653664fa5f4f32ecb3148cf53e8d90d720"
+        },
+        {
+          "subset": "sin_Latn-sin_Sinh",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "47e841fdc137d16156c8bf2537d4dbb86f20cc7223bdc50677c97976df78ab1d"
+        },
+        {
+          "subset": "urd_Arab-urd_Latn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "0aab52194d9d004d30fe2db266b7ea16be1ec4fbbbbc1f6512eb8eb450e24731"
+        },
+        {
+          "subset": "urd_Latn-urd_Arab",
+          "split": "test",
+          "role_counts": {
+            "corpus": 488,
+            "queries": 900
+          },
+          "sha256": "06a18f98e1130a1eb236b82cf09e7da7d92c0406c798c54546ca2dcdb263da7f"
+        }
+      ],
+      "checks": "native loaded source identity/order, exact text, role labels/support trials/pairs or qrels, native corpus_to_str, immutable hashes"
+    },
+    "WikipediaRetrievalMultilingual": {
+      "shards": [
+        {
+          "subset": "bg",
+          "split": "test",
+          "role_counts": {
+            "corpus": 13500,
+            "queries": 1500
+          },
+          "sha256": "e77b723e4ae1757d4f54f2a6078519a28b436140867092a9150cceeeff15d473"
+        },
+        {
+          "subset": "bn",
+          "split": "test",
+          "role_counts": {
+            "corpus": 13500,
+            "queries": 1500
+          },
+          "sha256": "46152ff8035b76aa1dfd3808a6751e91536b3583b4b85381ecea181e64680f10"
+        },
+        {
+          "subset": "cs",
+          "split": "test",
+          "role_counts": {
+            "corpus": 13500,
+            "queries": 1500
+          },
+          "sha256": "f810df18fcd4b54d9dbd6364de9b2de6e832b560e95c94b56d634aabfb63c6f6"
+        },
+        {
+          "subset": "da",
+          "split": "test",
+          "role_counts": {
+            "corpus": 13500,
+            "queries": 1500
+          },
+          "sha256": "d34ce35427577fdc487f66a3bb649a7174db1f038eb19a23c3d17d0125c3f63f"
+        },
+        {
+          "subset": "de",
+          "split": "test",
+          "role_counts": {
+            "corpus": 13500,
+            "queries": 1500
+          },
+          "sha256": "0b9748e73418fe12b583415cdf1d974cf27b1be8b6f05e30a236ef0a88d4bd3f"
+        },
+        {
+          "subset": "en",
+          "split": "test",
+          "role_counts": {
+            "corpus": 13500,
+            "queries": 1500
+          },
+          "sha256": "785aa3402e9c97ea3cfdbc9e26e5371363d53983385e5ef19e3aaf0c92e79731"
+        },
+        {
+          "subset": "fa",
+          "split": "test",
+          "role_counts": {
+            "corpus": 13500,
+            "queries": 1500
+          },
+          "sha256": "9fb2741b02e0539733bf780c1a653f6e9727272998b99f2047562e66cc22ef2c"
+        },
+        {
+          "subset": "fi",
+          "split": "test",
+          "role_counts": {
+            "corpus": 13500,
+            "queries": 1500
+          },
+          "sha256": "b7715ee61a358c77b4a2c8a551f2fe715b4cba2ecca74ee54d77faae88ef3ec3"
+        },
+        {
+          "subset": "hi",
+          "split": "test",
+          "role_counts": {
+            "corpus": 13500,
+            "queries": 1500
+          },
+          "sha256": "528fb9899a8378f34a5fdd0259993353c1c17ed5b36b7acbcb7c738b41295726"
+        },
+        {
+          "subset": "it",
+          "split": "test",
+          "role_counts": {
+            "corpus": 13500,
+            "queries": 1500
+          },
+          "sha256": "4482d8b5644ef503e78ba441f7059a20e8dbbfc57ec8d079483ac74754105eda"
+        },
+        {
+          "subset": "nl",
+          "split": "test",
+          "role_counts": {
+            "corpus": 13500,
+            "queries": 1500
+          },
+          "sha256": "8a7088073d9730580b33149ad2eb54232c0d8bf1f880dd8bd3f9db5c1f7b2e93"
+        },
+        {
+          "subset": "pt",
+          "split": "test",
+          "role_counts": {
+            "corpus": 13500,
+            "queries": 1500
+          },
+          "sha256": "49c6e05a55275bc301179d14feda28f00f96f1c730769a50f93a0293dc67db34"
+        },
+        {
+          "subset": "ro",
+          "split": "test",
+          "role_counts": {
+            "corpus": 13500,
+            "queries": 1500
+          },
+          "sha256": "45b7a7f110cdd61a642a3fcc2c02033227536c67b5f2215b0cb188a5188913b8"
+        },
+        {
+          "subset": "sr",
+          "split": "test",
+          "role_counts": {
+            "corpus": 13500,
+            "queries": 1500
+          },
+          "sha256": "4927eb225ed635300c6ab7a64710f997dd2055771171c510a2bdfc5becfd3bf2"
+        },
+        {
+          "subset": "no",
+          "split": "test",
+          "role_counts": {
+            "corpus": 13500,
+            "queries": 1500
+          },
+          "sha256": "90274dc3424954a48e2619942692c6c7c681ead35401c0e9564add1a39ae48f5"
+        },
+        {
+          "subset": "sv",
+          "split": "test",
+          "role_counts": {
+            "corpus": 13500,
+            "queries": 1500
+          },
+          "sha256": "0f3639801ce663390eb8ce92d852917e186378bcb80a159a7dd54528efcc7425"
+        }
+      ],
+      "checks": "native loaded source identity/order, exact text, role labels/support trials/pairs or qrels, native corpus_to_str, immutable hashes"
+    },
+    "StackOverflowQA": {
+      "shards": [
+        {
+          "subset": "default",
+          "split": "test",
+          "role_counts": {
+            "corpus": 19931,
+            "queries": 1994
+          },
+          "sha256": "59c8bc29f89fcc820a6d6f10f57e5bbe98a704a5b93d91be3762d2fbba8872f1"
+        }
+      ],
+      "checks": "native loaded source identity/order, exact text, role labels/support trials/pairs or qrels, native corpus_to_str, immutable hashes"
+    },
+    "FinancialPhrasebankClassification": {
+      "shards": [
+        {
+          "subset": "default",
+          "split": "train",
+          "role_counts": {
+            "support": 235,
+            "test": 2264
+          },
+          "sha256": "c4c98ba2ac3859433acc23db6831b0fe7a0cf4bd08745423a1bc2b7a698bf58f"
+        }
+      ],
+      "checks": "native loaded source identity/order, exact text, role labels/support trials/pairs or qrels, native corpus_to_str, immutable hashes"
+    },
+    "PoemSentimentClassification": {
+      "shards": [
+        {
+          "subset": "default",
+          "split": "validation",
+          "role_counts": {
+            "support": 245,
+            "test": 105
+          },
+          "sha256": "cb7620023b3ef4ad60aac46eb5838a18336e77fb82e892bdb7e065b34be36fc8"
+        },
+        {
+          "subset": "default",
+          "split": "test",
+          "role_counts": {
+            "support": 245,
+            "test": 104
+          },
+          "sha256": "d3e35ca70dfc565c7dec507a87d26d9cd132a3626a0aa2ce2d505a262a55dc3d"
+        }
+      ],
+      "checks": "native loaded source identity/order, exact text, role labels/support trials/pairs or qrels, native corpus_to_str, immutable hashes"
+    },
+    "MassiveIntentClassification": {
+      "shards": [
+        {
+          "subset": "af",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "b8ed15768948bdeca3a125a95ea7df8b8fb6de58d3c0f76a997d689258b52160"
+        },
+        {
+          "subset": "af",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "c742bbbbb5eaa684e0668ddc195ba6e93f03bb8d2fc1101b7feb5eb35df9eae7"
+        },
+        {
+          "subset": "am",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "f61288be70336db6ec05ce9f5ac25d1626deb305f9a556b39bdb438240e86d35"
+        },
+        {
+          "subset": "am",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "824c12e19a62b98c1b6ac30c6a04f8caf828e70cd75bf79a1e5466ebd1f91421"
+        },
+        {
+          "subset": "ar",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "2585977a6c44940f11a7e5e453e0e57927088f8342f765030c7bdcac8cb9251b"
+        },
+        {
+          "subset": "ar",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "482bbd18614e63ada3648b524502dd4fc305d086147e0de8da99dc9925df005e"
+        },
+        {
+          "subset": "az",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "fb0ce82065466342899250a1cf8297cc8741aa1ca1729254021e010f08d5845b"
+        },
+        {
+          "subset": "az",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "79e2e4c1eeb7db0f2c6869b4ad654cfea7eb5c239346c2d315931cd986e57a89"
+        },
+        {
+          "subset": "bn",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "9b7528abf7eaa9671a3ae65c08c67cf54ab08cb782d0e65581663f2f047729d3"
+        },
+        {
+          "subset": "bn",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "68602946ed9421132a8ea0c81b378549e61615a74552befc374f29c03d4ef088"
+        },
+        {
+          "subset": "cy",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "7a1825bebcf251eb550ef6638e011ae56c4a5884e1d378d5a50a7bc8ddbc7af9"
+        },
+        {
+          "subset": "cy",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "29b4d83c85ec00b2f32eb90c685e8c55abfba5ce7671b29b928dee8f211fe95d"
+        },
+        {
+          "subset": "da",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "e4a17dc50e838952bc97271d669fb42ad6c72f7ba075959c83c422ae79b5c7d0"
+        },
+        {
+          "subset": "da",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "8dcc9a3bb292efc8a2cabca8e16294c6ec5eaea32155b24dc6a7cbf13c8ecc3b"
+        },
+        {
+          "subset": "de",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "09c25f333f2fa366681c7e13722a4fb88eb3472393efcb6ea5e2ac9d7672e705"
+        },
+        {
+          "subset": "de",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "f3caad4f7f3a3a72e8b12f3d3af1db31c97b27f48f03593e0f2529c534fbfd6d"
+        },
+        {
+          "subset": "el",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "799846c91d50f75c66aceed460184ff30fe2effb411a29ebee36cf98776c1de2"
+        },
+        {
+          "subset": "el",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "9685d6345b3c74b5bd3693d12bb399ab08719ed4ec86dd722f6d1e2e801ace27"
+        },
+        {
+          "subset": "en",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "5713e0a5d3d33086cd0f42815a91c000c7ab3243d1adc395282eb588acbeaa95"
+        },
+        {
+          "subset": "en",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "cf425f50f2851d03c99e820d3c70ad268a58adaffd6f77ea1144f141b1dd0162"
+        },
+        {
+          "subset": "es",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "19194de42a17da938d89c70ce82eea8847d89a38b638d895401fc63b037cfe1b"
+        },
+        {
+          "subset": "es",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "ac76497c2bfbbfe684d8364d9011a88fb1df9a62e3c3b2f60fc505c286f761dc"
+        },
+        {
+          "subset": "fa",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "53964f21d7fa7f2ea0f76186c7b8d3bd626aa9c0395c75d874cf8f2fbbac10ea"
+        },
+        {
+          "subset": "fa",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "69781ab13a6f088a2be1c1d37b81f55cae23b841d9c1225d336badb62221853f"
+        },
+        {
+          "subset": "fi",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "0126b0ecfd03804a8820a8c8f4f5e39df3a76ca55e63ea27254dcc1f2fc13612"
+        },
+        {
+          "subset": "fi",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "f0b62e5ca4b42918c4fdd437abd387ab57f0d3b8955659a415eba181e8234853"
+        },
+        {
+          "subset": "fr",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "f9b14e114c2b35c60e39d440b95db5e1096749e5d342176adc6fcd5167e9acd2"
+        },
+        {
+          "subset": "fr",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "ab32c088610c947bebe04c30466697b4385bdec39f9f6ff7c24ad5919c26188a"
+        },
+        {
+          "subset": "he",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "f79625ecd75976031f4fd384894a598fad7ee6af678b192452c36a8e04c813d7"
+        },
+        {
+          "subset": "he",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "c396ddc91cd14cc941650b9a0818656d388f92f3aa922f35a268f0503c33db21"
+        },
+        {
+          "subset": "hi",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "4e5bb582ca0b77bbb1c0461a5ec018ac298fc59ec6d8e7fa8ea3a4cd846333d6"
+        },
+        {
+          "subset": "hi",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "d4f1fc0263202bf1ab9a9347a2230339e0cb24e68f602b0bf1d678476fd9a554"
+        },
+        {
+          "subset": "hu",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "b87a59b7e2cf1ebe277f4def2675fa413d27b76672029aa4c8ddcc6505cb02c7"
+        },
+        {
+          "subset": "hu",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "5d756b45f07cad85cfc3224952552470470cd63fb6f5fe6b876e941adedf1101"
+        },
+        {
+          "subset": "hy",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "44f0befa402ee9aebb978285cac392dc7b9a7da8d6a6525f547f271e18afab4a"
+        },
+        {
+          "subset": "hy",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "d6c5adc775438ec8c388123990f65f7b0e4927c120b1ccd4a82e0819126d45a8"
+        },
+        {
+          "subset": "id",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "feac70c0beeeb411636fbc4fed1a0416188e0c3d233553eb10eef7dac9ff5e15"
+        },
+        {
+          "subset": "id",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "d87a70da67f91a5704fa832a643fa283eb85267ea6288e8523f4fa466548b1e5"
+        },
+        {
+          "subset": "is",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "07f9ac093234d6f8b4c33c7b1d2be3f6fb497cd3bd5be018547f300718dc1987"
+        },
+        {
+          "subset": "is",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "1f1091298e4c86dca94a224e621c1b6d4abf9b251a935980f8da10def3ca26a0"
+        },
+        {
+          "subset": "it",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "9a8de31b75f19423415e48a68ab330d3855e9f477bea0311548a3e86130e635f"
+        },
+        {
+          "subset": "it",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "1980d0e872e0950d0a0f789718c6b85d617598293682f48df8e5b97e4ddc7662"
+        },
+        {
+          "subset": "ja",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "27638058eb01e1a75b66df1d7cce32e53a4ae54e326d3939004e593c2eb2f2e9"
+        },
+        {
+          "subset": "ja",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "a352815c5dd5baa89b9073ea556faf363990b33b3b9776d40ec55a698413f826"
+        },
+        {
+          "subset": "jv",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "ec45d6c28ec680860929082534e84b07a1c25f26c079933b8cb405924cb79a2e"
+        },
+        {
+          "subset": "jv",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "34bb720caf94444e263afd4e9e78dcb037f0c483db1d0aece6042c92cbae4133"
+        },
+        {
+          "subset": "ka",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "38a8c848fa1cae07a058bf5a469186c05500b6ab77cb0c7efd72f5437966b982"
+        },
+        {
+          "subset": "ka",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "32f9e03d1789c622952b77327b5d971c9515334b4548f9aa13cf039657d384b0"
+        },
+        {
+          "subset": "km",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "2bae6d8e0a945854c8c5eeaff90830e76fdd474ee67a26aa2d266afe06c545e7"
+        },
+        {
+          "subset": "km",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "44f40c4e7136b2e018ce14987782635d63ed27ec5d4eeb977b63aa874629a56b"
+        },
+        {
+          "subset": "kn",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "586275a2bd151842f3c8b08e60b4ef1323b9e9e90222eba8abdc5c50dee5e55b"
+        },
+        {
+          "subset": "kn",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "953c6ccdc2bd0292d1b8d985e3afe15d753123b95f23072bff9a13b9a4300639"
+        },
+        {
+          "subset": "ko",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "62f51dcea4575e3636cbffc378df97f6c7f0849ac09e1c9d19829d317798c6b7"
+        },
+        {
+          "subset": "ko",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "5d1667a108071a1cd2d1457cb907fd08df1de61cc9f8e71df3adb18315ad563d"
+        },
+        {
+          "subset": "lv",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "9b1e12ef66882a4ef7959558ab75d55c542b4fe0e385c808106ef2e4ffe406c7"
+        },
+        {
+          "subset": "lv",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "129a6d9daceba95fcdc2b5bc472c08f4e63bdd7206ae94a7c2e7ac75ddd8aca5"
+        },
+        {
+          "subset": "ml",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "fc06dc6308c98226c6ac1dd3b9f7dbfd663f0f7b22aa5664283f68e1410af418"
+        },
+        {
+          "subset": "ml",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "44d99436efb5e819ff1fad2e02827dda6964173fdca26017893f8a893d220e76"
+        },
+        {
+          "subset": "mn",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "f04995b8fa67927c82f49a53c4330c4f2a704eb0e6a7f630f3382e898c03e256"
+        },
+        {
+          "subset": "mn",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "42dc461dfe151665306cf198f5e32c7476d14a6f1ff9d707228c3a5c1a00ce83"
+        },
+        {
+          "subset": "ms",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "a616e184297eae5d591832438f55d80d30432d2534f23e64d4deb227c7cb754f"
+        },
+        {
+          "subset": "ms",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "55263a7e28913becfcfdcccf6f36ac63c836c2a7623ed976b66229e0bd771221"
+        },
+        {
+          "subset": "my",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "4b447bdfbb0c060ee893baba21ae6034334f6d8483c9959e4932ba9dab0f1a42"
+        },
+        {
+          "subset": "my",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "f397e4830fea7152d19bc3dfaf0e33249a2659a11d10dbd77eb48327e2ca12d5"
+        },
+        {
+          "subset": "nb",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "626b5cfa4771644eb5ac602942431322e7ed49f63056f6ef13bb7ae7ee084039"
+        },
+        {
+          "subset": "nb",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "f123c3edbf5a73d7b2195b4afde6f9d8997eece4150700422217d23a996eb485"
+        },
+        {
+          "subset": "nl",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "9b31dc5c8264f74092914ec9898bc12ead3f77ee4f062e4693d3b72895f8614a"
+        },
+        {
+          "subset": "nl",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "def60568566dd1a0f142f736831638568c581f27678a15d58e015976f4950d8c"
+        },
+        {
+          "subset": "pl",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "98419f8e2708358080a7757bc3b1b74b90c7abc8cef37e80dd73352ddaed76f8"
+        },
+        {
+          "subset": "pl",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "0d37d8e450c074ce970db04fecfc77a63083f48826b543e078091e188e99787f"
+        },
+        {
+          "subset": "pt",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "6ce8b123a7729c954d27bf308462fc6f3f1434ebf46ac0435e675794cd611385"
+        },
+        {
+          "subset": "pt",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "c20ce5704e5b23e1657f15dd371515005621f94239febc72371652a5957cfadb"
+        },
+        {
+          "subset": "ro",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "727cadc631059ebe1195c7bcb3323b673b0671f378eb0fc38fec6fb0a2e52c76"
+        },
+        {
+          "subset": "ro",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "5074f32576e2b957283fe6e8c5c80d6aac39f03240c4b4ebec85a5d2afe4366d"
+        },
+        {
+          "subset": "ru",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "23a7c01027bf891ae5e5e933fbc31d7f5e07904f6b695edaac6e349d246385ff"
+        },
+        {
+          "subset": "ru",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "629dd9c023ba23fb0ff522ed575967270e68c6964b2ab9b9877f2bc4d0523b0e"
+        },
+        {
+          "subset": "sl",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "f4dea1adb66da62963e987894bd86f8fdbe2fc0bcdd721eda6a494c3a76b029f"
+        },
+        {
+          "subset": "sl",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "3eae53ece20738524c5105f5e59301eef172b725f29818a9ad87ef1da7bb03f3"
+        },
+        {
+          "subset": "sq",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "31dce3e397cbc6ddef97af5e0294e2b5b185d485f2dfea8d4a8204f877fe5225"
+        },
+        {
+          "subset": "sq",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "51537285ceb47c68f7dac8709eee69ac532f6d7757ac5f629fab7ac9f12096ca"
+        },
+        {
+          "subset": "sv",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "24fc0ceffd165d7aed4111a4dc65ead846e1b185175a8304e2cfd5c41efeac7f"
+        },
+        {
+          "subset": "sv",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "dcad67c770ef90e1d7b49724db911b9e129e4d19b806100558544339902495eb"
+        },
+        {
+          "subset": "sw",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "e5ba180b5cf49dc002b099de22de7787ad3bfc796149dab4502c7e231ba282f3"
+        },
+        {
+          "subset": "sw",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "11daa6f4c384d7a6eb186705c3df3b9e80c5d13deb4460438dac9ba1a82b8fd6"
+        },
+        {
+          "subset": "ta",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "15ccfaa852a18de3050370be2f8ebe056754102e60936b8d294c0d945e9de7d2"
+        },
+        {
+          "subset": "ta",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "71f90f2f892549985fd7c8fb41fe5bd764fa94012090f489d17c90c85d16151f"
+        },
+        {
+          "subset": "te",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "3f01583470b4b8f92d8e2255e702c223427d5d4c7532304887b43eddb6a2fab9"
+        },
+        {
+          "subset": "te",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "2fffaa71b9250689a34b81aef767acd80627df6e91976f823dceb75f6b0a80b7"
+        },
+        {
+          "subset": "th",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "fb7a13a166c3e4837d8b554bbb493846957d425a37f268d5236f89c5e8260c2a"
+        },
+        {
+          "subset": "th",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "2ff10ef5ef24f2dc880a93a8201b894f7a971e18b9a54b9a29d226f697c39fe8"
+        },
+        {
+          "subset": "tl",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "0f5c95a18f65ebdd0f5f0c20be09092e564b4718d229354f18ae8405c3125bfa"
+        },
+        {
+          "subset": "tl",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "0e948eca2644bf2025bcd2acb09c6696910957231b3cc39e2286ba07d01c6fd3"
+        },
+        {
+          "subset": "tr",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "1c2e2387895fca2c91f08ddddbc09814e01983ff39cd43b588bff1a2cd050c0e"
+        },
+        {
+          "subset": "tr",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "b27e9919fe8a2e6058101f117cbf401d5cdfb34c9fe655343c776111c55cfb89"
+        },
+        {
+          "subset": "ur",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "a6be8d0e49466a50cb34d15f584e4d4abd08440b6cbe01a7f7091554dde03c7c"
+        },
+        {
+          "subset": "ur",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "5963f1ab256cf5fe966c18152a4940ab45dbc0910b09251c6351f37a38616da7"
+        },
+        {
+          "subset": "vi",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "97b3da3696119b18cdedb7be0a5b749e8c2cd988a335f36fc4f80d63f5d4f367"
+        },
+        {
+          "subset": "vi",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "a443a6f1892b898b6991d66dc7d849951156bba97be87f660c1a4e51550d9319"
+        },
+        {
+          "subset": "zh-CN",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "f4b719b881a5f45c3dbda2bee5aece613387987ac8a62b15077a677b7796cd77"
+        },
+        {
+          "subset": "zh-CN",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "331dcc870da2249362a3be6fcdadace4279571793cdc3db95d4874fb8286794b"
+        },
+        {
+          "subset": "zh-TW",
+          "split": "validation",
+          "role_counts": {
+            "support": 3471,
+            "test": 2033
+          },
+          "sha256": "f52fefadd2f4366deeb7397ae3f775bd3538190123dcd15af2894b526232b8df"
+        },
+        {
+          "subset": "zh-TW",
+          "split": "test",
+          "role_counts": {
+            "support": 3471,
+            "test": 2974
+          },
+          "sha256": "eba1276be084bab57de4a3135e2bc404eba94f1de4c2cd9307f790a8997b38e5"
+        }
+      ],
+      "checks": "native loaded source identity/order, exact text, role labels/support trials/pairs or qrels, native corpus_to_str, immutable hashes"
+    },
+    "TweetTopicSingleClassification": {
+      "shards": [
+        {
+          "subset": "default",
+          "split": "test_2021",
+          "role_counts": {
+            "support": 346,
+            "test": 1693
+          },
+          "sha256": "69f28a5b7a9adf2df8c06ba6c7e1d633203e38c7ba902c71ce9c49d2c9201608"
+        }
+      ],
+      "checks": "native loaded source identity/order, exact text, role labels/support trials/pairs or qrels, native corpus_to_str, immutable hashes"
+    },
+    "STSBenchmark": {
+      "shards": [
+        {
+          "subset": "default",
+          "split": "test",
+          "role_counts": {
+            "texts": 2552
+          },
+          "sha256": "5db505168ae01d0f1218920a7dbbf63bc999c8e2faa8b84050f731b8c77f9987"
+        }
+      ],
+      "checks": "native loaded source identity/order, exact text, role labels/support trials/pairs or qrels, native corpus_to_str, immutable hashes"
+    },
+    "FinParaSTS": {
+      "shards": [
+        {
+          "subset": "default",
+          "split": "validation",
+          "role_counts": {
+            "texts": 1982
+          },
+          "sha256": "b7ab9b01baf20a942b3aec4d2b7ecb42f0369d3b1a96208b77b2b367f22010dd"
+        },
+        {
+          "subset": "default",
+          "split": "test",
+          "role_counts": {
+            "texts": 1991
+          },
+          "sha256": "4aeb12f165260fc574842a5ee42f800cc03cda098af9fa2170d41d4189e57e50"
+        }
+      ],
+      "checks": "native loaded source identity/order, exact text, role labels/support trials/pairs or qrels, native corpus_to_str, immutable hashes"
+    },
+    "SICK-R": {
+      "shards": [
+        {
+          "subset": "default",
+          "split": "test",
+          "role_counts": {
+            "texts": 6077
+          },
+          "sha256": "6d8c55e267824fbbfe2fd99b448827c962a7ce12c042a558b81785f0cd1005e6"
+        }
+      ],
+      "checks": "native loaded source identity/order, exact text, role labels/support trials/pairs or qrels, native corpus_to_str, immutable hashes"
+    },
+    "STS22.v2": {
+      "shards": [
+        {
+          "subset": "en",
+          "split": "test",
+          "role_counts": {
+            "texts": 392
+          },
+          "sha256": "af9cd0f5f82b5308d95f95b904917d415d5e5ad69727092852f5088e4a08f93a"
+        },
+        {
+          "subset": "de",
+          "split": "test",
+          "role_counts": {
+            "texts": 1000
+          },
+          "sha256": "ee47264df371cda2d76488853bef4bb68741d30e1f9716cd2c4f06db14fcb31a"
+        },
+        {
+          "subset": "es",
+          "split": "test",
+          "role_counts": {
+            "texts": 398
+          },
+          "sha256": "7ccc2df95a8e18bd4b49c3627626e15e10b042b833ad9ad90ec20691e65372ba"
+        },
+        {
+          "subset": "pl",
+          "split": "test",
+          "role_counts": {
+            "texts": 343
+          },
+          "sha256": "35fbb3cd562d5b2bef69d4e10e489990c8630f52489348c65c094479715a12f1"
+        },
+        {
+          "subset": "tr",
+          "split": "test",
+          "role_counts": {
+            "texts": 414
+          },
+          "sha256": "6bab69609aad5f19e71451d8964cee4e38a07cd8ba0335b9bb29858f5b08202f"
+        },
+        {
+          "subset": "ar",
+          "split": "test",
+          "role_counts": {
+            "texts": 360
+          },
+          "sha256": "38e6feb9d0b9e21598dd8758222115dd5a7e0a8e3bd436b0ccf0641933217e25"
+        },
+        {
+          "subset": "ru",
+          "split": "test",
+          "role_counts": {
+            "texts": 527
+          },
+          "sha256": "efa46a060aefa9302619a10edaeed74e57938e960391298e095dbf8f464fcfac"
+        },
+        {
+          "subset": "zh",
+          "split": "test",
+          "role_counts": {
+            "texts": 1256
+          },
+          "sha256": "b59888434ac7864c1eb76a37f9e6d5e58eef93d632d1d72f57aad54df0710c5e"
+        },
+        {
+          "subset": "fr",
+          "split": "test",
+          "role_counts": {
+            "texts": 200
+          },
+          "sha256": "326469cbf52ce415f896e8f773acd57aac57e9621d6cb387f63e2dc0fa97fbfe"
+        },
+        {
+          "subset": "de-en",
+          "split": "test",
+          "role_counts": {
+            "texts": 309
+          },
+          "sha256": "3ce87171d9734ee513a1594483fc21bb1f81bfc2f2acc5ece0c9e853c7310f7a"
+        },
+        {
+          "subset": "es-en",
+          "split": "test",
+          "role_counts": {
+            "texts": 713
+          },
+          "sha256": "cb078a9f1106210c274169855a9df8b8d0253c8ec07d9a3755d87f68f4a0b2ab"
+        },
+        {
+          "subset": "it",
+          "split": "test",
+          "role_counts": {
+            "texts": 813
+          },
+          "sha256": "e6a987e2f9da111127ca894124da2d3ffabbb1865c98b1a67dcc2fda66281c58"
+        },
+        {
+          "subset": "pl-en",
+          "split": "test",
+          "role_counts": {
+            "texts": 91
+          },
+          "sha256": "6662326f606a177f7007315dd7df2b2de5a5493358a937ece861e7be0bd4665f"
+        },
+        {
+          "subset": "zh-en",
+          "split": "test",
+          "role_counts": {
+            "texts": 318
+          },
+          "sha256": "73289e2d51e4add86c750ca389a4cc62cce26b2251bfc9e0a28cbc9126f16067"
+        },
+        {
+          "subset": "es-it",
+          "split": "test",
+          "role_counts": {
+            "texts": 418
+          },
+          "sha256": "8f63c1c4097efb3ba40417c674f51941b260e069bf6c1210a63eae9987e3f8cf"
+        },
+        {
+          "subset": "de-fr",
+          "split": "test",
+          "role_counts": {
+            "texts": 148
+          },
+          "sha256": "4709bfd23dcd564aeeab1f1f067d1ff1f3132a93a0f8f40ecf3d04b23ca10d5c"
+        },
+        {
+          "subset": "de-pl",
+          "split": "test",
+          "role_counts": {
+            "texts": 56
+          },
+          "sha256": "43bf94363f1e6edcbc6a99981982ec4c847f5e681e710f9000cd6a3d2256b8d1"
+        },
+        {
+          "subset": "fr-pl",
+          "split": "test",
+          "role_counts": {
+            "texts": 16
+          },
+          "sha256": "3640eb0638ae0aedf6cbfbea12af1cd634074b75bc70f9a12ff3562b03226b67"
+        }
+      ],
+      "checks": "native loaded source identity/order, exact text, role labels/support trials/pairs or qrels, native corpus_to_str, immutable hashes"
+    },
+    "SemRel24STS": {
+      "shards": [
+        {
+          "subset": "afr",
+          "split": "test",
+          "role_counts": {
+            "texts": 735
+          },
+          "sha256": "38c7e31e5232f835ac166f426d7d6696a5fce9244a63525a7e954b844a67fe4f"
+        },
+        {
+          "subset": "amh",
+          "split": "test",
+          "role_counts": {
+            "texts": 342
+          },
+          "sha256": "7275d8af356e3af69e7672dc1b6eaff1ce4a3fc88ef2ec96573ebaaf45a74df6"
+        },
+        {
+          "subset": "arb",
+          "split": "test",
+          "role_counts": {
+            "texts": 1186
+          },
+          "sha256": "e384b79ec953bd921babd40aaab70d23794b01460e1b0603d75d614f092667cc"
+        },
+        {
+          "subset": "arq",
+          "split": "test",
+          "role_counts": {
+            "texts": 1151
+          },
+          "sha256": "e54f4659f5afb29b3e572612b884a58ef1d6fdac110e17ff5f9d4d310bd3cd0d"
+        },
+        {
+          "subset": "ary",
+          "split": "test",
+          "role_counts": {
+            "texts": 786
+          },
+          "sha256": "d178ef43fbe02356080503291da021382e67fc0a37725d3321b52117667f32d6"
+        },
+        {
+          "subset": "eng",
+          "split": "test",
+          "role_counts": {
+            "texts": 5185
+          },
+          "sha256": "75cfe528b850a29b0599b7f6ec79e9d8dcb8683af72cbffb69e4a0c1b5bce13e"
+        },
+        {
+          "subset": "hau",
+          "split": "test",
+          "role_counts": {
+            "texts": 1032
+          },
+          "sha256": "d59838a99748bf4694195877520509d0d331817c2a1d41f41c50749d223955a1"
+        },
+        {
+          "subset": "hin",
+          "split": "test",
+          "role_counts": {
+            "texts": 1921
+          },
+          "sha256": "eb325996f5578d0032a8662bf960c57a4796c5a1e5e238e507f4fd05dd1b6a7d"
+        },
+        {
+          "subset": "ind",
+          "split": "test",
+          "role_counts": {
+            "texts": 687
+          },
+          "sha256": "96e7ef4ab30f2ee01649dc9883df11dcdc370c4ea623709e14cedae936f311e7"
+        },
+        {
+          "subset": "kin",
+          "split": "test",
+          "role_counts": {
+            "texts": 435
+          },
+          "sha256": "43ca64260b15f65b7fc6bb7b7bbe508d073fc9ff8cd5cc52ce8fa28e9b105ec5"
+        },
+        {
+          "subset": "mar",
+          "split": "test",
+          "role_counts": {
+            "texts": 596
+          },
+          "sha256": "ddf15aa69f0b6433a89aaf731650844d093e5a7c630fbabdbb10ca2be78937dd"
+        },
+        {
+          "subset": "tel",
+          "split": "test",
+          "role_counts": {
+            "texts": 594
+          },
+          "sha256": "df826e6e517f22cd0acd833471177c67c0e1f8c660afd4e20136fc82d88f376f"
+        }
+      ],
+      "checks": "native loaded source identity/order, exact text, role labels/support trials/pairs or qrels, native corpus_to_str, immutable hashes"
+    },
+    "STS12": {
+      "shards": [
+        {
+          "subset": "default",
+          "split": "test",
+          "role_counts": {
+            "texts": 4946
+          },
+          "sha256": "2983ebdd1504446b7a3112218a2673aaffb265599ebdca94326e988d1e689acc"
+        }
+      ],
+      "checks": "native loaded source identity/order, exact text, role labels/support trials/pairs or qrels, native corpus_to_str, immutable hashes"
+    },
+    "STS13": {
+      "shards": [
+        {
+          "subset": "default",
+          "split": "test",
+          "role_counts": {
+            "texts": 2638
+          },
+          "sha256": "d71b3a7c16839b6ca9c535ed11427d40b6672b494c00eabe7f410d736698c665"
+        }
+      ],
+      "checks": "native loaded source identity/order, exact text, role labels/support trials/pairs or qrels, native corpus_to_str, immutable hashes"
+    },
+    "STS14": {
+      "shards": [
+        {
+          "subset": "default",
+          "split": "test",
+          "role_counts": {
+            "texts": 6351
+          },
+          "sha256": "f314f1cc8f2b6b1f23cd6be805111a3a2b84566c245fab24ba9912e071170ffd"
+        }
+      ],
+      "checks": "native loaded source identity/order, exact text, role labels/support trials/pairs or qrels, native corpus_to_str, immutable hashes"
+    },
+    "STS15": {
+      "shards": [
+        {
+          "subset": "default",
+          "split": "test",
+          "role_counts": {
+            "texts": 5170
+          },
+          "sha256": "2f83a6eb21152ca6e0db0f2346a04601e27575125a8c023bd419fcce80922154"
+        }
+      ],
+      "checks": "native loaded source identity/order, exact text, role labels/support trials/pairs or qrels, native corpus_to_str, immutable hashes"
+    },
+    "STS17": {
+      "shards": [
+        {
+          "subset": "ko-ko",
+          "split": "test",
+          "role_counts": {
+            "texts": 5253
+          },
+          "sha256": "30f196a69ee98029a601bdac2c6b8514386a9119fead6273138ccb872098351c"
+        },
+        {
+          "subset": "ar-ar",
+          "split": "test",
+          "role_counts": {
+            "texts": 495
+          },
+          "sha256": "d731c790b7f8a51f941f28830b6515c44b96ef7cec225bebc3f9fdd7a3103d7f"
+        },
+        {
+          "subset": "en-ar",
+          "split": "test",
+          "role_counts": {
+            "texts": 500
+          },
+          "sha256": "2cb88a490efe53c0be1ebfbc998e8327c6b36b6fcd66cd01c48a05f2439683c0"
+        },
+        {
+          "subset": "en-de",
+          "split": "test",
+          "role_counts": {
+            "texts": 500
+          },
+          "sha256": "02fdd537521776c52047bfad53f61787e6c05c760a9d6c76f7a8d74fc4d14ecf"
+        },
+        {
+          "subset": "en-en",
+          "split": "test",
+          "role_counts": {
+            "texts": 500
+          },
+          "sha256": "8bec677b795d3166ee0aebc8ff0fbcbb49a02066b7b67ab31eddac047100fa8f"
+        },
+        {
+          "subset": "en-tr",
+          "split": "test",
+          "role_counts": {
+            "texts": 500
+          },
+          "sha256": "e74847c99f91e6860c3b35fdc3724ff3825c09371d336035a8300b806d4c06ae"
+        },
+        {
+          "subset": "es-en",
+          "split": "test",
+          "role_counts": {
+            "texts": 500
+          },
+          "sha256": "9ae010e70e3e76a81876227bc099385c75e40afbe92b7fee9bd5f7f783459504"
+        },
+        {
+          "subset": "es-es",
+          "split": "test",
+          "role_counts": {
+            "texts": 495
+          },
+          "sha256": "c62b6756e956f5f0522d1bd9be765c1a279f5d54b8f57375e94ea080aed51677"
+        },
+        {
+          "subset": "fr-en",
+          "split": "test",
+          "role_counts": {
+            "texts": 500
+          },
+          "sha256": "e123f550fa7bcc2b736743b644c54e22ee3514f07a196719ad194134f40bf047"
+        },
+        {
+          "subset": "it-en",
+          "split": "test",
+          "role_counts": {
+            "texts": 500
+          },
+          "sha256": "ebdc7741bd703e37ddebd5f336bf7edf951869cc5044f5ca659cdeaa660f1c05"
+        },
+        {
+          "subset": "nl-en",
+          "split": "test",
+          "role_counts": {
+            "texts": 500
+          },
+          "sha256": "06bfb6326290675d8d46dd9327ebf3be7a4075e672c28350d2021146e2b93f57"
+        }
+      ],
+      "checks": "native loaded source identity/order, exact text, role labels/support trials/pairs or qrels, native corpus_to_str, immutable hashes"
+    },
+    "MedicalQARetrieval": {
+      "shards": [
+        {
+          "subset": "default",
+          "split": "test",
+          "role_counts": {
+            "corpus": 2048,
+            "queries": 2048
+          },
+          "sha256": "9c22f27a86527f6f838adb59b419aa0e56fff8f893d9b6642431cd81865c26fd"
+        }
+      ],
+      "checks": "native loaded source identity/order, exact text, role labels/support trials/pairs or qrels, native corpus_to_str, immutable hashes"
+    },
+    "NFCorpus": {
+      "shards": [
+        {
+          "subset": "default",
+          "split": "test",
+          "role_counts": {
+            "corpus": 3633,
+            "queries": 323
+          },
+          "sha256": "dffaab46791a3faefd83235566e34d1963c5f5f1da25fff3c3fdf7eeb40462c0"
+        }
+      ],
+      "checks": "native loaded source identity/order, exact text, role labels/support trials/pairs or qrels, native corpus_to_str, immutable hashes"
+    },
+    "BIOSSES": {
+      "shards": [
+        {
+          "subset": "default",
+          "split": "test",
+          "role_counts": {
+            "texts": 182
+          },
+          "sha256": "0f09386d32fc01f8611aee95b041d63f6b84d9869022b87d2ff5d4446ed859b8"
+        }
+      ],
+      "checks": "native loaded source identity/order, exact text, role labels/support trials/pairs or qrels, native corpus_to_str, immutable hashes"
+    },
+    "SwissJudgementClassification": {
+      "shards": [
+        {
+          "subset": "de",
+          "split": "test",
+          "role_counts": {
+            "support": 154,
+            "test": 2048
+          },
+          "sha256": "c35808b0dea3e00f61d3af5f7a7ee497862913ded93eda91fc8c5d75b5e117f9"
+        },
+        {
+          "subset": "fr",
+          "split": "test",
+          "role_counts": {
+            "support": 160,
+            "test": 2048
+          },
+          "sha256": "9a4ad6e5a5a444ace5854147797c4612311890b66f76b31644d4246ea6ce2f0d"
+        },
+        {
+          "subset": "it",
+          "split": "test",
+          "role_counts": {
+            "support": 158,
+            "test": 812
+          },
+          "sha256": "7327d0a4f4d4c8d85fed074184e3bcf82c2239b1a48882d28d8ced4f63d61d19"
+        }
+      ],
+      "checks": "native loaded source identity/order, exact text, role labels/support trials/pairs or qrels, native corpus_to_str, immutable hashes"
+    }
+  },
+  "missing": [],
+  "previous_audit_script_sha256": "161dcb4555ebdb7af9a3920caffbde2bd8566ea29ceee2bb854a9309dff6dd09",
+  "complete": true,
+  "audit_script_sha256": "59aa44003fce2fe3bb507d5ba0493c0899d4a8cfa729a36f14301333dc88fb45"
+}

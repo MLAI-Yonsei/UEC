@@ -1,5 +1,15 @@
 from __future__ import annotations
 
+# Select the covariance-preserving X-UEC path before legacy imports/settings.
+# The original command and its defaults remain available without this flag.
+if __name__ == '__main__':
+    import sys as _xuec_sys
+    if '--x-uec' in _xuec_sys.argv:
+        from pathlib import Path as _XuecPath
+        _xuec_sys.path.insert(0, str(_XuecPath(__file__).resolve().parents[1] / 'x_uec'))
+        from tools.run_uec_suite import main as _xuec_main
+        raise SystemExit(_xuec_main([a for a in _xuec_sys.argv[1:] if a != '--x-uec']))
+
 import argparse
 import json
 import logging

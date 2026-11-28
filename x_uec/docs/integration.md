@@ -2,6 +2,8 @@
 
 [처음으로](../README.md) · [데이터 준비](data.md) · [수식](math.md)
 
+**실제 전체 평가를 실행하려면 [전체 UEC 평가 안내](full_evaluation.md)를 따르세요.** `exp_mteb/run_uec.py --x-uec`가 평가 문장의 평균·분산 생성과 UEC 점수 계산을 연결합니다. 아래는 직접 배열을 연결할 때 사용하는 계산부 설명입니다.
+
 ## 저장하는 것은 무엇인가요?
 
 GTE의 native 차원이 768, 공통 차원이 1024인 경우 문장마다 다음을 사용합니다.
@@ -76,7 +78,7 @@ V = moments["dot_variance"]
 
 이 함수가 반환하는 것은 **정규화 전 raw 모멘트**입니다. 기존 [`uec.py`](../../uec.py)의 `GaussianConvolution.cosine_similarity`는 평균 내적을 `sqrt(1 + (pi/8) * beta * variance)`로 조정합니다. 이 기존 정의에 연결하려면 그 직전까지의 coefficient·평균/분산 stage·추가 정규화가 위 M/V와 일치하는지 먼저 대조해야 합니다. 행렬 이름만 맞춰 자동 대체하지 않습니다.
 
-기존 UEC의 diagonal 분산 API에 정렬 후 대각만 넘기면 비대각 기여를 잃습니다. 최종 점수까지의 연결은 자신의 실제 UEC 출력과 작은 dense 기준에서 검산하세요. 이 브랜치는 기존 UEC score 경로를 자동 교체하지 않습니다.
+기존 UEC의 diagonal 분산 API에 정렬 후 대각만 넘기면 비대각 기여를 잃습니다. 새 `--x-uec` 경로는 `tools/uec_bridge.py`에서 전체 공분산 모멘트와 논문의 최종 점수 식을 연결하며 dense 기준과 비교하는 테스트를 제공합니다. 기존 실행 경로는 그대로 유지합니다. 수동으로 연결할 때는 자신의 정규화·가중치·beta가 같은지 대조해야 합니다.
 
 ## 작은 검산부터 진행하세요
 
