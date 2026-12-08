@@ -1,0 +1,25 @@
+{
+  "notion": {
+    "url": "https://app.notion.com/p/42efcda0d70780729e69cbcbd1a038b4",
+    "page_id": "42efcda0-d707-8072-9e69-cbcbd1a038b4",
+    "title": "정리",
+    "archive_collected_date": "2026-12-06",
+    "live_page_verified": false,
+    "live_check_date": "2026-12-08",
+    "live_check_outcome": "Web open unavailable; anonymous page-chunk endpoint returned HTTP 404",
+    "readable_archive_sha256": "6c4ccc86d158625de0eb580821ffe47c28b5d4e5916e5777996f3e7b5dd2f398",
+    "merged_blocks_sha256": "882b3972af64cb791ddd5c0060ad44eb15b5e6430d31dcb8365a60cd5d2b5772",
+    "scope": "Archived text, equations and expanded toggle contents; screenshot attachments not independently inspected in this implementation"
+  },
+  "alignment_reference": {
+    "source": "LOCAL_UA_SOURCE/experiment/alignment.py",
+    "sha256": "b032bcb38528e48a53a7333686ae4cebbd94dca9f109fc73c1704b54c87991ea",
+    "ported": "Notion objective, GPA initialization, full-gradient row-Stiefel Armijo/polar solver",
+    "changes": "Standalone package; normalized-input validation; finite/integer solver validation; no duplicated fusion/scoring implementation"
+  },
+  "uec_main": {
+    "commit": "1235269c727832a5d17bb1cefba80ce125eb2912",
+    "url": "https://github.com/MLAI-Yonsei/UEC/tree/1235269c727832a5d17bb1cefba80ce125eb2912",
+    "main_profile": "Native inverse-coordinate-variance weights and linear score denominator; covariance-preserving extension and explicit fused-mean Gaussian scaling, not bit-exact legacy replay"
+  }
+}

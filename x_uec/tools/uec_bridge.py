@@ -52,7 +52,8 @@ def _readonly(array):
 
 
 def prepare_role(native_means, native_vars, ids_by_model, maps, *,
-                 temperature=DEFAULT_TEMPERATURE, coefficient_policy='paper_trace'):
+                 temperature=DEFAULT_TEMPERATURE, coefficient_policy='paper_trace',
+                 model_order=MODEL_ORDER, native_unit_tolerance=None):
     """Prepare one role or one document chunk, without mutating inputs.
 
     All inputs use the same explicit float32/float64 dtype. ``ids_by_model``
@@ -67,22 +68,32 @@ def prepare_role(native_means, native_vars, ids_by_model, maps, *,
     for unequal native dimensions, including singular transported covariances.
     """
     temperature = _scalar(temperature, 'temperature', positive=True)
-    policies = ('paper_trace', 'uniform', *(f'onehot_{m}' for m in MODEL_ORDER))
+    # The raw-bundle boundary below validates each map once. Do not repeat
+    # the cubic row-isometry check for every prepared document block.
+    model_order = tuple(model_order)
+    if (len(model_order) < 2 or len(set(model_order)) != len(model_order)
+            or set(maps) != set(model_order)):
+        raise ValueError('explicit model order must match all maps')
+    policies = ('paper_trace', 'main_native_precision', 'uniform', *(f'onehot_{m}' for m in model_order))
     if coefficient_policy not in policies:
         raise ValueError('unknown coefficient_policy')
-    if any(set(values) != set(MODEL_ORDER) for values in
+    if any(set(values) != set(model_order) for values in
            (native_means, native_vars, ids_by_model, maps)):
-        raise ValueError('model keys must be qwen, harrier, gte')
-    means = {m: np.asarray(native_means[m]) for m in MODEL_ORDER}
-    variances = {m: np.asarray(native_vars[m]) for m in MODEL_ORDER}
-    first = means['qwen']
+        raise ValueError('model keys must match the explicit model order')
+    means = {m: np.asarray(native_means[m]) for m in model_order}
+    variances = {m: np.asarray(native_vars[m]) for m in model_order}
+    first = means[model_order[0]]
     if first.ndim != 2 or not len(first):
         raise ValueError('nonempty two-dimensional native means required')
     dtype, n = first.dtype, len(first)
     if dtype not in (np.dtype('float32'), np.dtype('float64')):
         raise ValueError('explicit float32/float64 inputs required')
     unit_tolerance = 1e-5 if dtype == np.float32 else 1e-8
-    for model in MODEL_ORDER:
+    if native_unit_tolerance is not None:
+        unit_tolerance = _scalar(native_unit_tolerance, 'native_unit_tolerance', positive=True)
+        if unit_tolerance > 1e-5:
+            raise ValueError('native unit tolerance cannot exceed the FP32 producer tolerance 1e-5')
+    for model in model_order:
         mu, var = means[model], variances[model]
         if (mu.ndim != 2 or mu.shape[0] != n or var.shape != mu.shape or
                 mu.dtype != dtype or var.dtype != dtype or
@@ -91,26 +102,30 @@ def prepare_role(native_means, native_vars, ids_by_model, maps, *,
         norm = np.linalg.norm(mu, axis=1)
         if np.any(np.abs(norm - 1) > unit_tolerance):
             raise ValueError('native means must already be L2-normalized: ' + model)
-    ids = np.asarray(ids_by_model['qwen'])
+    ids = np.asarray(ids_by_model[model_order[0]])
     if ids.dtype.kind != 'U' or ids.shape != (n,) or len(np.unique(ids)) != n:
         raise ValueError('unique Unicode row IDs required')
     with np.errstate(over='ignore', invalid='ignore'):
-        traces = np.column_stack([variances[m].sum(axis=1) for m in MODEL_ORDER])
+        traces = np.column_stack([variances[m].sum(axis=1) for m in model_order])
     if not np.isfinite(traces).all():
         raise ValueError('nonfinite total native variance')
-    if coefficient_policy == 'paper_trace':
+    if coefficient_policy in ('paper_trace', 'main_native_precision'):
         # Subtracting the minimum cost gives an exponent of zero in every row.
         # Overflow to -inf for other costs correctly represents zero mass.
         with np.errstate(over='ignore', under='ignore'):
-            mass = np.exp(-(traces - traces.min(axis=1, keepdims=True)) / temperature)
+            costs = (-traces if coefficient_policy == 'paper_trace' else
+                     np.column_stack([(1 / (variances[m] + 1e-30)).sum(axis=1) for m in model_order]))
+            if not np.isfinite(costs).all():
+                raise ValueError('nonfinite native precision logits')
+            mass = np.exp((costs - costs.max(axis=1, keepdims=True)) / temperature)
         alpha = mass / mass.sum(axis=1, keepdims=True)
     elif coefficient_policy == 'uniform':
-        alpha = np.full((n, len(MODEL_ORDER)), 1 / len(MODEL_ORDER), dtype=dtype)
+        alpha = np.full((n, len(model_order)), 1 / len(model_order), dtype=dtype)
     else:
-        alpha = np.zeros((n, len(MODEL_ORDER)), dtype=dtype)
-        alpha[:, MODEL_ORDER.index(coefficient_policy.removeprefix('onehot_'))] = 1
+        alpha = np.zeros((n, len(model_order)), dtype=dtype)
+        alpha[:, model_order.index(coefficient_policy.removeprefix('onehot_'))] = 1
     raw = ops.prepare_raw_bundle(means, variances, maps, alpha,
-        ids_by_model, ids_by_model, ids, role='query')
+        ids_by_model, ids_by_model, ids, role='query', model_order=model_order)
     norms = np.linalg.norm(raw['fused_mean'], axis=1)
     if not np.isfinite(norms).all() or np.any(norms <= 1e-12):
         raise ValueError('zero or nonfinite fused mean norm')
@@ -151,12 +166,12 @@ def prepare_query_cache(bundle, overlap):
     w = bundle['weighted_native_variance']
     wb = np.zeros_like(w)
     spans, offset = {}, 0
-    for model in MODEL_ORDER:
+    for model in bundle['model_order']:
         dim = bundle['dimensions'][model]
         spans[model] = slice(offset, offset + dim)
         offset += dim
-    for model in MODEL_ORDER:
-        for other in MODEL_ORDER:
+    for model in bundle['model_order']:
+        for other in bundle['model_order']:
             wb[:, spans[other]] += w[:, spans[model]] @ overlap['blocks'][model, other]
     return dict(weighted_overlap_variance=_readonly(wb), source_bundle=bundle,
                 map_checksum=overlap['map_checksum'])
@@ -171,18 +186,24 @@ def _cache(bundle, overlap, query_cache):
     return query_cache
 
 
-def _scores(mean, variance, beta):
+def _scores(mean, variance, beta, score_policy='paper_sqrt'):
     if not np.isfinite(mean).all() or not np.isfinite(variance).all() or np.any(variance < 0):
         raise ValueError('nonfinite mean or invalid dot variance')
     with np.errstate(over='ignore', invalid='ignore'):
-        score = mean / np.sqrt(1 + (np.pi / 8 * beta) * variance)
+        if score_policy == 'paper_sqrt':
+            score = mean / np.sqrt(1 + (np.pi / 8 * beta) * variance)
+        elif score_policy == 'main_linear':
+            score = mean / (1 + beta * np.abs(variance) / np.pi)
+        else:
+            raise ValueError('unknown score_policy')
     if not np.isfinite(score).all():
         raise ValueError('nonfinite UEC score')
     return dict(score=score, dot_mean=mean, dot_variance=variance)
 
 
 def score_block(query_bundle, doc_bundle, overlap, *, beta=DEFAULT_BETA,
-                query_cache=None, memory_budget_bytes=ops.DEFAULT_BUDGET):
+                query_cache=None, memory_budget_bytes=ops.DEFAULT_BUDGET,
+                score_policy='paper_sqrt'):
     """Return exact full-covariance scores/moments for one bounded Q-by-D block.
 
     The caller iterates query/document chunks and retains only the desired
@@ -201,10 +222,11 @@ def score_block(query_bundle, doc_bundle, overlap, *, beta=DEFAULT_BETA,
     variance = q['projected_mean_squared'] @ d['weighted_native_variance'].T
     variance += q['weighted_native_variance'] @ d['projected_mean_squared'].T
     variance += cache['weighted_overlap_variance'] @ d['weighted_native_variance'].T
-    return _scores(mean, variance, beta)
+    return _scores(mean, variance, beta, score_policy)
 
 
-def score_pairs(bundle, left, right, overlap, *, beta=DEFAULT_BETA, chunk_size=128):
+def score_pairs(bundle, left, right, overlap, *, beta=DEFAULT_BETA, chunk_size=128,
+                score_policy='paper_sqrt'):
     """Score only requested STS pairs, retaining pair order and repeated indices.
 
     The endpoints use the same independent-Gaussian moment convention as
@@ -234,6 +256,6 @@ def score_pairs(bundle, left, right, overlap, *, beta=DEFAULT_BETA, chunk_size=1
         variance = dot(query['projected_mean_squared'], document['weighted_native_variance'])
         variance += dot(query['weighted_native_variance'], document['projected_mean_squared'])
         variance += dot(cache['weighted_overlap_variance'], document['weighted_native_variance'])
-        for key, values in _scores(mean, variance, beta).items():
+        for key, values in _scores(mean, variance, beta, score_policy).items():
             result[key][start:start + len(li)] = values
     return result

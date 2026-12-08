@@ -8,6 +8,7 @@ LA fitting·UA 정렬 학습·UEC 2/3단계 평가는 아직 실행하지 않았
 - [23개 전체 비교표: 기존 환경 / 새 환경 / 공개 Harrier](reports/harrier-0.6b/2026-12-08-upgraded/comparison.md)
 - [업그레이드 환경과 확률 기반 AUROC 계산 근거](reports/harrier-0.6b/2026-12-08-upgraded/README.md)
 - [UEC 1단계 → UA → UEC 2/3단계의 역할과 수정점](docs/UEC_UA_INTEGRATION_REVIEW.md)
+- [Notion UA 구현·Stage1 입력 계약·UEC 2/3단계 연결](x_uec/ua/README.md)
 
 평가는 MTEB 1.38.9, `dtype=auto`(실제 BF16), 토큰 길이에 따른 동적 배치를
 사용합니다. 분류는 Accuracy·macro F1·예측 확률 기반 AUROC를 보고합니다.
