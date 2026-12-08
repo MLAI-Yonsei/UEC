@@ -1,0 +1,56 @@
+{
+  "covariance_example": {
+    "native": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        4.0
+      ]
+    ],
+    "map": [
+      [
+        0.7071067811865475,
+        0.7071067811865475
+      ],
+      [
+        -0.7071067811865475,
+        0.7071067811865475
+      ]
+    ],
+    "aligned": [
+      [
+        2.4999999999999996,
+        -1.4999999999999998
+      ],
+      [
+        -1.4999999999999998,
+        2.4999999999999996
+      ]
+    ],
+    "variance_vector_times_map_is_wrong": [
+      -2.1213203435596424,
+      3.5355339059327373
+    ],
+    "trace_before": 5.0,
+    "trace_after": 4.999999999999999,
+    "reciprocal_diagonal_before": 1.25,
+    "reciprocal_diagonal_after": 0.8000000000000002,
+    "full_precision_trace_after": 1.2500000000000002,
+    "full_covariance_squared_trace": 16.999999999999996,
+    "diagonal_only_squared_trace": 12.499999999999996,
+    "quadratic_full": 0.9999999999999997,
+    "quadratic_diagonal_only": 2.499999999999999
+  },
+  "seed_example": {
+    "set_initial_numpy_seed": 2025,
+    "next_value_if_seed2025_preserved": 0.1354881636779618,
+    "construct_actual_mteb_task": "BIOSSES",
+    "native_task_seed": 42,
+    "next_value_after_task_constructor": 0.3745401188473625,
+    "expected_seed42_value": 0.3745401188473625,
+    "conclusion": "MTEB task construction resets process-global RNG to42; isolate it from LA fitting RNG."
+  }
+}

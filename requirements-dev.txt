@@ -1,0 +1,2 @@
+# Optional test tooling; the eight evaluation pins remain unchanged.
+pytest==9.0.3

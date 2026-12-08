@@ -1,0 +1,45 @@
+{
+  "paper": "https://arxiv.org/pdf/2507.20718v4",
+  "purpose": "Select explicitly identified paper-comparison rows from native per-subset results. Do not average unrelated languages or splits.",
+  "evaluation_sampling": "Preserve original native evaluation order and support draws; reporting filters result records after evaluation.",
+  "scale": 100,
+  "retrieval": {
+    "primary_metrics": ["ndcg_at_10", "recall_at_100", "nauc_ndcg_at_10_max"],
+    "auc_at_10_key": "nauc_ndcg_at_10_max",
+    "confidence_selection_evidence": "GTE public LegalBenchCorporateLobbying/WikipediaRetrievalMultilingual/StackOverflowQA max nAUC numerically corresponds to paper Table 1. Appendix states the normalization, not the confidence statistic. Belebele max nAUC still differs numerically, so exact paper equivalence is not claimed.",
+    "retain_diagnostic_metrics": ["nauc_ndcg_at_10_std", "nauc_ndcg_at_10_diff1"]
+  },
+  "classification": {
+    "primary_metrics": ["accuracy", "f1"],
+    "f1_label": "macro F1",
+    "paper_auroc_status": "not_verified; do not relabel f1_weighted or native AP as AUROC",
+    "probability_auroc_supplement": "diagnostic only; reduction and absent-class policy not confirmed as paper protocol",
+    "poem_evidence": "Public GTE/BGE/E5 test f1_weighted values correspond to the paper's Poem AUROC row; check source-column attribution before claiming reproduction.",
+    "intent_evidence": "GTE en validation accuracy/f1 correspond to the paper's accuracy/f1. GTE en test f1_weighted corresponds to its reported AUROC. Other models do not all share this third-column correspondence; retain the discrepancy."
+  },
+  "tasks": {
+    "SCIDOCS": {"split": "test", "hf_subset": "default"},
+    "LegalBenchCorporateLobbying": {"split": "test", "hf_subset": "default"},
+    "BelebeleRetrieval": {"split": "test", "hf_subset": "eng_Latn-eng_Latn", "evidence": "GTE public English-English nDCG@10/Recall@100 correspond to Table 1"},
+    "WikipediaRetrievalMultilingual": {"split": "test", "hf_subset": "en", "evidence": "GTE public English nDCG@10/Recall@100/max nAUC correspond to Table 1"},
+    "StackOverflowQA": {"split": "test", "hf_subset": "default"},
+    "MedicalQARetrieval": {"split": "test", "hf_subset": "default", "evidence": "user-added task; no original paper row"},
+    "NFCorpus": {"split": "test", "hf_subset": "default", "evidence": "user-added task; no original paper row"},
+    "FinancialPhrasebankClassification": {"split": "train", "hf_subset": "default"},
+    "SwissJudgementClassification": {"split": "test", "hf_subset": "fr", "evidence": "Table 15 French GTE row equals Table 2 GTE accuracy/F1/AUROC"},
+    "PoemSentimentClassification": {"split": "test", "hf_subset": "default"},
+    "MassiveIntentClassification": {"split": "validation", "hf_subset": "en", "evidence": "Public GTE/BGE/E5 English validation accuracy/F1 correspond to Table 2; test is retained separately and never mixed into this row"},
+    "TweetTopicSingleClassification": {"split": "test_2021", "hf_subset": "default"},
+    "STSBenchmark": {"split": "test", "hf_subset": "default"},
+    "FinParaSTS": {"split": "test", "hf_subset": "default"},
+    "SICK-R": {"split": "test", "hf_subset": "default"},
+    "STS22.v2": {"split": "test", "hf_subset": "en", "evidence": "Public GTE en cosine Spearman corresponds to Table 3 67.65"},
+    "SemRel24STS": {"split": "test", "hf_subset": "eng", "evidence": "Table 16 English GTE 77.79 equals Table 3; public result confirms"},
+    "STS12": {"split": "test", "hf_subset": "default"},
+    "STS13": {"split": "test", "hf_subset": "default"},
+    "STS14": {"split": "test", "hf_subset": "default"},
+    "STS15": {"split": "test", "hf_subset": "default"},
+    "STS17": {"split": "test", "hf_subset": "en-en", "evidence": "English-English comparison selection; original GTE source record for 87.88 not yet located"},
+    "BIOSSES": {"split": "test", "hf_subset": "default", "evidence": "user-added task; no original paper row"}
+  }
+}

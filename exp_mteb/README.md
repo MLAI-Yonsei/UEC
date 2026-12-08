@@ -2,12 +2,25 @@
 
 This document outlines the workflow for running various [Massive Text Embedding Benchmark (MTEB) experiments](https://huggingface.co/spaces/mteb/leaderboard). The process involves several distinct steps, from generating probabilistic embeddings to evaluating different ensemble and model merging techniques.
 
+## Current Harrier-0.6B baseline
+
+The completed 23-subset run uses **`run_paper.py` with token-budgeted batches**,
+plus the Swiss-only `run_paper_numpy_compat.py` adapter. Follow the
+[current Harrier instructions](HARRIER_BASELINE.md) for installation and a
+per-task full-suite loop. Scores and public-result comparisons are in
+[the published report](../reports/harrier-0.6b/2026-12-08/README.md).
+
+`run_individual.py` is retained for the earlier fixed-batch/native-all-subsets
+profile. The original LA/cache/ensemble/merging scripts described below remain
+available, but their Harrier Stage1/UA integration is not implemented or verified
+by this single-model evaluation. See the [UA review](../docs/UEC_UA_INTEGRATION_REVIEW.md).
+
 ### Workflow Overview
 
 1.  **[Optional] Probabilistic Model Generation (`fit_la.py`)**: If you plan to run UEC evaluations, you first need to convert standard embedding models into probabilistic ones by fitting a Laplace Approximation.
-2.  **Individual Model Evaluation & Caching (`run_individual.py`)**: To create a baseline and prepare for embedding-level ensembles, evaluate individual models on MTEB. This step also generates cached embeddings required for `run_ensemble.py`.
+2.  **Individual Model Evaluation (`run_individual.py`)**: Evaluate individual models on MTEB and save native task scores. Exporting reusable embeddings for `run_ensemble.py` requires a separate caching wrapper or export step.
 3.  **[Optional] Probabilistic Embedding Caching (`cache.py`)**: For UEC evaluation, this script runs the probabilistic models on MTEB tasks to generate and cache the mean and variance embeddings required by `run_uec.py`.
-4.  **Embedding Ensemble Evaluation (`run_ensemble.py`)**: Use the standard embeddings cached by `run_individual.py` to evaluate the performance of simple ensemble techniques (uniform and weighted averaging).
+4.  **Embedding Ensemble Evaluation (`run_ensemble.py`)**: Use separately exported standard embedding caches to evaluate simple ensemble techniques (uniform and weighted averaging).
 5.  **Model Merging Evaluation (`run_merging.py`)**: Instead of ensembling embeddings, this step merges the models themselves at the parameter level and evaluates the resulting single model.
 6.  **Uncertainty-Aware Ensemble Evaluation (`run_uec.py`)**: Evaluate the performance of Uncertainty-driven Embedding Convolution (UEC), which uses the probabilistic embeddings cached by `cache.py`.
 
@@ -37,18 +50,24 @@ python exp_mteb/fit_la.py \
 
 ---
 
-### 2. Individual Model Evaluation & Caching (`run_individual.py`)
+### 2. Individual Model Evaluation (`run_individual.py`)
 
-This script runs the standard MTEB evaluation for a single model. A crucial side effect of this process is that MTEB caches the embeddings for all evaluated tasks. These caches are required for `run_ensemble.py`.
+For the preserved fixed-batch single-model profile based on UEC `main`, see
+[the exact configuration, dependency exception, and metric audit](HARRIER_BASELINE.md).
+This runner selects all 23 tasks (the original 20 plus three medical
+tasks), keeps native MTEB evaluation, and supports `--dry_run` and
+`--check_protocol` without model inference.
+
+This script runs native MTEB evaluation for a single model and saves task results. It does not add an embedding-cache wrapper and does not produce the reusable embedding files expected by `run_ensemble.py`.
 
 **Example Usage:**
 
 ```bash
-# Repeat this for every model you want to include in an ensemble
+# Run from the repository root in the environment described in HARRIER_BASELINE.md
 python exp_mteb/run_individual.py \
-    --model_name "BAAI/bge-base-en-v1.5" \
+    --model_name "microsoft/harrier-oss-v1-0.6b" \
     --task all \
-    --output_folder "/path/to/your/bem/cache" \
+    --output_folder "results/harrier-fixed-batch" \
     --batch_size 128
 ```
 
@@ -56,8 +75,12 @@ python exp_mteb/run_individual.py \
 
 *   `--model_name`: The HuggingFace identifier of the model to evaluate.
 *   `--task`: The category of MTEB tasks to run (`retrieval`, `classification`, `sts`, or `all`).
-*   `--output_folder`: The root directory where MTEB results and, most importantly, the **embedding caches** will be saved. The script will create a subdirectory named after the model (e.g., `/path/to/your/bem/cache/BAAI/bge-base-en-v1.5`).
+*   `--output_folder`: The root directory for native MTEB results. The runner creates a model subdirectory, and MTEB adds its native model/revision layout.
 *   `--batch_size`: The batch size for the MTEB evaluation.
+*   `--tasks`: Explicit task names for a smaller run; overrides `--task`.
+*   `--dry_run`: Print the request and installed-version differences without importing MTEB or downloading assets.
+*   `--check_protocol`: Inspect native task splits, language subsets, and classifier settings without loading models or evaluation data.
+*   `--encoder_profile`: `auto` uses the pinned Harrier task instructions and dtype=auto; `main` keeps the original raw model constructor. Native evaluation metrics remain unchanged.
 
 ---
 
@@ -88,7 +111,7 @@ python exp_mteb/cache.py \
 
 ### 4. Embedding Ensemble Evaluation (`run_ensemble.py`)
 
-This script takes the standard embeddings cached by `run_individual.py` and evaluates the performance of simple ensemble strategies.
+This script takes separately exported standard embedding caches and evaluates simple ensemble strategies. `run_individual.py` itself saves native task scores, not these embedding caches.
 
 **Note:** This script contains hardcoded paths to the embedding caches and a hardcoded `MODELS` list. You must modify the script directly if your paths or model list differ.
 

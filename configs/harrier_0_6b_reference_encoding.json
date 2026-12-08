@@ -1,0 +1,125 @@
+{
+  "model_id": "microsoft/harrier-oss-v1-0.6b",
+  "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+  "dtype": "auto",
+  "prompt_template": "Instruct: {instruction}\nQuery:",
+  "source_model_metadata": "https://github.com/embeddings-benchmark/results/blob/4b7e36baa0062362f27801217cb416dbab4b40f0/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/model_meta.json",
+  "fallback_source": "MTEB 2.26.20 BIOSSES/MedicalQARetrieval/NFCorpus task and abstask definitions",
+  "tasks": {
+    "SCIDOCS": {
+      "kind": "Retrieval",
+      "instruction": "Given a scientific paper title, retrieve paper abstracts that are cited by the given paper",
+      "source": "model_metadata.prompts_dict"
+    },
+    "LegalBenchCorporateLobbying": {
+      "kind": "Retrieval",
+      "instruction": "Given a query, retrieve relevant legal bill summaries",
+      "source": "model_metadata.prompts_dict"
+    },
+    "BelebeleRetrieval": {
+      "kind": "Retrieval",
+      "instruction": "Retrieval the relevant passage for the given query",
+      "source": "model_metadata.prompts_dict"
+    },
+    "WikipediaRetrievalMultilingual": {
+      "kind": "Retrieval",
+      "instruction": "Retrieval the relevant passage for the given query",
+      "source": "model_metadata.prompts_dict"
+    },
+    "StackOverflowQA": {
+      "kind": "Retrieval",
+      "instruction": "Given a question about coding, retrieval code or passage that can solve user's question",
+      "source": "model_metadata.prompts_dict"
+    },
+    "MedicalQARetrieval": {
+      "kind": "Retrieval",
+      "instruction": "Retrieve text based on user query.",
+      "source": "native_task_fallback"
+    },
+    "NFCorpus": {
+      "kind": "Retrieval",
+      "instruction": "Given a question, retrieve relevant documents that best answer the question",
+      "source": "native_task_fallback"
+    },
+    "FinancialPhrasebankClassification": {
+      "kind": "Classification",
+      "instruction": "Given financial news, categorized by sentiment into positive, negative, or neutral",
+      "source": "model_metadata.prompts_dict"
+    },
+    "SwissJudgementClassification": {
+      "kind": "Classification",
+      "instruction": "Given a news article, categorized it into approval or dismissal",
+      "source": "model_metadata.prompts_dict"
+    },
+    "PoemSentimentClassification": {
+      "kind": "Classification",
+      "instruction": "Given the following verse from a poem, classify its sentiment as negative, neutral, positive, or mixed.",
+      "source": "model_metadata.prompts_dict"
+    },
+    "MassiveIntentClassification": {
+      "kind": "Classification",
+      "instruction": "Given a user utterance as query, find the user intents",
+      "source": "model_metadata.prompts_dict"
+    },
+    "TweetTopicSingleClassification": {
+      "kind": "Classification",
+      "instruction": "Gvien a twitter, classify its topic",
+      "source": "model_metadata.prompts_dict"
+    },
+    "STSBenchmark": {
+      "kind": "STS",
+      "instruction": "Retrieve semantically similar text",
+      "source": "model_metadata.prompts_dict"
+    },
+    "FinParaSTS": {
+      "kind": "STS",
+      "instruction": "Retrieve semantically similar text",
+      "source": "model_metadata.prompts_dict"
+    },
+    "SICK-R": {
+      "kind": "STS",
+      "instruction": "Retrieve semantically similar text",
+      "source": "model_metadata.prompts_dict"
+    },
+    "STS22.v2": {
+      "kind": "STS",
+      "instruction": "Given a document, retrieve semantically related documents",
+      "source": "model_metadata.prompts_dict"
+    },
+    "SemRel24STS": {
+      "kind": "STS",
+      "instruction": "Retrieve semantically similar text",
+      "source": "model_metadata.prompts_dict"
+    },
+    "STS12": {
+      "kind": "STS",
+      "instruction": "Retrieve semantically related sentences",
+      "source": "model_metadata.prompts_dict"
+    },
+    "STS13": {
+      "kind": "STS",
+      "instruction": "Retrieve semantically similar text",
+      "source": "model_metadata.prompts_dict"
+    },
+    "STS14": {
+      "kind": "STS",
+      "instruction": "Retrieve semantically similar text",
+      "source": "model_metadata.prompts_dict"
+    },
+    "STS15": {
+      "kind": "STS",
+      "instruction": "Retrieve semantically similar text",
+      "source": "model_metadata.prompts_dict"
+    },
+    "STS17": {
+      "kind": "STS",
+      "instruction": "Retrieve semantically similar text",
+      "source": "model_metadata.prompts_dict"
+    },
+    "BIOSSES": {
+      "kind": "STS",
+      "instruction": "Retrieve semantically similar text.",
+      "source": "native_task_fallback"
+    }
+  }
+}

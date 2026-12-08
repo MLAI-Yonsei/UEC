@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv*/
+.superpowers/
+.agents/
+.aws/
+.codex/
+results/
+runs/
+/docs/superpowers/
+
+# Local X-UEC inputs and generated arrays (existing branch policy)
+x_uec/outputs/
+x_uec/local_data/
+x_uec/reference_experiment/outputs/
+x_uec/**/*.npz
+x_uec/**/*.npy
+*.zip
+.env
+.env.*
+!.env.example

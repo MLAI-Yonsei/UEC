@@ -1,0 +1,176 @@
+[
+  {
+    "filename": "BIOSSES.json",
+    "source_url": "https://github.com/embeddings-benchmark/results/blob/main/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/BIOSSES.json",
+    "blob_sha": "a914aa89a95c6fd9bd5fbdabb23461eaf53f0df5",
+    "byte_size": 1537
+  },
+  {
+    "filename": "BelebeleRetrieval.json",
+    "source_url": "https://github.com/embeddings-benchmark/results/blob/main/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/BelebeleRetrieval.json",
+    "blob_sha": "9f706989abafdf1462cafa7673b4493914818e73",
+    "byte_size": 2255909
+  },
+  {
+    "filename": "FinParaSTS.json",
+    "source_url": "https://github.com/embeddings-benchmark/results/blob/main/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/FinParaSTS.json",
+    "blob_sha": "7381349ed36afcc6628f0aef590c1ca380fa5271",
+    "byte_size": 1105
+  },
+  {
+    "filename": "FinancialPhrasebankClassification.json",
+    "source_url": "https://github.com/embeddings-benchmark/results/blob/main/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/FinancialPhrasebankClassification.json",
+    "blob_sha": "ecd727a87ed3362df13a6ae534620b43549e59df",
+    "byte_size": 4014
+  },
+  {
+    "filename": "LegalBenchCorporateLobbying.json",
+    "source_url": "https://github.com/embeddings-benchmark/results/blob/main/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/LegalBenchCorporateLobbying.json",
+    "blob_sha": "d34639c7b4a263b582f8b8a4db782e9672cc761b",
+    "byte_size": 6198
+  },
+  {
+    "filename": "MassiveIntentClassification.json",
+    "source_url": "https://github.com/embeddings-benchmark/results/blob/main/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/MassiveIntentClassification.json",
+    "blob_sha": "af957083598f86734a3c3bc186076e981af64da8",
+    "byte_size": 383434
+  },
+  {
+    "filename": "MedicalQARetrieval.json",
+    "source_url": "https://github.com/embeddings-benchmark/results/blob/main/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/MedicalQARetrieval.json",
+    "blob_sha": "e3c2a9901bfbc390c8834d92e4ecfe09249f94cb",
+    "byte_size": 7134
+  },
+  {
+    "filename": "NFCorpus.json",
+    "source_url": "https://github.com/embeddings-benchmark/results/blob/main/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/NFCorpus.json",
+    "blob_sha": "c6bb461c069bdf5c128ca7814f9b1375321e1a4b",
+    "byte_size": 7116
+  },
+  {
+    "filename": "PoemSentimentClassification.json",
+    "source_url": "https://github.com/embeddings-benchmark/results/blob/main/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/PoemSentimentClassification.json",
+    "blob_sha": "1dac323a7afe92480974001a825fbc2e6a4172c9",
+    "byte_size": 7775
+  },
+  {
+    "filename": "SCIDOCS.json",
+    "source_url": "https://github.com/embeddings-benchmark/results/blob/main/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SCIDOCS.json",
+    "blob_sha": "1dc405873a2ebf0a8d64a823e6c6722219f69107",
+    "byte_size": 6208
+  },
+  {
+    "filename": "SICK-R.json",
+    "source_url": "https://github.com/embeddings-benchmark/results/blob/main/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SICK-R.json",
+    "blob_sha": "8b50ae936cae37846bbe5654d3746f0ea2801249",
+    "byte_size": 652
+  },
+  {
+    "filename": "STS12.json",
+    "source_url": "https://github.com/embeddings-benchmark/results/blob/main/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/STS12.json",
+    "blob_sha": "415f04e77382b3f243b2d43b9dff62aba334ca88",
+    "byte_size": 648
+  },
+  {
+    "filename": "STS13.json",
+    "source_url": "https://github.com/embeddings-benchmark/results/blob/main/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/STS13.json",
+    "blob_sha": "e4d3d3e456ab218a4c6d9c4fc059da6c4561a7f4",
+    "byte_size": 648
+  },
+  {
+    "filename": "STS14.json",
+    "source_url": "https://github.com/embeddings-benchmark/results/blob/main/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/STS14.json",
+    "blob_sha": "0918fb0fcd67eb855ae522b15dc94244d01066d7",
+    "byte_size": 649
+  },
+  {
+    "filename": "STS15.json",
+    "source_url": "https://github.com/embeddings-benchmark/results/blob/main/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/STS15.json",
+    "blob_sha": "46d7e90880ac704ffbc06b84d880aa8994657da7",
+    "byte_size": 650
+  },
+  {
+    "filename": "STS17.json",
+    "source_url": "https://github.com/embeddings-benchmark/results/blob/main/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/STS17.json",
+    "blob_sha": "cc9f7f47d7e1c64e81b668ea651a2c7112456c29",
+    "byte_size": 5021
+  },
+  {
+    "filename": "STS22.json",
+    "source_url": "https://github.com/embeddings-benchmark/results/blob/main/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/STS22.json",
+    "blob_sha": "6363db0cc6fc0be7f5d2d77b1fa7851e83ab5b9c",
+    "byte_size": 17476
+  },
+  {
+    "filename": "STS22.v2.json",
+    "source_url": "https://github.com/embeddings-benchmark/results/blob/main/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/STS22.v2.json",
+    "blob_sha": "f6ef4ebdbc18bc24258cee86af79018ef6d1da07",
+    "byte_size": 7970
+  },
+  {
+    "filename": "STSB.json",
+    "source_url": "https://github.com/embeddings-benchmark/results/blob/main/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/STSB.json",
+    "blob_sha": "d4c6c36f8b0d20ba6e1937853ba6b23e95363b6c",
+    "byte_size": 1098
+  },
+  {
+    "filename": "STSBenchmark.json",
+    "source_url": "https://github.com/embeddings-benchmark/results/blob/main/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/STSBenchmark.json",
+    "blob_sha": "f8c60e6adde5e5ede886874cf6874f15e5be1598",
+    "byte_size": 656
+  },
+  {
+    "filename": "SemRel24STS.json",
+    "source_url": "https://github.com/embeddings-benchmark/results/blob/main/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SemRel24STS.json",
+    "blob_sha": "f4897cc57385c95183d9c0f50d7ad22c53307f28",
+    "byte_size": 5268
+  },
+  {
+    "filename": "StackOverflowQA.json",
+    "source_url": "https://github.com/embeddings-benchmark/results/blob/main/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/StackOverflowQA.json",
+    "blob_sha": "d237cc7c7038fcb9da02ce2b3d9ded5444e88854",
+    "byte_size": 6230
+  },
+  {
+    "filename": "SwissJudgementClassification.json",
+    "source_url": "https://github.com/embeddings-benchmark/results/blob/main/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SwissJudgementClassification.json",
+    "blob_sha": "cb72814a7ebe307c831bc52d2448294cac24d1d6",
+    "byte_size": 11765
+  },
+  {
+    "filename": "TweetTopicSingleClassification.json",
+    "source_url": "https://github.com/embeddings-benchmark/results/blob/main/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/TweetTopicSingleClassification.json",
+    "blob_sha": "ffabf3b13755053aa20ac356793f2b49ede65d0b",
+    "byte_size": 4019
+  },
+  {
+    "filename": "WikipediaRetrievalMultilingual.json",
+    "source_url": "https://github.com/embeddings-benchmark/results/blob/main/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/WikipediaRetrievalMultilingual.json",
+    "blob_sha": "32035283be98aacd304515e10508624eeb328513",
+    "byte_size": 96050
+  },
+  {
+    "filename": "run_settings.jsonl",
+    "source_url": "https://github.com/embeddings-benchmark/results/blob/main/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/run_settings.jsonl",
+    "blob_sha": "f63f025ae493fded1e4acd0940fc4a4ba8ec038f",
+    "byte_size": 99256
+  },
+  {
+    "filename": "model_meta.json",
+    "source_url": "https://github.com/embeddings-benchmark/results/blob/main/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/model_meta.json",
+    "blob_sha": "3c000ac0ca16879d19de7876e487728ecbd634ac",
+    "byte_size": 17897
+  },
+  {
+    "filename": "mteb_2_3_0_classification.py",
+    "source_url": "https://github.com/embeddings-benchmark/mteb/blob/2.3.0/mteb/abstasks/classification.py",
+    "blob_sha": "af941b9fd78599b97d43652176a0317a25629083",
+    "byte_size": 13441
+  },
+  {
+    "filename": "mteb_2_3_0_sklearn_evaluator.py",
+    "source_url": "https://github.com/embeddings-benchmark/mteb/blob/2.3.0/mteb/_evaluators/sklearn_evaluator.py",
+    "blob_sha": "1e043dc770c356183e1a0f1218a26c44a56f2718",
+    "byte_size": 3772
+  }
+]

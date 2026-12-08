@@ -1,0 +1,586 @@
+{
+  "generated_at_utc": "2026-12-08T02:58:38.149170+00:00",
+  "coverage": {
+    "expected_datasets": 23,
+    "exact_selected_official_records": 23,
+    "expected_primary_metric_cells": 47,
+    "available_primary_metric_cells": 47,
+    "supplementary_metric_cells": 14,
+    "same_revision_datasets": 17,
+    "different_revision_datasets": 6,
+    "verified_equivalent_protocol_datasets": 0,
+    "official_mteb_versions": {
+      "2.3.0": 20,
+      "2.26.11": 2,
+      "2.26.20": 1
+    },
+    "local_mteb_versions": {
+      "1.38.9": 23
+    }
+  },
+  "paper_auroc": {
+    "status": "unconfirmed_and_not_compared",
+    "reason": "Neither f1_weighted nor native ap is AUROC; no AUROC values are substituted."
+  },
+  "legacy_sts_selection": {
+    "exact_files_used": [
+      "STSBenchmark",
+      "SICK-R",
+      "STS12",
+      "STS13",
+      "STS14",
+      "STS15"
+    ],
+    "method": "Each exact task JSON contains scores.test with hf_subset=default and cosine_spearman, and its dataset revision matches local. No schema conversion or task substitution was needed.",
+    "excluded_alternatives": [
+      {
+        "task": "STSB",
+        "reason": "Different task/revision 0cde68302b3541bb8b3c340dc0644b0b745b3dc0 and cmn-Hans language; not English STSBenchmark."
+      },
+      {
+        "task": "STS22",
+        "reason": "Different task/revision de9d86b3b84231dc21f76c7b7af1f28e2f57f6e3; exact STS22.v2/en/test was available and selected."
+      }
+    ]
+  },
+  "aggregation_policy": "No overall average across heterogeneous metrics or 23 tasks. Per-category/metric means are descriptive, show explicit coverage, and separate same-revision rows; no bucket proves protocol equivalence.",
+  "categories": {
+    "Retrieval": {
+      "datasets": 7,
+      "same_revision_datasets": 6,
+      "primary_metric_cells": 21,
+      "main_metric": "ndcg_at_10",
+      "main_metric_descriptive_stats": {
+        "metric_cells": 7,
+        "datasets": 7,
+        "mean_official_x100": 73.01771428571429,
+        "mean_local_x100": 73.15914285714285,
+        "mean_delta_pp": 0.1414285714285721,
+        "mean_absolute_delta_pp": 0.1414285714285721,
+        "maximum_absolute_delta": {
+          "dataset": "SCIDOCS",
+          "metric": "ndcg_at_10",
+          "official_x100": 23.365,
+          "local_x100": 23.651,
+          "delta_local_minus_official_pp": 0.28600000000000014,
+          "dataset_revision_matches": true
+        }
+      },
+      "largest_absolute_primary_metric_delta": {
+        "dataset": "LegalBenchCorporateLobbying",
+        "metric": "nauc_ndcg_at_10_max",
+        "official_x100": 47.535500000000006,
+        "local_x100": 44.346999999999994,
+        "delta_local_minus_official_pp": -3.188500000000005,
+        "dataset_revision_matches": true
+      },
+      "largest_absolute_same_revision_primary_metric_delta": {
+        "dataset": "LegalBenchCorporateLobbying",
+        "metric": "nauc_ndcg_at_10_max",
+        "official_x100": 47.535500000000006,
+        "local_x100": 44.346999999999994,
+        "delta_local_minus_official_pp": -3.188500000000005,
+        "dataset_revision_matches": true
+      }
+    },
+    "Classification": {
+      "datasets": 5,
+      "same_revision_datasets": 1,
+      "primary_metric_cells": 15,
+      "main_metric": "accuracy",
+      "main_metric_descriptive_stats": {
+        "metric_cells": 5,
+        "datasets": 5,
+        "mean_official_x100": 82.12256000000001,
+        "mean_local_x100": 82.89712,
+        "mean_delta_pp": 0.7745599999999975,
+        "mean_absolute_delta_pp": 0.8130399999999982,
+        "maximum_absolute_delta": {
+          "dataset": "SwissJudgementClassification",
+          "metric": "accuracy",
+          "official_x100": 73.1299,
+          "local_x100": 77.0654,
+          "delta_local_minus_official_pp": 3.935499999999992,
+          "dataset_revision_matches": false
+        }
+      },
+      "largest_absolute_primary_metric_delta": {
+        "dataset": "SwissJudgementClassification",
+        "metric": "f1",
+        "official_x100": 65.53909999999999,
+        "local_x100": 69.78020000000001,
+        "delta_local_minus_official_pp": 4.241100000000008,
+        "dataset_revision_matches": false
+      },
+      "largest_absolute_same_revision_primary_metric_delta": {
+        "dataset": "MassiveIntentClassification",
+        "metric": "f1",
+        "official_x100": 75.0723,
+        "local_x100": 75.1007,
+        "delta_local_minus_official_pp": 0.028399999999995096,
+        "dataset_revision_matches": true
+      }
+    },
+    "STS": {
+      "datasets": 11,
+      "same_revision_datasets": 10,
+      "primary_metric_cells": 11,
+      "main_metric": "cosine_spearman",
+      "main_metric_descriptive_stats": {
+        "metric_cells": 11,
+        "datasets": 11,
+        "mean_official_x100": 79.28466363636363,
+        "mean_local_x100": 79.2628,
+        "mean_delta_pp": -0.021863636363636276,
+        "mean_absolute_delta_pp": 0.02688181818181706,
+        "maximum_absolute_delta": {
+          "dataset": "BIOSSES",
+          "metric": "cosine_spearman",
+          "official_x100": 88.20320000000001,
+          "local_x100": 88.0135,
+          "delta_local_minus_official_pp": -0.18970000000000375,
+          "dataset_revision_matches": true
+        }
+      },
+      "largest_absolute_primary_metric_delta": {
+        "dataset": "BIOSSES",
+        "metric": "cosine_spearman",
+        "official_x100": 88.20320000000001,
+        "local_x100": 88.0135,
+        "delta_local_minus_official_pp": -0.18970000000000375,
+        "dataset_revision_matches": true
+      },
+      "largest_absolute_same_revision_primary_metric_delta": {
+        "dataset": "BIOSSES",
+        "metric": "cosine_spearman",
+        "official_x100": 88.20320000000001,
+        "local_x100": 88.0135,
+        "delta_local_minus_official_pp": -0.18970000000000375,
+        "dataset_revision_matches": true
+      }
+    }
+  },
+  "per_metric_aggregates": [
+    {
+      "category": "Retrieval",
+      "metric": "ndcg_at_10",
+      "available_cells": 7,
+      "expected_cells": 7,
+      "all_selected_numeric_descriptive": {
+        "metric_cells": 7,
+        "datasets": 7,
+        "mean_official_x100": 73.01771428571429,
+        "mean_local_x100": 73.15914285714285,
+        "mean_delta_pp": 0.1414285714285721,
+        "mean_absolute_delta_pp": 0.1414285714285721,
+        "maximum_absolute_delta": {
+          "dataset": "SCIDOCS",
+          "metric": "ndcg_at_10",
+          "official_x100": 23.365,
+          "local_x100": 23.651,
+          "delta_local_minus_official_pp": 0.28600000000000014,
+          "dataset_revision_matches": true
+        }
+      },
+      "same_revision_only_version_protocol_unverified": {
+        "metric_cells": 6,
+        "datasets": 6,
+        "mean_official_x100": 69.75816666666667,
+        "mean_local_x100": 69.91766666666666,
+        "mean_delta_pp": 0.15949999999999992,
+        "mean_absolute_delta_pp": 0.15949999999999992,
+        "maximum_absolute_delta": {
+          "dataset": "SCIDOCS",
+          "metric": "ndcg_at_10",
+          "official_x100": 23.365,
+          "local_x100": 23.651,
+          "delta_local_minus_official_pp": 0.28600000000000014,
+          "dataset_revision_matches": true
+        }
+      }
+    },
+    {
+      "category": "Retrieval",
+      "metric": "recall_at_100",
+      "available_cells": 7,
+      "expected_cells": 7,
+      "all_selected_numeric_descriptive": {
+        "metric_cells": 7,
+        "datasets": 7,
+        "mean_official_x100": 83.35042857142857,
+        "mean_local_x100": 83.42085714285714,
+        "mean_delta_pp": 0.07042857142857128,
+        "mean_absolute_delta_pp": 0.07385714285714297,
+        "maximum_absolute_delta": {
+          "dataset": "SCIDOCS",
+          "metric": "recall_at_100",
+          "official_x100": 53.598,
+          "local_x100": 54.103,
+          "delta_local_minus_official_pp": 0.5049999999999999,
+          "dataset_revision_matches": true
+        }
+      },
+      "same_revision_only_version_protocol_unverified": {
+        "metric_cells": 6,
+        "datasets": 6,
+        "mean_official_x100": 80.59766666666667,
+        "mean_local_x100": 80.67983333333333,
+        "mean_delta_pp": 0.0821666666666665,
+        "mean_absolute_delta_pp": 0.0861666666666668,
+        "maximum_absolute_delta": {
+          "dataset": "SCIDOCS",
+          "metric": "recall_at_100",
+          "official_x100": 53.598,
+          "local_x100": 54.103,
+          "delta_local_minus_official_pp": 0.5049999999999999,
+          "dataset_revision_matches": true
+        }
+      }
+    },
+    {
+      "category": "Retrieval",
+      "metric": "nauc_ndcg_at_10_max",
+      "available_cells": 7,
+      "expected_cells": 7,
+      "all_selected_numeric_descriptive": {
+        "metric_cells": 7,
+        "datasets": 7,
+        "mean_official_x100": 54.7102,
+        "mean_local_x100": 54.172,
+        "mean_delta_pp": -0.5382000000000013,
+        "mean_absolute_delta_pp": 0.7239142857142856,
+        "maximum_absolute_delta": {
+          "dataset": "LegalBenchCorporateLobbying",
+          "metric": "nauc_ndcg_at_10_max",
+          "official_x100": 47.535500000000006,
+          "local_x100": 44.346999999999994,
+          "delta_local_minus_official_pp": -3.188500000000005,
+          "dataset_revision_matches": true
+        }
+      },
+      "same_revision_only_version_protocol_unverified": {
+        "metric_cells": 6,
+        "datasets": 6,
+        "mean_official_x100": 54.827283333333334,
+        "mean_local_x100": 54.310116666666666,
+        "mean_delta_pp": -0.5171666666666686,
+        "mean_absolute_delta_pp": 0.7338333333333336,
+        "maximum_absolute_delta": {
+          "dataset": "LegalBenchCorporateLobbying",
+          "metric": "nauc_ndcg_at_10_max",
+          "official_x100": 47.535500000000006,
+          "local_x100": 44.346999999999994,
+          "delta_local_minus_official_pp": -3.188500000000005,
+          "dataset_revision_matches": true
+        }
+      }
+    },
+    {
+      "category": "Classification",
+      "metric": "accuracy",
+      "available_cells": 5,
+      "expected_cells": 5,
+      "all_selected_numeric_descriptive": {
+        "metric_cells": 5,
+        "datasets": 5,
+        "mean_official_x100": 82.12256000000001,
+        "mean_local_x100": 82.89712,
+        "mean_delta_pp": 0.7745599999999975,
+        "mean_absolute_delta_pp": 0.8130399999999982,
+        "maximum_absolute_delta": {
+          "dataset": "SwissJudgementClassification",
+          "metric": "accuracy",
+          "official_x100": 73.1299,
+          "local_x100": 77.0654,
+          "delta_local_minus_official_pp": 3.935499999999992,
+          "dataset_revision_matches": false
+        }
+      },
+      "same_revision_only_version_protocol_unverified": {
+        "metric_cells": 1,
+        "datasets": 1,
+        "mean_official_x100": 79.9311,
+        "mean_local_x100": 79.941,
+        "mean_delta_pp": 0.009899999999996023,
+        "mean_absolute_delta_pp": 0.009899999999996023,
+        "maximum_absolute_delta": {
+          "dataset": "MassiveIntentClassification",
+          "metric": "accuracy",
+          "official_x100": 79.9311,
+          "local_x100": 79.941,
+          "delta_local_minus_official_pp": 0.009899999999996023,
+          "dataset_revision_matches": true
+        }
+      }
+    },
+    {
+      "category": "Classification",
+      "metric": "f1",
+      "available_cells": 5,
+      "expected_cells": 5,
+      "all_selected_numeric_descriptive": {
+        "metric_cells": 5,
+        "datasets": 5,
+        "mean_official_x100": 75.3853,
+        "mean_local_x100": 76.24126000000001,
+        "mean_delta_pp": 0.8559599999999999,
+        "mean_absolute_delta_pp": 0.8911599999999996,
+        "maximum_absolute_delta": {
+          "dataset": "SwissJudgementClassification",
+          "metric": "f1",
+          "official_x100": 65.53909999999999,
+          "local_x100": 69.78020000000001,
+          "delta_local_minus_official_pp": 4.241100000000008,
+          "dataset_revision_matches": false
+        }
+      },
+      "same_revision_only_version_protocol_unverified": {
+        "metric_cells": 1,
+        "datasets": 1,
+        "mean_official_x100": 75.0723,
+        "mean_local_x100": 75.1007,
+        "mean_delta_pp": 0.028399999999995096,
+        "mean_absolute_delta_pp": 0.028399999999995096,
+        "maximum_absolute_delta": {
+          "dataset": "MassiveIntentClassification",
+          "metric": "f1",
+          "official_x100": 75.0723,
+          "local_x100": 75.1007,
+          "delta_local_minus_official_pp": 0.028399999999995096,
+          "dataset_revision_matches": true
+        }
+      }
+    },
+    {
+      "category": "Classification",
+      "metric": "f1_weighted",
+      "available_cells": 5,
+      "expected_cells": 5,
+      "all_selected_numeric_descriptive": {
+        "metric_cells": 5,
+        "datasets": 5,
+        "mean_official_x100": 82.51638,
+        "mean_local_x100": 83.2283,
+        "mean_delta_pp": 0.7119199999999992,
+        "mean_absolute_delta_pp": 0.7485199999999992,
+        "maximum_absolute_delta": {
+          "dataset": "SwissJudgementClassification",
+          "metric": "f1_weighted",
+          "official_x100": 75.2829,
+          "local_x100": 78.86149999999999,
+          "delta_local_minus_official_pp": 3.5785999999999984,
+          "dataset_revision_matches": false
+        }
+      },
+      "same_revision_only_version_protocol_unverified": {
+        "metric_cells": 1,
+        "datasets": 1,
+        "mean_official_x100": 78.1227,
+        "mean_local_x100": 78.1357,
+        "mean_delta_pp": 0.012999999999996348,
+        "mean_absolute_delta_pp": 0.012999999999996348,
+        "maximum_absolute_delta": {
+          "dataset": "MassiveIntentClassification",
+          "metric": "f1_weighted",
+          "official_x100": 78.1227,
+          "local_x100": 78.1357,
+          "delta_local_minus_official_pp": 0.012999999999996348,
+          "dataset_revision_matches": true
+        }
+      }
+    },
+    {
+      "category": "STS",
+      "metric": "cosine_spearman",
+      "available_cells": 11,
+      "expected_cells": 11,
+      "all_selected_numeric_descriptive": {
+        "metric_cells": 11,
+        "datasets": 11,
+        "mean_official_x100": 79.28466363636363,
+        "mean_local_x100": 79.2628,
+        "mean_delta_pp": -0.021863636363636276,
+        "mean_absolute_delta_pp": 0.02688181818181706,
+        "maximum_absolute_delta": {
+          "dataset": "BIOSSES",
+          "metric": "cosine_spearman",
+          "official_x100": 88.20320000000001,
+          "local_x100": 88.0135,
+          "delta_local_minus_official_pp": -0.18970000000000375,
+          "dataset_revision_matches": true
+        }
+      },
+      "same_revision_only_version_protocol_unverified": {
+        "metric_cells": 10,
+        "datasets": 10,
+        "mean_official_x100": 84.91541,
+        "mean_local_x100": 84.8943,
+        "mean_delta_pp": -0.02110999999999974,
+        "mean_absolute_delta_pp": 0.0266299999999986,
+        "maximum_absolute_delta": {
+          "dataset": "BIOSSES",
+          "metric": "cosine_spearman",
+          "official_x100": 88.20320000000001,
+          "local_x100": 88.0135,
+          "delta_local_minus_official_pp": -0.18970000000000375,
+          "dataset_revision_matches": true
+        }
+      }
+    }
+  ],
+  "runtime_audit": {
+    "local": {
+      "actual_parameter_dtypes": {
+        "torch.bfloat16": 23
+      },
+      "shared_dynamic_batching_policy": {
+        "candidate_reduction": "integer half",
+        "deduplication": "none; native MTEB encode calls and repetitions retained",
+        "max_attention": 64000000,
+        "max_sentences": 512,
+        "max_tokens": 16384,
+        "oom_reduction": "recursive half; singleton OOM propagates",
+        "output_assembly": "CPU; MTEB converts retrieval tensors to CPU NumPy",
+        "pad_multiple": 8,
+        "physical_order": "stable ascending token length; native character re-sort disabled",
+        "singleton_budget_exception": true,
+        "stable_sort": "ascending token length"
+      },
+      "shared_installed_packages": {
+        "datasets": "2.19.0",
+        "laplace": null,
+        "mteb": "1.38.9",
+        "numpy": "2.3.1",
+        "pec": null,
+        "sentence_transformers": "3.3.1",
+        "tabulate": "0.9.0",
+        "torch": "2.5.1",
+        "tqdm": "4.67.1",
+        "transformers": "4.51.3"
+      },
+      "evidence": "Each authoritative local request records encoding.actual_dtype after loading the model and its batching policy; all 23 agree."
+    },
+    "official": {
+      "exact_task_subset_split_version_run_settings_records": 3,
+      "missing_exact_run_settings_datasets": [
+        "SCIDOCS",
+        "LegalBenchCorporateLobbying",
+        "BelebeleRetrieval",
+        "WikipediaRetrievalMultilingual",
+        "StackOverflowQA",
+        "FinancialPhrasebankClassification",
+        "SwissJudgementClassification",
+        "PoemSentimentClassification",
+        "MassiveIntentClassification",
+        "TweetTopicSingleClassification",
+        "STSBenchmark",
+        "FinParaSTS",
+        "SICK-R",
+        "STS22.v2",
+        "SemRel24STS",
+        "STS12",
+        "STS13",
+        "STS14",
+        "STS15",
+        "STS17"
+      ],
+      "matching_run_settings": {
+        "MedicalQARetrieval": [
+          {
+            "task": "MedicalQARetrieval",
+            "splits": [
+              "test"
+            ],
+            "version": {
+              "mteb": "2.26.11",
+              "torch": "2.14.1",
+              "sentence-transformers": "6.1.0",
+              "flash-attn": null,
+              "transformers": "5.20.1"
+            },
+            "encode_kwargs": {
+              "batch_size": 16
+            },
+            "subsets": [
+              "default"
+            ]
+          }
+        ],
+        "NFCorpus": [
+          {
+            "task": "NFCorpus",
+            "splits": [
+              "test"
+            ],
+            "version": {
+              "mteb": "2.26.11",
+              "torch": "2.14.1",
+              "sentence-transformers": "6.1.0",
+              "flash-attn": null,
+              "transformers": "5.20.1"
+            },
+            "encode_kwargs": {
+              "batch_size": 16
+            },
+            "subsets": [
+              "default"
+            ]
+          }
+        ],
+        "BIOSSES": [
+          {
+            "task": "BIOSSES",
+            "splits": [
+              "test"
+            ],
+            "version": {
+              "mteb": "2.26.20",
+              "torch": "2.14.1",
+              "sentence-transformers": "6.1.0",
+              "flash-attn": null,
+              "transformers": "5.19.0"
+            },
+            "encode_kwargs": {
+              "batch_size": 32
+            },
+            "subsets": [
+              "default"
+            ]
+          }
+        ]
+      },
+      "excluded_same_task_run_settings": [
+        {
+          "task": "MassiveIntentClassification",
+          "splits": [
+            "test",
+            "validation"
+          ],
+          "version": {
+            "mteb": "2.18.0",
+            "torch": "2.12.1",
+            "sentence-transformers": "5.6.0",
+            "flash-attn": null,
+            "transformers": "5.13.0"
+          },
+          "encode_kwargs": {
+            "batch_size": 32
+          },
+          "subsets": [
+            "ja"
+          ]
+        }
+      ],
+      "actual_weight_dtype": "not_recorded",
+      "model_meta_output_dtypes": "float32",
+      "model_meta_loader_kwargs_nonprompts": {
+        "instruction_template": "<function instruction_template at 0x7c7cb45f6020>",
+        "apply_instruction_to_passages": false
+      },
+      "model_meta_experiment_kwargs": null,
+      "interpretation": "run_settings.jsonl provides subset/split/version and encode batch size for only three exact selected units; no actual weight dtype is recorded. model_meta.output_dtypes is model metadata, not proof of arithmetic precision for these runs. No selected-run dtype is inferred from it.",
+      "run_settings_source_url": "https://github.com/embeddings-benchmark/results/blob/main/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/run_settings.jsonl",
+      "model_meta_source_url": "https://github.com/embeddings-benchmark/results/blob/main/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/model_meta.json"
+    }
+  }
+}
