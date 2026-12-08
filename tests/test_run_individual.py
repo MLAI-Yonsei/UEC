@@ -212,10 +212,25 @@ def test_dependency_report_reads_the_evaluation_install_file(
     namespace = runpy.run_path(str(RUNNER))
     report = namespace["runtime_report"]
     monkeypatch.setitem(report.__globals__, "PROJECT_ROOT", tmp_path)
-    (tmp_path / "requirements.txt").write_text("torch==2.5.1\ntransformers==4.49.0\n")
-    (tmp_path / "requirements-harrier.txt").write_text("torch==2.5.1\ntransformers==4.51.3\n")
-    (tmp_path / "requirements-harrier-eval.txt").write_text("torch==2.5.2\ntransformers==4.51.3\n")
+    (tmp_path / "requirements.txt").write_text("torch==2.5.2\ntransformers==4.51.3\n")
+    (tmp_path / "configs").mkdir()
+    (tmp_path / "configs/uec_main_reference.json").write_text(json.dumps({
+        "requirements_sha256": "original-main-file-hash",
+        "pins": {"torch": "2.5.1", "transformers": "4.49.0"},
+    }))
     assert report().get("evaluation_pins", {}).get("torch") == "2.5.2"
+
+
+def test_default_install_preserves_the_completed_harrier_runtime():
+    root = RUNNER.parents[1]
+    actual = dict(line.strip().split("==", 1)
+                  for line in (root / "requirements.txt").read_text().splitlines()
+                  if line.strip() and not line.lstrip().startswith("#"))
+    provenance = json.loads((root / "reports/harrier-0.6b/2026-12-08/provenance.json").read_text())
+    expected = {key: value.split("+", 1)[0]
+                for key, value in provenance[0]["installed_packages"].items()
+                if key not in ("laplace", "pec")}
+    assert actual == expected
 
 
 def test_reference_encoding_maps_query_and_sts_prompts_without_touching_metrics(

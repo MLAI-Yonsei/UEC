@@ -79,7 +79,7 @@ def main():
         print(json.dumps(request,indent=2,ensure_ascii=False))
         return
     if runtime['evaluation_mismatches']:
-        parser.error('Use the pinned shared requirements-harrier-eval.txt runtime')
+        parser.error('Use the pinned shared requirements.txt runtime')
     import mteb
     if args.check_protocol:
         tasks=[mteb.get_task(name,hf_subsets=[s['hf_subset']],eval_splits=[s['split']])
@@ -93,7 +93,8 @@ def main():
     sources=[Path(__file__),native.PROJECT_ROOT/'exp_mteb/budgeted_encoding.py',
              native.PROJECT_ROOT/'exp_mteb/classification_auroc.py',Path(native.__file__),
              policy_file,native.PROJECT_ROOT/'configs/harrier_0_6b_reference_encoding.json',
-             native.PROJECT_ROOT/'requirements-harrier-eval.txt']
+             native.PROJECT_ROOT/'requirements.txt',
+             native.PROJECT_ROOT/'configs/uec_main_reference.json']
     request.update(output_folder=str(output),state='starting',source_sha256={
         str(p.relative_to(native.PROJECT_ROOT)):hashlib.sha256(p.read_bytes()).hexdigest()
         for p in sources})

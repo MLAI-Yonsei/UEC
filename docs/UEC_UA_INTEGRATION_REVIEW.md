@@ -290,7 +290,7 @@ query cache·score_block (`LOCAL_UA_SOURCE/x_uec/tools/uec_bridge.py:145`)입니
 | 새 LayerNorm 및 중간 층 재계산 | [uec.py:23](https://github.com/MLAI-Yonsei/UEC/blob/1235269c727832a5d17bb1cefba80ce125eb2912/uec.py#L23), [forward](https://github.com/MLAI-Yonsei/UEC/blob/1235269c727832a5d17bb1cefba80ce125eb2912/uec.py#L166) | `hidden_states[10]`/layer[11] 대응, mask 누락, 새 norm 삽입을 검토. Stage1 mean이 native mean과 같은지 먼저 검증 |
 | LA 실행기 import | [fit_la.py:31](https://github.com/MLAI-Yonsei/UEC/blob/1235269c727832a5d17bb1cefba80ce125eb2912/exp_mteb/fit_la.py#L31), [la_utils.py](https://github.com/MLAI-Yonsei/UEC/blob/1235269c727832a5d17bb1cefba80ce125eb2912/utils/la_utils.py) | 현재 la_utils에 evaluate_model 정의가 없음. 외부 수정 없이 실행 가능한 인터페이스를 복원해야 함 |
 | posterior 파라미터 범위 | [EmbeddingModel.py:53](https://github.com/MLAI-Yonsei/UEC/blob/1235269c727832a5d17bb1cefba80ce125eb2912/utils/EmbeddingModel.py#L53), [저장](https://github.com/MLAI-Yonsei/UEC/blob/1235269c727832a5d17bb1cefba80ce125eb2912/exp_mteb/fit_la.py#L143) | 마지막 output의 dense weight·bias·LayerNorm을 모두 풀면서 downstream은 dense weight 크기만 가정. 파라미터 이름·shape·offset으로 선택해 저장 |
-| 환경 | [실행용 requirements](../requirements-harrier-eval.txt) | 현재 공유 환경은 단독 평가를 검증한 환경. LA fitting library/backend 실행은 별도 복원·검증 필요 |
+| 환경 | [실행용 requirements](../requirements.txt) | 현재 공유 환경은 단독 평가를 검증한 환경. LA fitting library/backend 실행은 별도 복원·검증 필요 |
 
 위는 정적 소스 점검입니다. 원격 원본 실험에서 별도 패치·필터링한 artifact를
 사용했는지는 확인하지 않았습니다. 현재 단독 평가의 native Harrier mean을

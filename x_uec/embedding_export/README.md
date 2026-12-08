@@ -25,9 +25,11 @@ At the repository root, `python -m x_uec.embedding_export` is equivalent. Replac
 paths with your own writable `/data1` or `/data2` locations. `--cache-dir` points to
 the Hugging Face hub cache containing the pinned snapshots. Omit `--offline` only
 when downloading missing pinned public assets is intended. Python 3.11 and the
-versions in [requirements.txt](requirements.txt) match the fitted reference
+versions in [the legacy profile](../../requirements/legacy-x-uec.txt) match the fitted reference
 runtime. Use a project virtual environment on `/data1` or `/data2`; install with
-`PIP_CACHE_DIR=/data1/claire/cache/pip python -m pip install -r embedding_export/requirements.txt`.
+`PIP_CACHE_DIR=/data1/claire/cache/pip python -m pip install -r ../requirements/legacy-x-uec.txt`
+from the `x_uec` directory. The former export-specific file is consolidated into
+this legacy profile with all seven required versions unchanged.
 
 Each JSONL line has `row_id` (a unique nonempty string) and `text` (a string):
 

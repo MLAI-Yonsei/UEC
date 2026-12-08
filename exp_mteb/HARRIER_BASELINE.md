@@ -120,9 +120,9 @@ fallback으로 연결합니다. 23개에 대한 30개 prompt 키가 native 검�
 
 ## 의존성 파일
 
-`requirements.txt`는 main과 **바이트 단위로 동일**하게 보존했습니다.
-`requirements-harrier.txt`는 대조용으로 그 10개 패키지를 모두 유지하고 다음
-한 항목만 변경합니다.
+기본 설치 파일은 저장소 루트의 **`requirements.txt` 하나**입니다. 완료한
+23개 평가 환경의8개 패키지 버전을 그대로 사용합니다. 그중7개는 UEC main의
+고정 버전과 같고, Qwen3 지원을 위해 Transformers만 다릅니다.
 
 | 패키지 | main | Harrier 실행용 |
 | --- | --- | --- |
@@ -131,16 +131,16 @@ fallback으로 연결합니다. 23개에 대한 30개 prompt 키가 native 검�
 Harrier-0.6B의 [모델 설정](https://huggingface.co/microsoft/harrier-oss-v1-0.6b/blob/main/config.json)은
 `qwen3`인데, [Transformers 4.49.0](https://github.com/huggingface/transformers/blob/v4.49.0/src/transformers/models/auto/configuration_auto.py)에는
 Qwen3 지원이 없습니다. 따라서 **전체 실행 환경까지 main과 완전히 동일한
-상태는 아닙니다.** 나머지 9개 직접 의존성은 main의 고정 버전을 사용합니다.
-main이 고정하지 않은 전이 의존성까지 동일하다고 주장하지 않습니다.
+상태는 아닙니다.** main이 고정하지 않은 전이 의존성까지 동일하다고 주장하지
+않습니다. 단독 평가가 import하지 않는 `laplace`와 `pec`는 설치 대상에서
+제외했습니다. LA fitting 환경의 복원·검증은 별도 과제입니다.
 
-실제 단독 평가의 설치 파일은 `requirements-harrier-eval.txt`입니다.
-대조용 파일에서 **단독 평가가 import하지 않는 `laplace`와 `pec`만 제외**한
-8개 버전을 사용합니다. 이 두 이름의 PyPI 배포 메타데이터는 각각
-[임상시험 정보 검색](https://pypi.org/project/laplace/0.1/)과
-[Progressive Ensemble Clustering](https://pypi.org/project/pec/2.0.1/)을 설명하므로,
-설치 여부를 UEC LA/PEC 구현의 확보 여부로 해석하지 않습니다.
-LA 피팅이나 앙상블 환경의 복원은 이 단독 평가와 별도 과제입니다.
+main의 원래10개 버전·원본 commit·파일 해시는
+[`configs/uec_main_reference.json`](../configs/uec_main_reference.json)에 기록하고
+런타임 대조에 사용합니다. 설치용 중복 파일은 두지 않습니다.
+테스트 도구는 `requirements-dev.txt`, 과거 X-UEC 환경은
+`requirements/legacy-x-uec.txt` 하나로 관리합니다. 기존 환경 파일의 필수 버전은
+바꾸지 않았고, 과거 실행 provenance와 source snapshot도 그대로 보존합니다.
 
 `--dry_run`에는 설치된 버전과 요구 버전의 차이가 출력됩니다. 실제 평가
 명령은 위 실행용 8개 버전이 맞지 않으면 모델 로딩 전에 중단합니다.
@@ -215,7 +215,7 @@ export TMPDIR=/data1/claire/tmp
 df -h . "$HF_HOME" "$XDG_CACHE_HOME"
 python3.11 -m venv .venv-harrier
 source .venv-harrier/bin/activate
-python -m pip install -r requirements-harrier-eval.txt
+python -m pip install -r requirements.txt
 ```
 
 이 `.venv-harrier`는 **23개 데이터셋 전체에 공통으로 쓰는 환경**입니다.

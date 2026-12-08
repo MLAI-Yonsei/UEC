@@ -64,16 +64,18 @@ def configure_storage():
 
 
 def runtime_report(model_name="microsoft/harrier-oss-v1-0.6b"):
-    main_file = PROJECT_ROOT / "requirements.txt"
+    evaluation_file = PROJECT_ROOT / "requirements.txt"
+    main_reference = json.loads((PROJECT_ROOT / "configs/uec_main_reference.json").read_text())
 
     def read_pins(filename):
         return dict(line.strip().split("==", 1)
                     for line in (PROJECT_ROOT / filename).read_text().splitlines()
                     if line.strip() and not line.lstrip().startswith("#"))
 
-    main_pins = read_pins("requirements.txt")
-    harrier_reference = read_pins("requirements-harrier.txt")
-    expected = read_pins("requirements-harrier-eval.txt")
+    main_pins = main_reference["pins"]
+    expected = read_pins("requirements.txt")
+    harrier_reference = dict(main_pins)
+    harrier_reference["transformers"] = expected["transformers"]
     is_harrier = model_name.lower().rstrip("/") == "microsoft/harrier-oss-v1-0.6b"
     reference = harrier_reference if is_harrier else main_pins
     if not is_harrier:
@@ -91,7 +93,9 @@ def runtime_report(model_name="microsoft/harrier-oss-v1-0.6b"):
 
     full_mismatches, evaluation_mismatches = mismatches(reference), mismatches(expected)
     return {
-        "main_requirements_sha256": hashlib.sha256(main_file.read_bytes()).hexdigest(),
+        "main_requirements_sha256": main_reference["requirements_sha256"],
+        "evaluation_requirements_sha256": hashlib.sha256(evaluation_file.read_bytes()).hexdigest(),
+        "main_requirements_source": main_reference.get("source_url"),
         "main_pins": main_pins,
         "profile": "harrier" if is_harrier else "main",
         "harrier_reference_pins": harrier_reference,
@@ -233,9 +237,9 @@ def main():
     # Inspection may use the existing reproduction environment; evaluation
     # requires the declared pins rather than silently mixing runtimes.
     if request["runtime"]["installed"]["mteb"] != "1.38.9":
-        parser.error("MTEB 1.38.9 is required; install requirements-harrier-eval.txt")
+        parser.error("MTEB 1.38.9 is required; install requirements.txt")
     if not args.check_protocol and request["runtime"]["evaluation_mismatches"]:
-        parser.error("Evaluation runtime differs from its declared pins; inspect --dry_run and requirements-harrier-eval.txt")
+        parser.error("Evaluation runtime differs from its declared pins; inspect --dry_run and requirements.txt")
 
     import mteb
 

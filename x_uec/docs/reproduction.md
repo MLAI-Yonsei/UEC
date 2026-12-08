@@ -6,7 +6,7 @@
 
 ## 모델과 환경
 
-Python 3.11과 [requirements-full.txt](../requirements-full.txt)를 사용합니다. torch 2.6.0, transformers 4.51.3, sentence-transformers 5.2.2로 세 모델을 같은 환경에서 실행합니다. Linux CUDA GPU 한 장을 사용하며 현재 실행 전 검사는 총 메모리 46,000MiB 이상, 사용량 1,024MiB 이하, 사용 중인 계산 프로세스 없음입니다. 기존 프로세스를 종료하지 않습니다. FP64 미분·분산 계산이 포함되어 GPU 종류에 따라 시간이 크게 달라집니다.
+Python 3.11과 [legacy 설치 프로필](../../requirements/legacy-x-uec.txt)을 사용합니다. torch 2.6.0, transformers 4.51.3, sentence-transformers 5.2.2로 세 모델을 같은 환경에서 실행합니다. Linux CUDA GPU 한 장을 사용하며 현재 실행 전 검사는 총 메모리 46,000MiB 이상, 사용량 1,024MiB 이하, 사용 중인 계산 프로세스 없음입니다. 기존 프로세스를 종료하지 않습니다. FP64 미분·분산 계산이 포함되어 GPU 종류에 따라 시간이 크게 달라집니다.
 
 PyTorch 기본 설치가 서버 CUDA 드라이버와 맞지 않으면 [PyTorch 공식 설치 안내](https://pytorch.org/get-started/locally/)에 따라 **2.6.0에 맞는 CUDA wheel**을 같은 환경에 설치하세요. 다른 패키지를 임의 업그레이드하기보다 새 환경에서 고정 버전을 쓰는 것을 권장합니다.
 

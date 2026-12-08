@@ -10,8 +10,26 @@ LA fitting·UA 정렬 학습·UEC 2/3단계 평가는 아직 실행하지 않았
 
 평가는 MTEB 1.38.9, `dtype=auto`(실제 BF16), 토큰 길이에 따른 동적 배치를
 사용합니다. 논문 classification AUROC의 구현 대응과 BIOSSES 공개 점수의
-정확한 재현은 미확정입니다. `requirements.txt`는 UEC main 그대로 유지하고,
-Harrier 단독 평가 환경은 `requirements-harrier-eval.txt`로 분리했습니다.
+정확한 재현은 미확정입니다. 기본 설치 파일은 `requirements.txt` 하나이며,
+완료한 Harrier 단독 평가의8개 패키지 버전을 그대로 사용합니다.
+
+## 설치
+
+Python 3.11 가상환경에서 저장소 루트를 기준으로 실행합니다.
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+| 파일 | 용도 |
+| --- | --- |
+| [requirements.txt](requirements.txt) | 현재 Harrier-0.6B 단독 평가 |
+| [requirements-dev.txt](requirements-dev.txt) | 같은 평가 환경 + 테스트 도구 |
+| [requirements/legacy-x-uec.txt](requirements/legacy-x-uec.txt) | 기존 Qwen/Harrier-270M/GTE CAIA 실행; 별도 가상환경 사용 |
+
+UEC main의 원래 버전 목록과 출처·해시는
+[참조 기록](configs/uec_main_reference.json)에 보관합니다. 설치 파일이 아닙니다.
+기존 X-UEC의 환경은 버전이 달라 현재 Harrier 환경과 합치지 않았습니다.
 
 ## 기존 X-UEC 구현과 과거 실험
 
@@ -28,8 +46,8 @@ Harrier 단독 평가 환경은 `requirements-harrier-eval.txt`로 분리했습�
 참조 소스와 수식 차이를 명시했습니다. 환경·모델·데이터·원시 실행 로그와
 예측 확률은 Git에서 제외하고, `reports/`에는 요약 점수와 provenance만 게시합니다.
 
-아래는 UEC main의 원래 설치·평가 안내입니다. Harrier 단독 평가에는 위의
-Harrier 실행 안내와 별도 의존성 파일을 사용하세요.
+아래는 UEC의 원래 개요와 실험 스크립트 안내입니다. Harrier 단독 평가의
+설치와 실행은 위 안내 및 Harrier 문서를 따릅니다.
 
 ---
 
@@ -48,17 +66,10 @@ Laplace approximation
 3. uncertainty-aware similarity scoring 
 
 
-## 🔧 Installation
-
-To install the required dependencies, please follow the steps in order:
-
-```bash
-# 1. Install the base dependencies
-pip install -r requirements.txt
-
-# 2. Manually install flash-attn (version must match)
-pip install flash-attn==2.7.4.post1
-```
+For the original UEC environment, see the
+[upstream main requirements](https://github.com/MLAI-Yonsei/UEC/blob/1235269c727832a5d17bb1cefba80ce125eb2912/requirements.txt).
+The current root requirements cover the verified Harrier single-model evaluation;
+LA fitting and UA integration require the checks described in the integration review.
 
 ## ▶️ Running Scripts
 

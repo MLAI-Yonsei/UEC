@@ -6,7 +6,7 @@
 
 **UEC 논문 Table 1·2·3과 공개 코드의 20개 데이터셋을 그대로 사용하고, MedicalQARetrieval·NFCorpus·BIOSSES만 추가합니다.**
 
-UEC 원본 `requirements.txt`와 같은 MTEB 1.38.9를 사용합니다. 원래 UEC가 언어나 평가 split을 따로 줄이지 않고 실행하므로, 해당 버전의 공식 언어 subset과 평가 split을 모두 유지합니다. 23개 태스크 이름은 실제로 556개의 언어·split 단위가 됩니다.
+UEC 원본 main과 같은 MTEB 1.38.9를 사용합니다. 기존 X-UEC의 설치 프로필은 `requirements/legacy-x-uec.txt`입니다. 이 과거 실행 경로는 언어나 평가 split을 따로 줄이지 않고 실행하므로, 해당 버전의 공식 언어 subset과 평가 split을 모두 유지합니다. 23개 태스크 이름은 실제로 556개의 언어·split 단위가 됩니다. 현재 Harrier-0.6B의23개 선택 subset baseline과는 다른 실행 경로입니다.
 
 | 구분 | 원래 UEC 데이터셋 | 추가 데이터셋 |
 |---|---|---|

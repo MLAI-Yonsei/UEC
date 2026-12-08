@@ -16,11 +16,11 @@ cd UEC-X-UEC
 python3.11 -m venv .venv-xuec
 source .venv-xuec/bin/activate
 PIP_CACHE_DIR=/data2/xuec-pip-cache \
-  python -m pip install -r x_uec/requirements-full.txt
+  python -m pip install -r requirements/legacy-x-uec.txt
 cd x_uec
 ```
 
-저장소 자체도 `/data1` 또는 `/data2` 아래에 clone하세요. 위 `/data2/xuec-pip-cache`와 아래 작업 경로는 **자신이 쓸 수 있는 경로**로 바꾸세요. CUDA 드라이버에 맞는 PyTorch 설치가 필요한 환경은 [환경·재현 안내](docs/reproduction.md)를 참고하세요. 기존 UEC용 루트 `requirements.txt`와 섞지 않고 이 환경을 사용합니다.
+저장소 자체도 `/data1` 또는 `/data2` 아래에 clone하세요. 위 `/data2/xuec-pip-cache`와 아래 작업 경로는 **자신이 쓸 수 있는 경로**로 바꾸세요. CUDA 드라이버에 맞는 PyTorch 설치가 필요한 환경은 [환경·재현 안내](docs/reproduction.md)를 참고하세요. 현재 Harrier-0.6B 단독 평가용 루트 `requirements.txt`와 별도 가상환경을 사용합니다. 이전 full/export/NumPy-only 의존성 파일은 같은 legacy 설치 프로필로 통합했습니다.
 
 ## 1. 실제 자료로 입력 만들기
 

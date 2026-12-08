@@ -1,4 +1,4 @@
-# Python 3.11; one environment for all three public model paths.
+# Legacy Qwen/Harrier-270M/GTE CAIA environment; use a separate Python 3.11 venv.
 numpy==2.3.5
 torch==2.6.0
 transformers==4.51.3

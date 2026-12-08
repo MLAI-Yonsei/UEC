@@ -1,2 +1,3 @@
-# Optional test tooling; the eight evaluation pins remain unchanged.
+# Evaluation environment plus optional test tooling.
+-r requirements.txt
 pytest==9.0.3

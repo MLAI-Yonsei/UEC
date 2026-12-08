@@ -6,7 +6,7 @@
 **실제 UEC 자료로 정렬하기 위해 먼저 실행할 필요는 없습니다.**
 합성 예제가 만든 파일은 실제 실험의 입력으로 사용하지 않습니다.
 
-README의 `requirements-full.txt`를 설치한 환경에서, `x_uec/`로 이동해 실행합니다. 전체 테스트에는 실제 모델을 내려받지 않는 작은 PyTorch 미분 검산도 포함됩니다. NumPy만 있는 환경에서는 `python -m unittest test_caia test_covariance_ops test_examples test_objective_contract`로 기존 정렬·공분산 점검만 실행할 수 있습니다.
+루트의 `requirements/legacy-x-uec.txt`를 설치한 환경에서, `x_uec/`로 이동해 실행합니다. 전체 테스트에는 실제 모델을 내려받지 않는 작은 PyTorch 미분 검산도 포함됩니다. NumPy만 있는 환경에서는 `python -m unittest test_caia test_covariance_ops test_examples test_objective_contract`로 기존 정렬·공분산 점검만 실행할 수 있습니다.
 
 ```bash
 # 수식과 입력 검사를 포함한 테스트
