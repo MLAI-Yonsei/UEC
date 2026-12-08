@@ -1,0 +1,22 @@
+{
+  "datasets": 23,
+  "verified_classifier_supports": 50,
+  "compared_native_metric_cells": 1108,
+  "all_native_values_identical": 1108,
+  "peak_allocated_GiB": {
+    "original": 3.3005003929138184,
+    "upgraded": 2.6858153343200684
+  },
+  "oom_retries": 0,
+  "largest_primary_change": null,
+  "native_primary_cells": 47,
+  "native_primary_cells_identical": 47,
+  "reported_primary_cells": 47,
+  "reported_primary_defined_cells": 45,
+  "reported_primary_undefined_cells": 2,
+  "probability_auroc_cells": 5,
+  "probability_auroc_cells_identical": 5,
+  "probability_auroc_defined_datasets": 3,
+  "observed_classes_auroc_cells_identical": 5,
+  "primary_classification_metric": "auroc_macro_ovr replaces f1_weighted for reporting"
+}

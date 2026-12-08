@@ -55,9 +55,10 @@ def boundary(monkeypatch):
     monkeypatch.setenv("HF_DATASETS_CACHE", "/data2/claire/.cache/huggingface/datasets")
     pins = {
         "datasets": "2.19.0", "laplace": "0.1", "mteb": "1.38.9",
-        "numpy": "2.3.1", "pec": "2.0.1", "sentence_transformers": "3.3.1",
-        "tabulate": "0.9.0", "torch": "2.5.1+cu124", "tqdm": "4.67.1",
-        "transformers": "4.51.3",
+        "numpy": "2.3.1", "pec": "2.0.1", "sentence_transformers": "5.2.2",
+        "tabulate": "0.9.0", "torch": "2.8.0+cu126", "tqdm": "4.67.1",
+        "transformers": "4.57.6", "peft": "0.15.2", "tokenizers": "0.22.2",
+        "sympy": "1.13.3", "scikit-learn": "1.9.1", "scipy": "1.17.1",
     }
     monkeypatch.setattr(importlib.metadata, "version", lambda name: pins[name])
     return calls
@@ -73,7 +74,7 @@ def test_all_dispatches_every_category_to_native_evaluator(monkeypatch, boundary
     assert boundary["tasks"] == ALL_TASKS
     assert boundary["model"] == (MODEL, {
         "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
-        "model_kwargs": {"torch_dtype": "auto"},
+        "model_kwargs": {"dtype": "auto"},
     })
     # Adding custom metrics, splits, language filters, prompts, or similarity
     # here would change the native main evaluation contract.
@@ -226,10 +227,13 @@ def test_default_install_preserves_the_completed_harrier_runtime():
     actual = dict(line.strip().split("==", 1)
                   for line in (root / "requirements.txt").read_text().splitlines()
                   if line.strip() and not line.lstrip().startswith("#"))
-    provenance = json.loads((root / "reports/harrier-0.6b/2026-12-08/provenance.json").read_text())
-    expected = {key: value.split("+", 1)[0]
-                for key, value in provenance[0]["installed_packages"].items()
-                if key not in ("laplace", "pec")}
+    packages = json.loads((root / "reports/harrier-0.6b/2026-12-08-upgraded/upgraded_packages.json").read_text())
+    normalized = {name.lower().replace("-", "_"): version.split("+", 1)[0]
+                  for name, version in packages}
+    package_names = ["datasets", "mteb", "numpy", "peft", "scikit-learn", "scipy",
+                     "sentence_transformers", "sympy", "tabulate", "tokenizers",
+                     "torch", "tqdm", "transformers"]
+    expected = {name: normalized[name.replace("-", "_")] for name in package_names}
     assert actual == expected
 
 

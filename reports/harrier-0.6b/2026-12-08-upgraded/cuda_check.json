@@ -1,0 +1,8 @@
+{
+  "torch": "2.8.0+cu126",
+  "cuda": "12.6",
+  "driver_gpu": "NVIDIA RTX A6000",
+  "dtype": "torch.bfloat16",
+  "cuda_bfloat16_sdpa": "passed",
+  "original_artifacts_unchanged": true
+}

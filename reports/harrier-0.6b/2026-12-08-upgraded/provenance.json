@@ -1,0 +1,1859 @@
+[
+  {
+    "dataset": "SwissJudgementClassification",
+    "native_result_sha256": "923404202a16f39cf874fc2f36fda6055700f85de620781da11ff62d9a44e07a",
+    "request_sha256": "c8f6de7f62ccd7bdd4c3c16ef9904508562264880a5451561a3b99582a85d424",
+    "evaluated_source_sha256": {
+      "exp_mteb/run_paper.py": "437f9804ff005fc4e9794c4de1d7aaff2971a5f40b14bbddbb0ead204e574e5c",
+      "exp_mteb/budgeted_encoding.py": "6ae547eef25c9d492971c1ec44489a3e840c3003cef2305b5e5a4132d9cc6a45",
+      "exp_mteb/classification_auroc.py": "09ade9232efcfc419bc2b2025232e21c893bb4d085966e49e0d591f62b1d4828",
+      "exp_mteb/run_individual.py": "5ad27ca058743bdcf796f03d58119c87706800f1bd64afa6c77e5a03a72ace60",
+      "configs/uec_paper_reporting.json": "0a903b8f1d08ea808467a2bf8575a816f550ba4762e4ee98cbb9d63fcefa5555",
+      "configs/harrier_0_6b_reference_encoding.json": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "requirements.txt": "42220c780806f37d692eabd74e725d504100db80cf0aa0d8fe6910707ae25566",
+      "configs/uec_main_reference.json": "af1ba5c49aa49aa2ef703e724fbec06ef3f617cb28a3f65feed26791b3765e1f",
+      "exp_mteb/run_paper_numpy_compat.py": "57ecebaef6d1d42226d43b55c9991806dbe4bf022fa77e2cce79c46ca65dca3d",
+      "exp_mteb/datasets_numpy_compat.py": "ef6afaea15ed43062fa74ceb120008877b50fbe7d4dc2efb510a04023e241e04"
+    },
+    "encoding": {
+      "profile": "harrier_reference",
+      "dtype": "auto",
+      "prompts": {
+        "SwissJudgementClassification": "Instruct: Given a news article, categorized it into approval or dismissal\nQuery:"
+      },
+      "model_options": {
+        "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+        "model_kwargs": {
+          "dtype": "auto"
+        }
+      },
+      "source": "configs/harrier_0_6b_reference_encoding.json",
+      "source_sha256": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "source_model_metadata": "https://github.com/embeddings-benchmark/results/blob/4b7e36baa0062362f27801217cb416dbab4b40f0/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/model_meta.json",
+      "actual_dtype": "torch.bfloat16"
+    },
+    "batching": {
+      "max_sentences": 512,
+      "max_tokens": 16384,
+      "max_attention": 64000000,
+      "pad_multiple": 8,
+      "stable_sort": "ascending token length",
+      "candidate_reduction": "integer half",
+      "singleton_budget_exception": true,
+      "oom_reduction": "recursive half; singleton OOM propagates",
+      "physical_order": "stable ascending token length; native character re-sort disabled",
+      "output_assembly": "CPU; MTEB converts retrieval tensors to CPU NumPy",
+      "deduplication": "none; native MTEB encode calls and repetitions retained"
+    },
+    "installed_packages": {
+      "datasets": "2.19.0",
+      "laplace": null,
+      "mteb": "1.38.9",
+      "numpy": "2.3.1",
+      "pec": null,
+      "peft": "0.15.2",
+      "sentence_transformers": "5.2.2",
+      "sympy": "1.13.3",
+      "tabulate": "0.9.0",
+      "tokenizers": "0.22.2",
+      "torch": "2.8.0+cu126",
+      "tqdm": "4.67.1",
+      "transformers": "4.57.6"
+    },
+    "resolved_tasks": [
+      {
+        "name": "SwissJudgementClassification",
+        "kind": "Classification",
+        "hf_subsets": [
+          "fr"
+        ],
+        "eval_splits": [
+          "test"
+        ],
+        "seed": 42,
+        "dataset": {
+          "path": "rcds/swiss_judgment_prediction",
+          "revision": "29806f87bba4f23d0707d3b6d9ea5432afefbe2f",
+          "trust_remote_code": true
+        },
+        "evaluation_units": 1,
+        "classifier": "logReg",
+        "n_experiments": 10,
+        "samples_per_label": 8
+      }
+    ],
+    "runtime_compatibility": {
+      "kind": "datasets 2.19 NumPy 2 copy semantics",
+      "behavior": "formatter np.array(copy=False) -> copy=None; no sampling or row changes",
+      "versions_unchanged": true,
+      "copy_false_relaxed": 0,
+      "numpy_version": "2.3.1",
+      "scope": "datasets.formatting.formatting only; global numpy unchanged"
+    }
+  },
+  {
+    "dataset": "StackOverflowQA",
+    "native_result_sha256": "fbed1566ef8fbcd2563432cd0c66b18822712fd71a8a5e6b97e8a072d103a465",
+    "request_sha256": "08a1f490f1a94968df5b5216de11af67d36f49f9913f1939539613cee77ac092",
+    "evaluated_source_sha256": {
+      "exp_mteb/run_paper.py": "437f9804ff005fc4e9794c4de1d7aaff2971a5f40b14bbddbb0ead204e574e5c",
+      "exp_mteb/budgeted_encoding.py": "6ae547eef25c9d492971c1ec44489a3e840c3003cef2305b5e5a4132d9cc6a45",
+      "exp_mteb/classification_auroc.py": "09ade9232efcfc419bc2b2025232e21c893bb4d085966e49e0d591f62b1d4828",
+      "exp_mteb/run_individual.py": "5ad27ca058743bdcf796f03d58119c87706800f1bd64afa6c77e5a03a72ace60",
+      "configs/uec_paper_reporting.json": "0a903b8f1d08ea808467a2bf8575a816f550ba4762e4ee98cbb9d63fcefa5555",
+      "configs/harrier_0_6b_reference_encoding.json": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "requirements.txt": "42220c780806f37d692eabd74e725d504100db80cf0aa0d8fe6910707ae25566",
+      "configs/uec_main_reference.json": "af1ba5c49aa49aa2ef703e724fbec06ef3f617cb28a3f65feed26791b3765e1f"
+    },
+    "encoding": {
+      "profile": "harrier_reference",
+      "dtype": "auto",
+      "prompts": {
+        "StackOverflowQA-query": "Instruct: Given a question about coding, retrieval code or passage that can solve user's question\nQuery:",
+        "StackOverflowQA-passage": ""
+      },
+      "model_options": {
+        "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+        "model_kwargs": {
+          "dtype": "auto"
+        }
+      },
+      "source": "configs/harrier_0_6b_reference_encoding.json",
+      "source_sha256": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "source_model_metadata": "https://github.com/embeddings-benchmark/results/blob/4b7e36baa0062362f27801217cb416dbab4b40f0/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/model_meta.json",
+      "actual_dtype": "torch.bfloat16"
+    },
+    "batching": {
+      "max_sentences": 512,
+      "max_tokens": 16384,
+      "max_attention": 64000000,
+      "pad_multiple": 8,
+      "stable_sort": "ascending token length",
+      "candidate_reduction": "integer half",
+      "singleton_budget_exception": true,
+      "oom_reduction": "recursive half; singleton OOM propagates",
+      "physical_order": "stable ascending token length; native character re-sort disabled",
+      "output_assembly": "CPU; MTEB converts retrieval tensors to CPU NumPy",
+      "deduplication": "none; native MTEB encode calls and repetitions retained"
+    },
+    "installed_packages": {
+      "datasets": "2.19.0",
+      "laplace": null,
+      "mteb": "1.38.9",
+      "numpy": "2.3.1",
+      "pec": null,
+      "peft": "0.15.2",
+      "sentence_transformers": "5.2.2",
+      "sympy": "1.13.3",
+      "tabulate": "0.9.0",
+      "tokenizers": "0.22.2",
+      "torch": "2.8.0+cu126",
+      "tqdm": "4.67.1",
+      "transformers": "4.57.6"
+    },
+    "resolved_tasks": [
+      {
+        "name": "StackOverflowQA",
+        "kind": "Retrieval",
+        "hf_subsets": [
+          "default"
+        ],
+        "eval_splits": [
+          "test"
+        ],
+        "seed": 42,
+        "dataset": {
+          "path": "CoIR-Retrieval/stackoverflow-qa",
+          "revision": "db8f169f3894c14a00251061f957b2063eef2bd5"
+        },
+        "evaluation_units": 1
+      }
+    ],
+    "runtime_compatibility": null
+  },
+  {
+    "dataset": "SCIDOCS",
+    "native_result_sha256": "5fd2b024f90224329d9d72a2e9b6c6ab86e04e261b5e8e73bc46717f38b301bd",
+    "request_sha256": "1d9c34311dc063400efa0ec0467741e3efaeab387b4082e0bf8d5a1a2933ec2b",
+    "evaluated_source_sha256": {
+      "exp_mteb/run_paper.py": "437f9804ff005fc4e9794c4de1d7aaff2971a5f40b14bbddbb0ead204e574e5c",
+      "exp_mteb/budgeted_encoding.py": "6ae547eef25c9d492971c1ec44489a3e840c3003cef2305b5e5a4132d9cc6a45",
+      "exp_mteb/classification_auroc.py": "09ade9232efcfc419bc2b2025232e21c893bb4d085966e49e0d591f62b1d4828",
+      "exp_mteb/run_individual.py": "5ad27ca058743bdcf796f03d58119c87706800f1bd64afa6c77e5a03a72ace60",
+      "configs/uec_paper_reporting.json": "0a903b8f1d08ea808467a2bf8575a816f550ba4762e4ee98cbb9d63fcefa5555",
+      "configs/harrier_0_6b_reference_encoding.json": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "requirements.txt": "42220c780806f37d692eabd74e725d504100db80cf0aa0d8fe6910707ae25566",
+      "configs/uec_main_reference.json": "af1ba5c49aa49aa2ef703e724fbec06ef3f617cb28a3f65feed26791b3765e1f"
+    },
+    "encoding": {
+      "profile": "harrier_reference",
+      "dtype": "auto",
+      "prompts": {
+        "SCIDOCS-query": "Instruct: Given a scientific paper title, retrieve paper abstracts that are cited by the given paper\nQuery:",
+        "SCIDOCS-passage": ""
+      },
+      "model_options": {
+        "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+        "model_kwargs": {
+          "dtype": "auto"
+        }
+      },
+      "source": "configs/harrier_0_6b_reference_encoding.json",
+      "source_sha256": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "source_model_metadata": "https://github.com/embeddings-benchmark/results/blob/4b7e36baa0062362f27801217cb416dbab4b40f0/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/model_meta.json",
+      "actual_dtype": "torch.bfloat16"
+    },
+    "batching": {
+      "max_sentences": 512,
+      "max_tokens": 16384,
+      "max_attention": 64000000,
+      "pad_multiple": 8,
+      "stable_sort": "ascending token length",
+      "candidate_reduction": "integer half",
+      "singleton_budget_exception": true,
+      "oom_reduction": "recursive half; singleton OOM propagates",
+      "physical_order": "stable ascending token length; native character re-sort disabled",
+      "output_assembly": "CPU; MTEB converts retrieval tensors to CPU NumPy",
+      "deduplication": "none; native MTEB encode calls and repetitions retained"
+    },
+    "installed_packages": {
+      "datasets": "2.19.0",
+      "laplace": null,
+      "mteb": "1.38.9",
+      "numpy": "2.3.1",
+      "pec": null,
+      "peft": "0.15.2",
+      "sentence_transformers": "5.2.2",
+      "sympy": "1.13.3",
+      "tabulate": "0.9.0",
+      "tokenizers": "0.22.2",
+      "torch": "2.8.0+cu126",
+      "tqdm": "4.67.1",
+      "transformers": "4.57.6"
+    },
+    "resolved_tasks": [
+      {
+        "name": "SCIDOCS",
+        "kind": "Retrieval",
+        "hf_subsets": [
+          "default"
+        ],
+        "eval_splits": [
+          "test"
+        ],
+        "seed": 42,
+        "dataset": {
+          "path": "mteb/scidocs",
+          "revision": "f8c2fcf00f625baaa80f62ec5bd9e1fff3b8ae88"
+        },
+        "evaluation_units": 1
+      }
+    ],
+    "runtime_compatibility": null
+  },
+  {
+    "dataset": "MassiveIntentClassification",
+    "native_result_sha256": "1791cb658d945e356df5189fd2f49eede29ea5d5b61fbfb9a966c3b856422468",
+    "request_sha256": "4d2df925bb764453e5bd7b32ed090cf4f4e6f41b6733c7115ade7ff2784b8115",
+    "evaluated_source_sha256": {
+      "exp_mteb/run_paper.py": "437f9804ff005fc4e9794c4de1d7aaff2971a5f40b14bbddbb0ead204e574e5c",
+      "exp_mteb/budgeted_encoding.py": "6ae547eef25c9d492971c1ec44489a3e840c3003cef2305b5e5a4132d9cc6a45",
+      "exp_mteb/classification_auroc.py": "09ade9232efcfc419bc2b2025232e21c893bb4d085966e49e0d591f62b1d4828",
+      "exp_mteb/run_individual.py": "5ad27ca058743bdcf796f03d58119c87706800f1bd64afa6c77e5a03a72ace60",
+      "configs/uec_paper_reporting.json": "0a903b8f1d08ea808467a2bf8575a816f550ba4762e4ee98cbb9d63fcefa5555",
+      "configs/harrier_0_6b_reference_encoding.json": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "requirements.txt": "42220c780806f37d692eabd74e725d504100db80cf0aa0d8fe6910707ae25566",
+      "configs/uec_main_reference.json": "af1ba5c49aa49aa2ef703e724fbec06ef3f617cb28a3f65feed26791b3765e1f"
+    },
+    "encoding": {
+      "profile": "harrier_reference",
+      "dtype": "auto",
+      "prompts": {
+        "MassiveIntentClassification": "Instruct: Given a user utterance as query, find the user intents\nQuery:"
+      },
+      "model_options": {
+        "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+        "model_kwargs": {
+          "dtype": "auto"
+        }
+      },
+      "source": "configs/harrier_0_6b_reference_encoding.json",
+      "source_sha256": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "source_model_metadata": "https://github.com/embeddings-benchmark/results/blob/4b7e36baa0062362f27801217cb416dbab4b40f0/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/model_meta.json",
+      "actual_dtype": "torch.bfloat16"
+    },
+    "batching": {
+      "max_sentences": 512,
+      "max_tokens": 16384,
+      "max_attention": 64000000,
+      "pad_multiple": 8,
+      "stable_sort": "ascending token length",
+      "candidate_reduction": "integer half",
+      "singleton_budget_exception": true,
+      "oom_reduction": "recursive half; singleton OOM propagates",
+      "physical_order": "stable ascending token length; native character re-sort disabled",
+      "output_assembly": "CPU; MTEB converts retrieval tensors to CPU NumPy",
+      "deduplication": "none; native MTEB encode calls and repetitions retained"
+    },
+    "installed_packages": {
+      "datasets": "2.19.0",
+      "laplace": null,
+      "mteb": "1.38.9",
+      "numpy": "2.3.1",
+      "pec": null,
+      "peft": "0.15.2",
+      "sentence_transformers": "5.2.2",
+      "sympy": "1.13.3",
+      "tabulate": "0.9.0",
+      "tokenizers": "0.22.2",
+      "torch": "2.8.0+cu126",
+      "tqdm": "4.67.1",
+      "transformers": "4.57.6"
+    },
+    "resolved_tasks": [
+      {
+        "name": "MassiveIntentClassification",
+        "kind": "Classification",
+        "hf_subsets": [
+          "en"
+        ],
+        "eval_splits": [
+          "validation"
+        ],
+        "seed": 42,
+        "dataset": {
+          "path": "mteb/amazon_massive_intent",
+          "revision": "4672e20407010da34463acc759c162ca9734bca6"
+        },
+        "evaluation_units": 1,
+        "classifier": "logReg",
+        "n_experiments": 10,
+        "samples_per_label": 8
+      }
+    ],
+    "runtime_compatibility": null
+  },
+  {
+    "dataset": "BelebeleRetrieval",
+    "native_result_sha256": "53041f9242f27442b935a33bd88474a9681bcc48b3840b2c4419d95bbc16b845",
+    "request_sha256": "7fc1af11b3ff7eae4b0f7a167fd92044e5e93bad04323ea595a52414874062de",
+    "evaluated_source_sha256": {
+      "exp_mteb/run_paper.py": "437f9804ff005fc4e9794c4de1d7aaff2971a5f40b14bbddbb0ead204e574e5c",
+      "exp_mteb/budgeted_encoding.py": "6ae547eef25c9d492971c1ec44489a3e840c3003cef2305b5e5a4132d9cc6a45",
+      "exp_mteb/classification_auroc.py": "09ade9232efcfc419bc2b2025232e21c893bb4d085966e49e0d591f62b1d4828",
+      "exp_mteb/run_individual.py": "5ad27ca058743bdcf796f03d58119c87706800f1bd64afa6c77e5a03a72ace60",
+      "configs/uec_paper_reporting.json": "0a903b8f1d08ea808467a2bf8575a816f550ba4762e4ee98cbb9d63fcefa5555",
+      "configs/harrier_0_6b_reference_encoding.json": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "requirements.txt": "42220c780806f37d692eabd74e725d504100db80cf0aa0d8fe6910707ae25566",
+      "configs/uec_main_reference.json": "af1ba5c49aa49aa2ef703e724fbec06ef3f617cb28a3f65feed26791b3765e1f"
+    },
+    "encoding": {
+      "profile": "harrier_reference",
+      "dtype": "auto",
+      "prompts": {
+        "BelebeleRetrieval-query": "Instruct: Retrieval the relevant passage for the given query\nQuery:",
+        "BelebeleRetrieval-passage": ""
+      },
+      "model_options": {
+        "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+        "model_kwargs": {
+          "dtype": "auto"
+        }
+      },
+      "source": "configs/harrier_0_6b_reference_encoding.json",
+      "source_sha256": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "source_model_metadata": "https://github.com/embeddings-benchmark/results/blob/4b7e36baa0062362f27801217cb416dbab4b40f0/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/model_meta.json",
+      "actual_dtype": "torch.bfloat16"
+    },
+    "batching": {
+      "max_sentences": 512,
+      "max_tokens": 16384,
+      "max_attention": 64000000,
+      "pad_multiple": 8,
+      "stable_sort": "ascending token length",
+      "candidate_reduction": "integer half",
+      "singleton_budget_exception": true,
+      "oom_reduction": "recursive half; singleton OOM propagates",
+      "physical_order": "stable ascending token length; native character re-sort disabled",
+      "output_assembly": "CPU; MTEB converts retrieval tensors to CPU NumPy",
+      "deduplication": "none; native MTEB encode calls and repetitions retained"
+    },
+    "installed_packages": {
+      "datasets": "2.19.0",
+      "laplace": null,
+      "mteb": "1.38.9",
+      "numpy": "2.3.1",
+      "pec": null,
+      "peft": "0.15.2",
+      "sentence_transformers": "5.2.2",
+      "sympy": "1.13.3",
+      "tabulate": "0.9.0",
+      "tokenizers": "0.22.2",
+      "torch": "2.8.0+cu126",
+      "tqdm": "4.67.1",
+      "transformers": "4.57.6"
+    },
+    "resolved_tasks": [
+      {
+        "name": "BelebeleRetrieval",
+        "kind": "Retrieval",
+        "hf_subsets": [
+          "eng_Latn-eng_Latn"
+        ],
+        "eval_splits": [
+          "test"
+        ],
+        "seed": 42,
+        "dataset": {
+          "path": "facebook/belebele",
+          "revision": "75b399394a9803252cfec289d103de462763db7c"
+        },
+        "evaluation_units": 1
+      }
+    ],
+    "runtime_compatibility": null
+  },
+  {
+    "dataset": "WikipediaRetrievalMultilingual",
+    "native_result_sha256": "3a94de801ef18ce538ce6c614ec64b2e36d97bddcf9f90ba7b8921417cdeb6db",
+    "request_sha256": "ae607d8ac296ee0b9ad4c2a2c51bcd2bfad06a2d253ea48c598ce0628efbe70e",
+    "evaluated_source_sha256": {
+      "exp_mteb/run_paper.py": "437f9804ff005fc4e9794c4de1d7aaff2971a5f40b14bbddbb0ead204e574e5c",
+      "exp_mteb/budgeted_encoding.py": "6ae547eef25c9d492971c1ec44489a3e840c3003cef2305b5e5a4132d9cc6a45",
+      "exp_mteb/classification_auroc.py": "09ade9232efcfc419bc2b2025232e21c893bb4d085966e49e0d591f62b1d4828",
+      "exp_mteb/run_individual.py": "5ad27ca058743bdcf796f03d58119c87706800f1bd64afa6c77e5a03a72ace60",
+      "configs/uec_paper_reporting.json": "0a903b8f1d08ea808467a2bf8575a816f550ba4762e4ee98cbb9d63fcefa5555",
+      "configs/harrier_0_6b_reference_encoding.json": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "requirements.txt": "42220c780806f37d692eabd74e725d504100db80cf0aa0d8fe6910707ae25566",
+      "configs/uec_main_reference.json": "af1ba5c49aa49aa2ef703e724fbec06ef3f617cb28a3f65feed26791b3765e1f"
+    },
+    "encoding": {
+      "profile": "harrier_reference",
+      "dtype": "auto",
+      "prompts": {
+        "WikipediaRetrievalMultilingual-query": "Instruct: Retrieval the relevant passage for the given query\nQuery:",
+        "WikipediaRetrievalMultilingual-passage": ""
+      },
+      "model_options": {
+        "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+        "model_kwargs": {
+          "dtype": "auto"
+        }
+      },
+      "source": "configs/harrier_0_6b_reference_encoding.json",
+      "source_sha256": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "source_model_metadata": "https://github.com/embeddings-benchmark/results/blob/4b7e36baa0062362f27801217cb416dbab4b40f0/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/model_meta.json",
+      "actual_dtype": "torch.bfloat16"
+    },
+    "batching": {
+      "max_sentences": 512,
+      "max_tokens": 16384,
+      "max_attention": 64000000,
+      "pad_multiple": 8,
+      "stable_sort": "ascending token length",
+      "candidate_reduction": "integer half",
+      "singleton_budget_exception": true,
+      "oom_reduction": "recursive half; singleton OOM propagates",
+      "physical_order": "stable ascending token length; native character re-sort disabled",
+      "output_assembly": "CPU; MTEB converts retrieval tensors to CPU NumPy",
+      "deduplication": "none; native MTEB encode calls and repetitions retained"
+    },
+    "installed_packages": {
+      "datasets": "2.19.0",
+      "laplace": null,
+      "mteb": "1.38.9",
+      "numpy": "2.3.1",
+      "pec": null,
+      "peft": "0.15.2",
+      "sentence_transformers": "5.2.2",
+      "sympy": "1.13.3",
+      "tabulate": "0.9.0",
+      "tokenizers": "0.22.2",
+      "torch": "2.8.0+cu126",
+      "tqdm": "4.67.1",
+      "transformers": "4.57.6"
+    },
+    "resolved_tasks": [
+      {
+        "name": "WikipediaRetrievalMultilingual",
+        "kind": "Retrieval",
+        "hf_subsets": [
+          "en"
+        ],
+        "eval_splits": [
+          "test"
+        ],
+        "seed": 42,
+        "dataset": {
+          "path": "ellamind/wikipedia-2023-11-retrieval-multilingual-queries",
+          "revision": "3b6ea595c94bac3448a2ad167ca2e06abd340d6e",
+          "revision_corpus": "f20ac0c449c85358d3d5c72a95f92f1eddc98aa5",
+          "revision_qrels": "ec88a7bb2da034d538e98e3122d2c98530ca1c8d"
+        },
+        "evaluation_units": 1
+      }
+    ],
+    "runtime_compatibility": null
+  },
+  {
+    "dataset": "FinancialPhrasebankClassification",
+    "native_result_sha256": "99b7c140680d7e9806012c8c32e905b845ece841a3fc6643b1a1a4de300dd791",
+    "request_sha256": "388245adb8bb7b6983591581c1c939891fd19560d8829fbfe32be733929e04d4",
+    "evaluated_source_sha256": {
+      "exp_mteb/run_paper.py": "437f9804ff005fc4e9794c4de1d7aaff2971a5f40b14bbddbb0ead204e574e5c",
+      "exp_mteb/budgeted_encoding.py": "6ae547eef25c9d492971c1ec44489a3e840c3003cef2305b5e5a4132d9cc6a45",
+      "exp_mteb/classification_auroc.py": "09ade9232efcfc419bc2b2025232e21c893bb4d085966e49e0d591f62b1d4828",
+      "exp_mteb/run_individual.py": "5ad27ca058743bdcf796f03d58119c87706800f1bd64afa6c77e5a03a72ace60",
+      "configs/uec_paper_reporting.json": "0a903b8f1d08ea808467a2bf8575a816f550ba4762e4ee98cbb9d63fcefa5555",
+      "configs/harrier_0_6b_reference_encoding.json": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "requirements.txt": "42220c780806f37d692eabd74e725d504100db80cf0aa0d8fe6910707ae25566",
+      "configs/uec_main_reference.json": "af1ba5c49aa49aa2ef703e724fbec06ef3f617cb28a3f65feed26791b3765e1f"
+    },
+    "encoding": {
+      "profile": "harrier_reference",
+      "dtype": "auto",
+      "prompts": {
+        "FinancialPhrasebankClassification": "Instruct: Given financial news, categorized by sentiment into positive, negative, or neutral\nQuery:"
+      },
+      "model_options": {
+        "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+        "model_kwargs": {
+          "dtype": "auto"
+        }
+      },
+      "source": "configs/harrier_0_6b_reference_encoding.json",
+      "source_sha256": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "source_model_metadata": "https://github.com/embeddings-benchmark/results/blob/4b7e36baa0062362f27801217cb416dbab4b40f0/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/model_meta.json",
+      "actual_dtype": "torch.bfloat16"
+    },
+    "batching": {
+      "max_sentences": 512,
+      "max_tokens": 16384,
+      "max_attention": 64000000,
+      "pad_multiple": 8,
+      "stable_sort": "ascending token length",
+      "candidate_reduction": "integer half",
+      "singleton_budget_exception": true,
+      "oom_reduction": "recursive half; singleton OOM propagates",
+      "physical_order": "stable ascending token length; native character re-sort disabled",
+      "output_assembly": "CPU; MTEB converts retrieval tensors to CPU NumPy",
+      "deduplication": "none; native MTEB encode calls and repetitions retained"
+    },
+    "installed_packages": {
+      "datasets": "2.19.0",
+      "laplace": null,
+      "mteb": "1.38.9",
+      "numpy": "2.3.1",
+      "pec": null,
+      "peft": "0.15.2",
+      "sentence_transformers": "5.2.2",
+      "sympy": "1.13.3",
+      "tabulate": "0.9.0",
+      "tokenizers": "0.22.2",
+      "torch": "2.8.0+cu126",
+      "tqdm": "4.67.1",
+      "transformers": "4.57.6"
+    },
+    "resolved_tasks": [
+      {
+        "name": "FinancialPhrasebankClassification",
+        "kind": "Classification",
+        "hf_subsets": [
+          "default"
+        ],
+        "eval_splits": [
+          "train"
+        ],
+        "seed": 42,
+        "dataset": {
+          "path": "takala/financial_phrasebank",
+          "revision": "1484d06fe7af23030c7c977b12556108d1f67039",
+          "name": "sentences_allagree",
+          "trust_remote_code": true
+        },
+        "evaluation_units": 1,
+        "classifier": "logReg",
+        "n_experiments": 10,
+        "samples_per_label": 8
+      }
+    ],
+    "runtime_compatibility": null
+  },
+  {
+    "dataset": "PoemSentimentClassification",
+    "native_result_sha256": "6fd199b76f6329ddb1992bd9c4136164f5e37ec3fa24a2e56476618c095d9a39",
+    "request_sha256": "8295c8ef212e54600e29686fc1a198f31833e28fcdbc5abcd8d7a21461f63b48",
+    "evaluated_source_sha256": {
+      "exp_mteb/run_paper.py": "437f9804ff005fc4e9794c4de1d7aaff2971a5f40b14bbddbb0ead204e574e5c",
+      "exp_mteb/budgeted_encoding.py": "6ae547eef25c9d492971c1ec44489a3e840c3003cef2305b5e5a4132d9cc6a45",
+      "exp_mteb/classification_auroc.py": "09ade9232efcfc419bc2b2025232e21c893bb4d085966e49e0d591f62b1d4828",
+      "exp_mteb/run_individual.py": "5ad27ca058743bdcf796f03d58119c87706800f1bd64afa6c77e5a03a72ace60",
+      "configs/uec_paper_reporting.json": "0a903b8f1d08ea808467a2bf8575a816f550ba4762e4ee98cbb9d63fcefa5555",
+      "configs/harrier_0_6b_reference_encoding.json": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "requirements.txt": "42220c780806f37d692eabd74e725d504100db80cf0aa0d8fe6910707ae25566",
+      "configs/uec_main_reference.json": "af1ba5c49aa49aa2ef703e724fbec06ef3f617cb28a3f65feed26791b3765e1f"
+    },
+    "encoding": {
+      "profile": "harrier_reference",
+      "dtype": "auto",
+      "prompts": {
+        "PoemSentimentClassification": "Instruct: Given the following verse from a poem, classify its sentiment as negative, neutral, positive, or mixed.\nQuery:"
+      },
+      "model_options": {
+        "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+        "model_kwargs": {
+          "dtype": "auto"
+        }
+      },
+      "source": "configs/harrier_0_6b_reference_encoding.json",
+      "source_sha256": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "source_model_metadata": "https://github.com/embeddings-benchmark/results/blob/4b7e36baa0062362f27801217cb416dbab4b40f0/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/model_meta.json",
+      "actual_dtype": "torch.bfloat16"
+    },
+    "batching": {
+      "max_sentences": 512,
+      "max_tokens": 16384,
+      "max_attention": 64000000,
+      "pad_multiple": 8,
+      "stable_sort": "ascending token length",
+      "candidate_reduction": "integer half",
+      "singleton_budget_exception": true,
+      "oom_reduction": "recursive half; singleton OOM propagates",
+      "physical_order": "stable ascending token length; native character re-sort disabled",
+      "output_assembly": "CPU; MTEB converts retrieval tensors to CPU NumPy",
+      "deduplication": "none; native MTEB encode calls and repetitions retained"
+    },
+    "installed_packages": {
+      "datasets": "2.19.0",
+      "laplace": null,
+      "mteb": "1.38.9",
+      "numpy": "2.3.1",
+      "pec": null,
+      "peft": "0.15.2",
+      "sentence_transformers": "5.2.2",
+      "sympy": "1.13.3",
+      "tabulate": "0.9.0",
+      "tokenizers": "0.22.2",
+      "torch": "2.8.0+cu126",
+      "tqdm": "4.67.1",
+      "transformers": "4.57.6"
+    },
+    "resolved_tasks": [
+      {
+        "name": "PoemSentimentClassification",
+        "kind": "Classification",
+        "hf_subsets": [
+          "default"
+        ],
+        "eval_splits": [
+          "test"
+        ],
+        "seed": 42,
+        "dataset": {
+          "path": "google-research-datasets/poem_sentiment",
+          "revision": "329d529d875a00c47ec71954a1a96ae167584770",
+          "trust_remote_code": true
+        },
+        "evaluation_units": 1,
+        "classifier": "logReg",
+        "n_experiments": 10,
+        "samples_per_label": 8
+      }
+    ],
+    "runtime_compatibility": null
+  },
+  {
+    "dataset": "TweetTopicSingleClassification",
+    "native_result_sha256": "7ac986982e8bb72f9a3217770b452daaac6009ce537881331fd1bcdf2d8e25cd",
+    "request_sha256": "c18d10f2cffe21601b9a5409942b9afcc750a8e18af1dc42ae80ae6d5f3d7d3a",
+    "evaluated_source_sha256": {
+      "exp_mteb/run_paper.py": "437f9804ff005fc4e9794c4de1d7aaff2971a5f40b14bbddbb0ead204e574e5c",
+      "exp_mteb/budgeted_encoding.py": "6ae547eef25c9d492971c1ec44489a3e840c3003cef2305b5e5a4132d9cc6a45",
+      "exp_mteb/classification_auroc.py": "09ade9232efcfc419bc2b2025232e21c893bb4d085966e49e0d591f62b1d4828",
+      "exp_mteb/run_individual.py": "5ad27ca058743bdcf796f03d58119c87706800f1bd64afa6c77e5a03a72ace60",
+      "configs/uec_paper_reporting.json": "0a903b8f1d08ea808467a2bf8575a816f550ba4762e4ee98cbb9d63fcefa5555",
+      "configs/harrier_0_6b_reference_encoding.json": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "requirements.txt": "42220c780806f37d692eabd74e725d504100db80cf0aa0d8fe6910707ae25566",
+      "configs/uec_main_reference.json": "af1ba5c49aa49aa2ef703e724fbec06ef3f617cb28a3f65feed26791b3765e1f"
+    },
+    "encoding": {
+      "profile": "harrier_reference",
+      "dtype": "auto",
+      "prompts": {
+        "TweetTopicSingleClassification": "Instruct: Gvien a twitter, classify its topic\nQuery:"
+      },
+      "model_options": {
+        "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+        "model_kwargs": {
+          "dtype": "auto"
+        }
+      },
+      "source": "configs/harrier_0_6b_reference_encoding.json",
+      "source_sha256": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "source_model_metadata": "https://github.com/embeddings-benchmark/results/blob/4b7e36baa0062362f27801217cb416dbab4b40f0/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/model_meta.json",
+      "actual_dtype": "torch.bfloat16"
+    },
+    "batching": {
+      "max_sentences": 512,
+      "max_tokens": 16384,
+      "max_attention": 64000000,
+      "pad_multiple": 8,
+      "stable_sort": "ascending token length",
+      "candidate_reduction": "integer half",
+      "singleton_budget_exception": true,
+      "oom_reduction": "recursive half; singleton OOM propagates",
+      "physical_order": "stable ascending token length; native character re-sort disabled",
+      "output_assembly": "CPU; MTEB converts retrieval tensors to CPU NumPy",
+      "deduplication": "none; native MTEB encode calls and repetitions retained"
+    },
+    "installed_packages": {
+      "datasets": "2.19.0",
+      "laplace": null,
+      "mteb": "1.38.9",
+      "numpy": "2.3.1",
+      "pec": null,
+      "peft": "0.15.2",
+      "sentence_transformers": "5.2.2",
+      "sympy": "1.13.3",
+      "tabulate": "0.9.0",
+      "tokenizers": "0.22.2",
+      "torch": "2.8.0+cu126",
+      "tqdm": "4.67.1",
+      "transformers": "4.57.6"
+    },
+    "resolved_tasks": [
+      {
+        "name": "TweetTopicSingleClassification",
+        "kind": "Classification",
+        "hf_subsets": [
+          "default"
+        ],
+        "eval_splits": [
+          "test_2021"
+        ],
+        "seed": 42,
+        "dataset": {
+          "path": "cardiffnlp/tweet_topic_single",
+          "revision": "87b7a0d1c402dbb481db649569c556d9aa27ac05",
+          "trust_remote_code": true
+        },
+        "evaluation_units": 1,
+        "classifier": "logReg",
+        "n_experiments": 10,
+        "samples_per_label": 8
+      }
+    ],
+    "runtime_compatibility": null
+  },
+  {
+    "dataset": "NFCorpus",
+    "native_result_sha256": "0adc463278557a5a714de633a05ce1fe364069a2bfdd4e6396ab6a9b3a4706f4",
+    "request_sha256": "7132b79287050aeb50a630137118793bd13c166e1d672b1aa1543487e31ccbb9",
+    "evaluated_source_sha256": {
+      "exp_mteb/run_paper.py": "437f9804ff005fc4e9794c4de1d7aaff2971a5f40b14bbddbb0ead204e574e5c",
+      "exp_mteb/budgeted_encoding.py": "6ae547eef25c9d492971c1ec44489a3e840c3003cef2305b5e5a4132d9cc6a45",
+      "exp_mteb/classification_auroc.py": "09ade9232efcfc419bc2b2025232e21c893bb4d085966e49e0d591f62b1d4828",
+      "exp_mteb/run_individual.py": "5ad27ca058743bdcf796f03d58119c87706800f1bd64afa6c77e5a03a72ace60",
+      "configs/uec_paper_reporting.json": "0a903b8f1d08ea808467a2bf8575a816f550ba4762e4ee98cbb9d63fcefa5555",
+      "configs/harrier_0_6b_reference_encoding.json": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "requirements.txt": "42220c780806f37d692eabd74e725d504100db80cf0aa0d8fe6910707ae25566",
+      "configs/uec_main_reference.json": "af1ba5c49aa49aa2ef703e724fbec06ef3f617cb28a3f65feed26791b3765e1f"
+    },
+    "encoding": {
+      "profile": "harrier_reference",
+      "dtype": "auto",
+      "prompts": {
+        "NFCorpus-query": "Instruct: Given a question, retrieve relevant documents that best answer the question\nQuery:",
+        "NFCorpus-passage": ""
+      },
+      "model_options": {
+        "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+        "model_kwargs": {
+          "dtype": "auto"
+        }
+      },
+      "source": "configs/harrier_0_6b_reference_encoding.json",
+      "source_sha256": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "source_model_metadata": "https://github.com/embeddings-benchmark/results/blob/4b7e36baa0062362f27801217cb416dbab4b40f0/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/model_meta.json",
+      "actual_dtype": "torch.bfloat16"
+    },
+    "batching": {
+      "max_sentences": 512,
+      "max_tokens": 16384,
+      "max_attention": 64000000,
+      "pad_multiple": 8,
+      "stable_sort": "ascending token length",
+      "candidate_reduction": "integer half",
+      "singleton_budget_exception": true,
+      "oom_reduction": "recursive half; singleton OOM propagates",
+      "physical_order": "stable ascending token length; native character re-sort disabled",
+      "output_assembly": "CPU; MTEB converts retrieval tensors to CPU NumPy",
+      "deduplication": "none; native MTEB encode calls and repetitions retained"
+    },
+    "installed_packages": {
+      "datasets": "2.19.0",
+      "laplace": null,
+      "mteb": "1.38.9",
+      "numpy": "2.3.1",
+      "pec": null,
+      "peft": "0.15.2",
+      "sentence_transformers": "5.2.2",
+      "sympy": "1.13.3",
+      "tabulate": "0.9.0",
+      "tokenizers": "0.22.2",
+      "torch": "2.8.0+cu126",
+      "tqdm": "4.67.1",
+      "transformers": "4.57.6"
+    },
+    "resolved_tasks": [
+      {
+        "name": "NFCorpus",
+        "kind": "Retrieval",
+        "hf_subsets": [
+          "default"
+        ],
+        "eval_splits": [
+          "test"
+        ],
+        "seed": 42,
+        "dataset": {
+          "path": "mteb/nfcorpus",
+          "revision": "ec0fa4fe99da2ff19ca1214b7966684033a58814"
+        },
+        "evaluation_units": 1
+      }
+    ],
+    "runtime_compatibility": null
+  },
+  {
+    "dataset": "MedicalQARetrieval",
+    "native_result_sha256": "a8bd053b9c6b9b1e8f4fe4a6872170aa9564bd408b4afd4e1cad28a9a0e3071a",
+    "request_sha256": "730864109f9a2f1f4f4a02dc376e16e139c450ac0988ba43f3cdb7318c528302",
+    "evaluated_source_sha256": {
+      "exp_mteb/run_paper.py": "437f9804ff005fc4e9794c4de1d7aaff2971a5f40b14bbddbb0ead204e574e5c",
+      "exp_mteb/budgeted_encoding.py": "6ae547eef25c9d492971c1ec44489a3e840c3003cef2305b5e5a4132d9cc6a45",
+      "exp_mteb/classification_auroc.py": "09ade9232efcfc419bc2b2025232e21c893bb4d085966e49e0d591f62b1d4828",
+      "exp_mteb/run_individual.py": "5ad27ca058743bdcf796f03d58119c87706800f1bd64afa6c77e5a03a72ace60",
+      "configs/uec_paper_reporting.json": "0a903b8f1d08ea808467a2bf8575a816f550ba4762e4ee98cbb9d63fcefa5555",
+      "configs/harrier_0_6b_reference_encoding.json": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "requirements.txt": "42220c780806f37d692eabd74e725d504100db80cf0aa0d8fe6910707ae25566",
+      "configs/uec_main_reference.json": "af1ba5c49aa49aa2ef703e724fbec06ef3f617cb28a3f65feed26791b3765e1f"
+    },
+    "encoding": {
+      "profile": "harrier_reference",
+      "dtype": "auto",
+      "prompts": {
+        "MedicalQARetrieval-query": "Instruct: Retrieve text based on user query.\nQuery:",
+        "MedicalQARetrieval-passage": ""
+      },
+      "model_options": {
+        "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+        "model_kwargs": {
+          "dtype": "auto"
+        }
+      },
+      "source": "configs/harrier_0_6b_reference_encoding.json",
+      "source_sha256": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "source_model_metadata": "https://github.com/embeddings-benchmark/results/blob/4b7e36baa0062362f27801217cb416dbab4b40f0/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/model_meta.json",
+      "actual_dtype": "torch.bfloat16"
+    },
+    "batching": {
+      "max_sentences": 512,
+      "max_tokens": 16384,
+      "max_attention": 64000000,
+      "pad_multiple": 8,
+      "stable_sort": "ascending token length",
+      "candidate_reduction": "integer half",
+      "singleton_budget_exception": true,
+      "oom_reduction": "recursive half; singleton OOM propagates",
+      "physical_order": "stable ascending token length; native character re-sort disabled",
+      "output_assembly": "CPU; MTEB converts retrieval tensors to CPU NumPy",
+      "deduplication": "none; native MTEB encode calls and repetitions retained"
+    },
+    "installed_packages": {
+      "datasets": "2.19.0",
+      "laplace": null,
+      "mteb": "1.38.9",
+      "numpy": "2.3.1",
+      "pec": null,
+      "peft": "0.15.2",
+      "sentence_transformers": "5.2.2",
+      "sympy": "1.13.3",
+      "tabulate": "0.9.0",
+      "tokenizers": "0.22.2",
+      "torch": "2.8.0+cu126",
+      "tqdm": "4.67.1",
+      "transformers": "4.57.6"
+    },
+    "resolved_tasks": [
+      {
+        "name": "MedicalQARetrieval",
+        "kind": "Retrieval",
+        "hf_subsets": [
+          "default"
+        ],
+        "eval_splits": [
+          "test"
+        ],
+        "seed": 42,
+        "dataset": {
+          "path": "mteb/medical_qa",
+          "revision": "ae763399273d8b20506b80cf6f6f9a31a6a2b238"
+        },
+        "evaluation_units": 1
+      }
+    ],
+    "runtime_compatibility": null
+  },
+  {
+    "dataset": "LegalBenchCorporateLobbying",
+    "native_result_sha256": "bd261ed2fe020b6332eae9b16ae5913fde56bda32dc1433b888e697f3d1baa01",
+    "request_sha256": "f969be1dedb6abdf27d54af08b90e7ca108c74d1ffed52e76648ef23d228cda5",
+    "evaluated_source_sha256": {
+      "exp_mteb/run_paper.py": "437f9804ff005fc4e9794c4de1d7aaff2971a5f40b14bbddbb0ead204e574e5c",
+      "exp_mteb/budgeted_encoding.py": "6ae547eef25c9d492971c1ec44489a3e840c3003cef2305b5e5a4132d9cc6a45",
+      "exp_mteb/classification_auroc.py": "09ade9232efcfc419bc2b2025232e21c893bb4d085966e49e0d591f62b1d4828",
+      "exp_mteb/run_individual.py": "5ad27ca058743bdcf796f03d58119c87706800f1bd64afa6c77e5a03a72ace60",
+      "configs/uec_paper_reporting.json": "0a903b8f1d08ea808467a2bf8575a816f550ba4762e4ee98cbb9d63fcefa5555",
+      "configs/harrier_0_6b_reference_encoding.json": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "requirements.txt": "42220c780806f37d692eabd74e725d504100db80cf0aa0d8fe6910707ae25566",
+      "configs/uec_main_reference.json": "af1ba5c49aa49aa2ef703e724fbec06ef3f617cb28a3f65feed26791b3765e1f"
+    },
+    "encoding": {
+      "profile": "harrier_reference",
+      "dtype": "auto",
+      "prompts": {
+        "LegalBenchCorporateLobbying-query": "Instruct: Given a query, retrieve relevant legal bill summaries\nQuery:",
+        "LegalBenchCorporateLobbying-passage": ""
+      },
+      "model_options": {
+        "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+        "model_kwargs": {
+          "dtype": "auto"
+        }
+      },
+      "source": "configs/harrier_0_6b_reference_encoding.json",
+      "source_sha256": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "source_model_metadata": "https://github.com/embeddings-benchmark/results/blob/4b7e36baa0062362f27801217cb416dbab4b40f0/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/model_meta.json",
+      "actual_dtype": "torch.bfloat16"
+    },
+    "batching": {
+      "max_sentences": 512,
+      "max_tokens": 16384,
+      "max_attention": 64000000,
+      "pad_multiple": 8,
+      "stable_sort": "ascending token length",
+      "candidate_reduction": "integer half",
+      "singleton_budget_exception": true,
+      "oom_reduction": "recursive half; singleton OOM propagates",
+      "physical_order": "stable ascending token length; native character re-sort disabled",
+      "output_assembly": "CPU; MTEB converts retrieval tensors to CPU NumPy",
+      "deduplication": "none; native MTEB encode calls and repetitions retained"
+    },
+    "installed_packages": {
+      "datasets": "2.19.0",
+      "laplace": null,
+      "mteb": "1.38.9",
+      "numpy": "2.3.1",
+      "pec": null,
+      "peft": "0.15.2",
+      "sentence_transformers": "5.2.2",
+      "sympy": "1.13.3",
+      "tabulate": "0.9.0",
+      "tokenizers": "0.22.2",
+      "torch": "2.8.0+cu126",
+      "tqdm": "4.67.1",
+      "transformers": "4.57.6"
+    },
+    "resolved_tasks": [
+      {
+        "name": "LegalBenchCorporateLobbying",
+        "kind": "Retrieval",
+        "hf_subsets": [
+          "default"
+        ],
+        "eval_splits": [
+          "test"
+        ],
+        "seed": 42,
+        "dataset": {
+          "path": "mteb/legalbench_corporate_lobbying",
+          "revision": "f69691c650464e62546d7f2a4536f8f87c891e38"
+        },
+        "evaluation_units": 1
+      }
+    ],
+    "runtime_compatibility": null
+  },
+  {
+    "dataset": "STSBenchmark",
+    "native_result_sha256": "3cf7b9954a0e25a4dfad72dc2f6b94516d6cb1c31d7971354df09b35abdcbbf3",
+    "request_sha256": "fe24c8a7272b7396e0b3ddda13e5d47449c79ff380ce02719d40842e19815d95",
+    "evaluated_source_sha256": {
+      "exp_mteb/run_paper.py": "437f9804ff005fc4e9794c4de1d7aaff2971a5f40b14bbddbb0ead204e574e5c",
+      "exp_mteb/budgeted_encoding.py": "6ae547eef25c9d492971c1ec44489a3e840c3003cef2305b5e5a4132d9cc6a45",
+      "exp_mteb/classification_auroc.py": "09ade9232efcfc419bc2b2025232e21c893bb4d085966e49e0d591f62b1d4828",
+      "exp_mteb/run_individual.py": "5ad27ca058743bdcf796f03d58119c87706800f1bd64afa6c77e5a03a72ace60",
+      "configs/uec_paper_reporting.json": "0a903b8f1d08ea808467a2bf8575a816f550ba4762e4ee98cbb9d63fcefa5555",
+      "configs/harrier_0_6b_reference_encoding.json": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "requirements.txt": "42220c780806f37d692eabd74e725d504100db80cf0aa0d8fe6910707ae25566",
+      "configs/uec_main_reference.json": "af1ba5c49aa49aa2ef703e724fbec06ef3f617cb28a3f65feed26791b3765e1f"
+    },
+    "encoding": {
+      "profile": "harrier_reference",
+      "dtype": "auto",
+      "prompts": {
+        "STSBenchmark": "Instruct: Retrieve semantically similar text\nQuery:"
+      },
+      "model_options": {
+        "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+        "model_kwargs": {
+          "dtype": "auto"
+        }
+      },
+      "source": "configs/harrier_0_6b_reference_encoding.json",
+      "source_sha256": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "source_model_metadata": "https://github.com/embeddings-benchmark/results/blob/4b7e36baa0062362f27801217cb416dbab4b40f0/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/model_meta.json",
+      "actual_dtype": "torch.bfloat16"
+    },
+    "batching": {
+      "max_sentences": 512,
+      "max_tokens": 16384,
+      "max_attention": 64000000,
+      "pad_multiple": 8,
+      "stable_sort": "ascending token length",
+      "candidate_reduction": "integer half",
+      "singleton_budget_exception": true,
+      "oom_reduction": "recursive half; singleton OOM propagates",
+      "physical_order": "stable ascending token length; native character re-sort disabled",
+      "output_assembly": "CPU; MTEB converts retrieval tensors to CPU NumPy",
+      "deduplication": "none; native MTEB encode calls and repetitions retained"
+    },
+    "installed_packages": {
+      "datasets": "2.19.0",
+      "laplace": null,
+      "mteb": "1.38.9",
+      "numpy": "2.3.1",
+      "pec": null,
+      "peft": "0.15.2",
+      "sentence_transformers": "5.2.2",
+      "sympy": "1.13.3",
+      "tabulate": "0.9.0",
+      "tokenizers": "0.22.2",
+      "torch": "2.8.0+cu126",
+      "tqdm": "4.67.1",
+      "transformers": "4.57.6"
+    },
+    "resolved_tasks": [
+      {
+        "name": "STSBenchmark",
+        "kind": "STS",
+        "hf_subsets": [
+          "default"
+        ],
+        "eval_splits": [
+          "test"
+        ],
+        "seed": 42,
+        "dataset": {
+          "path": "mteb/stsbenchmark-sts",
+          "revision": "b0fddb56ed78048fa8b90373c8a3cfc37b684831"
+        },
+        "evaluation_units": 1
+      }
+    ],
+    "runtime_compatibility": null
+  },
+  {
+    "dataset": "FinParaSTS",
+    "native_result_sha256": "29bc03cbdcdbda0e9601b45294373d28db23297118a35ac12be1d2c9683e36f5",
+    "request_sha256": "db5ad8aefb1258310be3e450675b1934f4cf763e1251c4122ba637ddb7469ac4",
+    "evaluated_source_sha256": {
+      "exp_mteb/run_paper.py": "437f9804ff005fc4e9794c4de1d7aaff2971a5f40b14bbddbb0ead204e574e5c",
+      "exp_mteb/budgeted_encoding.py": "6ae547eef25c9d492971c1ec44489a3e840c3003cef2305b5e5a4132d9cc6a45",
+      "exp_mteb/classification_auroc.py": "09ade9232efcfc419bc2b2025232e21c893bb4d085966e49e0d591f62b1d4828",
+      "exp_mteb/run_individual.py": "5ad27ca058743bdcf796f03d58119c87706800f1bd64afa6c77e5a03a72ace60",
+      "configs/uec_paper_reporting.json": "0a903b8f1d08ea808467a2bf8575a816f550ba4762e4ee98cbb9d63fcefa5555",
+      "configs/harrier_0_6b_reference_encoding.json": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "requirements.txt": "42220c780806f37d692eabd74e725d504100db80cf0aa0d8fe6910707ae25566",
+      "configs/uec_main_reference.json": "af1ba5c49aa49aa2ef703e724fbec06ef3f617cb28a3f65feed26791b3765e1f"
+    },
+    "encoding": {
+      "profile": "harrier_reference",
+      "dtype": "auto",
+      "prompts": {
+        "FinParaSTS": "Instruct: Retrieve semantically similar text\nQuery:"
+      },
+      "model_options": {
+        "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+        "model_kwargs": {
+          "dtype": "auto"
+        }
+      },
+      "source": "configs/harrier_0_6b_reference_encoding.json",
+      "source_sha256": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "source_model_metadata": "https://github.com/embeddings-benchmark/results/blob/4b7e36baa0062362f27801217cb416dbab4b40f0/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/model_meta.json",
+      "actual_dtype": "torch.bfloat16"
+    },
+    "batching": {
+      "max_sentences": 512,
+      "max_tokens": 16384,
+      "max_attention": 64000000,
+      "pad_multiple": 8,
+      "stable_sort": "ascending token length",
+      "candidate_reduction": "integer half",
+      "singleton_budget_exception": true,
+      "oom_reduction": "recursive half; singleton OOM propagates",
+      "physical_order": "stable ascending token length; native character re-sort disabled",
+      "output_assembly": "CPU; MTEB converts retrieval tensors to CPU NumPy",
+      "deduplication": "none; native MTEB encode calls and repetitions retained"
+    },
+    "installed_packages": {
+      "datasets": "2.19.0",
+      "laplace": null,
+      "mteb": "1.38.9",
+      "numpy": "2.3.1",
+      "pec": null,
+      "peft": "0.15.2",
+      "sentence_transformers": "5.2.2",
+      "sympy": "1.13.3",
+      "tabulate": "0.9.0",
+      "tokenizers": "0.22.2",
+      "torch": "2.8.0+cu126",
+      "tqdm": "4.67.1",
+      "transformers": "4.57.6"
+    },
+    "resolved_tasks": [
+      {
+        "name": "FinParaSTS",
+        "kind": "STS",
+        "hf_subsets": [
+          "default"
+        ],
+        "eval_splits": [
+          "test"
+        ],
+        "seed": 42,
+        "dataset": {
+          "path": "TurkuNLP/turku_paraphrase_corpus",
+          "revision": "e4428e399de70a21b8857464e76f0fe859cabe05",
+          "name": "plain",
+          "trust_remote_code": true
+        },
+        "evaluation_units": 1
+      }
+    ],
+    "runtime_compatibility": null
+  },
+  {
+    "dataset": "SICK-R",
+    "native_result_sha256": "af184edfc5a8830709e08e982b3d7b7ea5dd749b0cb666b2fdca869c34a51674",
+    "request_sha256": "7900633de867abb31146ce38577267926ba33d82cd83ce89dda3e3b5b84aa19d",
+    "evaluated_source_sha256": {
+      "exp_mteb/run_paper.py": "437f9804ff005fc4e9794c4de1d7aaff2971a5f40b14bbddbb0ead204e574e5c",
+      "exp_mteb/budgeted_encoding.py": "6ae547eef25c9d492971c1ec44489a3e840c3003cef2305b5e5a4132d9cc6a45",
+      "exp_mteb/classification_auroc.py": "09ade9232efcfc419bc2b2025232e21c893bb4d085966e49e0d591f62b1d4828",
+      "exp_mteb/run_individual.py": "5ad27ca058743bdcf796f03d58119c87706800f1bd64afa6c77e5a03a72ace60",
+      "configs/uec_paper_reporting.json": "0a903b8f1d08ea808467a2bf8575a816f550ba4762e4ee98cbb9d63fcefa5555",
+      "configs/harrier_0_6b_reference_encoding.json": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "requirements.txt": "42220c780806f37d692eabd74e725d504100db80cf0aa0d8fe6910707ae25566",
+      "configs/uec_main_reference.json": "af1ba5c49aa49aa2ef703e724fbec06ef3f617cb28a3f65feed26791b3765e1f"
+    },
+    "encoding": {
+      "profile": "harrier_reference",
+      "dtype": "auto",
+      "prompts": {
+        "STS": "Instruct: Retrieve semantically similar text\nQuery:"
+      },
+      "model_options": {
+        "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+        "model_kwargs": {
+          "dtype": "auto"
+        }
+      },
+      "source": "configs/harrier_0_6b_reference_encoding.json",
+      "source_sha256": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "source_model_metadata": "https://github.com/embeddings-benchmark/results/blob/4b7e36baa0062362f27801217cb416dbab4b40f0/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/model_meta.json",
+      "actual_dtype": "torch.bfloat16"
+    },
+    "batching": {
+      "max_sentences": 512,
+      "max_tokens": 16384,
+      "max_attention": 64000000,
+      "pad_multiple": 8,
+      "stable_sort": "ascending token length",
+      "candidate_reduction": "integer half",
+      "singleton_budget_exception": true,
+      "oom_reduction": "recursive half; singleton OOM propagates",
+      "physical_order": "stable ascending token length; native character re-sort disabled",
+      "output_assembly": "CPU; MTEB converts retrieval tensors to CPU NumPy",
+      "deduplication": "none; native MTEB encode calls and repetitions retained"
+    },
+    "installed_packages": {
+      "datasets": "2.19.0",
+      "laplace": null,
+      "mteb": "1.38.9",
+      "numpy": "2.3.1",
+      "pec": null,
+      "peft": "0.15.2",
+      "sentence_transformers": "5.2.2",
+      "sympy": "1.13.3",
+      "tabulate": "0.9.0",
+      "tokenizers": "0.22.2",
+      "torch": "2.8.0+cu126",
+      "tqdm": "4.67.1",
+      "transformers": "4.57.6"
+    },
+    "resolved_tasks": [
+      {
+        "name": "SICK-R",
+        "kind": "STS",
+        "hf_subsets": [
+          "default"
+        ],
+        "eval_splits": [
+          "test"
+        ],
+        "seed": 42,
+        "dataset": {
+          "path": "mteb/sickr-sts",
+          "revision": "20a6d6f312dd54037fe07a32d58e5e168867909d"
+        },
+        "evaluation_units": 1
+      }
+    ],
+    "runtime_compatibility": null
+  },
+  {
+    "dataset": "STS22.v2",
+    "native_result_sha256": "21af93eba1f401cf62910716bb4ea28576fdb9bdef0608b2f18c581487cc7ef9",
+    "request_sha256": "52a89eebd6ea233a952707cb3206ac6d173b02c2b24d0481902d4f556f940fd3",
+    "evaluated_source_sha256": {
+      "exp_mteb/run_paper.py": "437f9804ff005fc4e9794c4de1d7aaff2971a5f40b14bbddbb0ead204e574e5c",
+      "exp_mteb/budgeted_encoding.py": "6ae547eef25c9d492971c1ec44489a3e840c3003cef2305b5e5a4132d9cc6a45",
+      "exp_mteb/classification_auroc.py": "09ade9232efcfc419bc2b2025232e21c893bb4d085966e49e0d591f62b1d4828",
+      "exp_mteb/run_individual.py": "5ad27ca058743bdcf796f03d58119c87706800f1bd64afa6c77e5a03a72ace60",
+      "configs/uec_paper_reporting.json": "0a903b8f1d08ea808467a2bf8575a816f550ba4762e4ee98cbb9d63fcefa5555",
+      "configs/harrier_0_6b_reference_encoding.json": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "requirements.txt": "42220c780806f37d692eabd74e725d504100db80cf0aa0d8fe6910707ae25566",
+      "configs/uec_main_reference.json": "af1ba5c49aa49aa2ef703e724fbec06ef3f617cb28a3f65feed26791b3765e1f"
+    },
+    "encoding": {
+      "profile": "harrier_reference",
+      "dtype": "auto",
+      "prompts": {
+        "STS22.v2": "Instruct: Given a document, retrieve semantically related documents\nQuery:"
+      },
+      "model_options": {
+        "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+        "model_kwargs": {
+          "dtype": "auto"
+        }
+      },
+      "source": "configs/harrier_0_6b_reference_encoding.json",
+      "source_sha256": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "source_model_metadata": "https://github.com/embeddings-benchmark/results/blob/4b7e36baa0062362f27801217cb416dbab4b40f0/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/model_meta.json",
+      "actual_dtype": "torch.bfloat16"
+    },
+    "batching": {
+      "max_sentences": 512,
+      "max_tokens": 16384,
+      "max_attention": 64000000,
+      "pad_multiple": 8,
+      "stable_sort": "ascending token length",
+      "candidate_reduction": "integer half",
+      "singleton_budget_exception": true,
+      "oom_reduction": "recursive half; singleton OOM propagates",
+      "physical_order": "stable ascending token length; native character re-sort disabled",
+      "output_assembly": "CPU; MTEB converts retrieval tensors to CPU NumPy",
+      "deduplication": "none; native MTEB encode calls and repetitions retained"
+    },
+    "installed_packages": {
+      "datasets": "2.19.0",
+      "laplace": null,
+      "mteb": "1.38.9",
+      "numpy": "2.3.1",
+      "pec": null,
+      "peft": "0.15.2",
+      "sentence_transformers": "5.2.2",
+      "sympy": "1.13.3",
+      "tabulate": "0.9.0",
+      "tokenizers": "0.22.2",
+      "torch": "2.8.0+cu126",
+      "tqdm": "4.67.1",
+      "transformers": "4.57.6"
+    },
+    "resolved_tasks": [
+      {
+        "name": "STS22.v2",
+        "kind": "STS",
+        "hf_subsets": [
+          "en"
+        ],
+        "eval_splits": [
+          "test"
+        ],
+        "seed": 42,
+        "dataset": {
+          "path": "mteb/sts22-crosslingual-sts",
+          "revision": "d31f33a128469b20e357535c39b82fb3c3f6f2bd"
+        },
+        "evaluation_units": 1
+      }
+    ],
+    "runtime_compatibility": null
+  },
+  {
+    "dataset": "SemRel24STS",
+    "native_result_sha256": "57671be77e68b50e239da4c16e41a905d0392be0b1593fa551fc13ac35abb6a4",
+    "request_sha256": "c08f7121c8ee47c507188254fbb3f561c099b0ca0fd22f767e0112ba9bf3e97e",
+    "evaluated_source_sha256": {
+      "exp_mteb/run_paper.py": "437f9804ff005fc4e9794c4de1d7aaff2971a5f40b14bbddbb0ead204e574e5c",
+      "exp_mteb/budgeted_encoding.py": "6ae547eef25c9d492971c1ec44489a3e840c3003cef2305b5e5a4132d9cc6a45",
+      "exp_mteb/classification_auroc.py": "09ade9232efcfc419bc2b2025232e21c893bb4d085966e49e0d591f62b1d4828",
+      "exp_mteb/run_individual.py": "5ad27ca058743bdcf796f03d58119c87706800f1bd64afa6c77e5a03a72ace60",
+      "configs/uec_paper_reporting.json": "0a903b8f1d08ea808467a2bf8575a816f550ba4762e4ee98cbb9d63fcefa5555",
+      "configs/harrier_0_6b_reference_encoding.json": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "requirements.txt": "42220c780806f37d692eabd74e725d504100db80cf0aa0d8fe6910707ae25566",
+      "configs/uec_main_reference.json": "af1ba5c49aa49aa2ef703e724fbec06ef3f617cb28a3f65feed26791b3765e1f"
+    },
+    "encoding": {
+      "profile": "harrier_reference",
+      "dtype": "auto",
+      "prompts": {
+        "SemRel24STS": "Instruct: Retrieve semantically similar text\nQuery:"
+      },
+      "model_options": {
+        "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+        "model_kwargs": {
+          "dtype": "auto"
+        }
+      },
+      "source": "configs/harrier_0_6b_reference_encoding.json",
+      "source_sha256": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "source_model_metadata": "https://github.com/embeddings-benchmark/results/blob/4b7e36baa0062362f27801217cb416dbab4b40f0/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/model_meta.json",
+      "actual_dtype": "torch.bfloat16"
+    },
+    "batching": {
+      "max_sentences": 512,
+      "max_tokens": 16384,
+      "max_attention": 64000000,
+      "pad_multiple": 8,
+      "stable_sort": "ascending token length",
+      "candidate_reduction": "integer half",
+      "singleton_budget_exception": true,
+      "oom_reduction": "recursive half; singleton OOM propagates",
+      "physical_order": "stable ascending token length; native character re-sort disabled",
+      "output_assembly": "CPU; MTEB converts retrieval tensors to CPU NumPy",
+      "deduplication": "none; native MTEB encode calls and repetitions retained"
+    },
+    "installed_packages": {
+      "datasets": "2.19.0",
+      "laplace": null,
+      "mteb": "1.38.9",
+      "numpy": "2.3.1",
+      "pec": null,
+      "peft": "0.15.2",
+      "sentence_transformers": "5.2.2",
+      "sympy": "1.13.3",
+      "tabulate": "0.9.0",
+      "tokenizers": "0.22.2",
+      "torch": "2.8.0+cu126",
+      "tqdm": "4.67.1",
+      "transformers": "4.57.6"
+    },
+    "resolved_tasks": [
+      {
+        "name": "SemRel24STS",
+        "kind": "STS",
+        "hf_subsets": [
+          "eng"
+        ],
+        "eval_splits": [
+          "test"
+        ],
+        "seed": 42,
+        "dataset": {
+          "path": "SemRel/SemRel2024",
+          "revision": "ef5c383d1b87eb8feccde3dfb7f95e42b1b050dd"
+        },
+        "evaluation_units": 1
+      }
+    ],
+    "runtime_compatibility": null
+  },
+  {
+    "dataset": "STS12",
+    "native_result_sha256": "14b9c3753e30420a67a05ad1822c2b4192be073662abd98b12a36fc688b6b16f",
+    "request_sha256": "ef92230e9c773ed67c5693e38030fc9b1282805637ea92f1e8d259ca65b222e3",
+    "evaluated_source_sha256": {
+      "exp_mteb/run_paper.py": "437f9804ff005fc4e9794c4de1d7aaff2971a5f40b14bbddbb0ead204e574e5c",
+      "exp_mteb/budgeted_encoding.py": "6ae547eef25c9d492971c1ec44489a3e840c3003cef2305b5e5a4132d9cc6a45",
+      "exp_mteb/classification_auroc.py": "09ade9232efcfc419bc2b2025232e21c893bb4d085966e49e0d591f62b1d4828",
+      "exp_mteb/run_individual.py": "5ad27ca058743bdcf796f03d58119c87706800f1bd64afa6c77e5a03a72ace60",
+      "configs/uec_paper_reporting.json": "0a903b8f1d08ea808467a2bf8575a816f550ba4762e4ee98cbb9d63fcefa5555",
+      "configs/harrier_0_6b_reference_encoding.json": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "requirements.txt": "42220c780806f37d692eabd74e725d504100db80cf0aa0d8fe6910707ae25566",
+      "configs/uec_main_reference.json": "af1ba5c49aa49aa2ef703e724fbec06ef3f617cb28a3f65feed26791b3765e1f"
+    },
+    "encoding": {
+      "profile": "harrier_reference",
+      "dtype": "auto",
+      "prompts": {
+        "STS12": "Instruct: Retrieve semantically related sentences\nQuery:"
+      },
+      "model_options": {
+        "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+        "model_kwargs": {
+          "dtype": "auto"
+        }
+      },
+      "source": "configs/harrier_0_6b_reference_encoding.json",
+      "source_sha256": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "source_model_metadata": "https://github.com/embeddings-benchmark/results/blob/4b7e36baa0062362f27801217cb416dbab4b40f0/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/model_meta.json",
+      "actual_dtype": "torch.bfloat16"
+    },
+    "batching": {
+      "max_sentences": 512,
+      "max_tokens": 16384,
+      "max_attention": 64000000,
+      "pad_multiple": 8,
+      "stable_sort": "ascending token length",
+      "candidate_reduction": "integer half",
+      "singleton_budget_exception": true,
+      "oom_reduction": "recursive half; singleton OOM propagates",
+      "physical_order": "stable ascending token length; native character re-sort disabled",
+      "output_assembly": "CPU; MTEB converts retrieval tensors to CPU NumPy",
+      "deduplication": "none; native MTEB encode calls and repetitions retained"
+    },
+    "installed_packages": {
+      "datasets": "2.19.0",
+      "laplace": null,
+      "mteb": "1.38.9",
+      "numpy": "2.3.1",
+      "pec": null,
+      "peft": "0.15.2",
+      "sentence_transformers": "5.2.2",
+      "sympy": "1.13.3",
+      "tabulate": "0.9.0",
+      "tokenizers": "0.22.2",
+      "torch": "2.8.0+cu126",
+      "tqdm": "4.67.1",
+      "transformers": "4.57.6"
+    },
+    "resolved_tasks": [
+      {
+        "name": "STS12",
+        "kind": "STS",
+        "hf_subsets": [
+          "default"
+        ],
+        "eval_splits": [
+          "test"
+        ],
+        "seed": 42,
+        "dataset": {
+          "path": "mteb/sts12-sts",
+          "revision": "a0d554a64d88156834ff5ae9920b964011b16384"
+        },
+        "evaluation_units": 1
+      }
+    ],
+    "runtime_compatibility": null
+  },
+  {
+    "dataset": "STS13",
+    "native_result_sha256": "f21d55dda4e1941efebdf11f7f5d6d5c10cad865ff814fd7b6e70d6fc60d734e",
+    "request_sha256": "933b09c4a3ad82e8fd2265e9f50981a76aaf82ec903d7ea9b76e78e8e1b66e55",
+    "evaluated_source_sha256": {
+      "exp_mteb/run_paper.py": "437f9804ff005fc4e9794c4de1d7aaff2971a5f40b14bbddbb0ead204e574e5c",
+      "exp_mteb/budgeted_encoding.py": "6ae547eef25c9d492971c1ec44489a3e840c3003cef2305b5e5a4132d9cc6a45",
+      "exp_mteb/classification_auroc.py": "09ade9232efcfc419bc2b2025232e21c893bb4d085966e49e0d591f62b1d4828",
+      "exp_mteb/run_individual.py": "5ad27ca058743bdcf796f03d58119c87706800f1bd64afa6c77e5a03a72ace60",
+      "configs/uec_paper_reporting.json": "0a903b8f1d08ea808467a2bf8575a816f550ba4762e4ee98cbb9d63fcefa5555",
+      "configs/harrier_0_6b_reference_encoding.json": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "requirements.txt": "42220c780806f37d692eabd74e725d504100db80cf0aa0d8fe6910707ae25566",
+      "configs/uec_main_reference.json": "af1ba5c49aa49aa2ef703e724fbec06ef3f617cb28a3f65feed26791b3765e1f"
+    },
+    "encoding": {
+      "profile": "harrier_reference",
+      "dtype": "auto",
+      "prompts": {
+        "STS13": "Instruct: Retrieve semantically similar text\nQuery:"
+      },
+      "model_options": {
+        "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+        "model_kwargs": {
+          "dtype": "auto"
+        }
+      },
+      "source": "configs/harrier_0_6b_reference_encoding.json",
+      "source_sha256": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "source_model_metadata": "https://github.com/embeddings-benchmark/results/blob/4b7e36baa0062362f27801217cb416dbab4b40f0/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/model_meta.json",
+      "actual_dtype": "torch.bfloat16"
+    },
+    "batching": {
+      "max_sentences": 512,
+      "max_tokens": 16384,
+      "max_attention": 64000000,
+      "pad_multiple": 8,
+      "stable_sort": "ascending token length",
+      "candidate_reduction": "integer half",
+      "singleton_budget_exception": true,
+      "oom_reduction": "recursive half; singleton OOM propagates",
+      "physical_order": "stable ascending token length; native character re-sort disabled",
+      "output_assembly": "CPU; MTEB converts retrieval tensors to CPU NumPy",
+      "deduplication": "none; native MTEB encode calls and repetitions retained"
+    },
+    "installed_packages": {
+      "datasets": "2.19.0",
+      "laplace": null,
+      "mteb": "1.38.9",
+      "numpy": "2.3.1",
+      "pec": null,
+      "peft": "0.15.2",
+      "sentence_transformers": "5.2.2",
+      "sympy": "1.13.3",
+      "tabulate": "0.9.0",
+      "tokenizers": "0.22.2",
+      "torch": "2.8.0+cu126",
+      "tqdm": "4.67.1",
+      "transformers": "4.57.6"
+    },
+    "resolved_tasks": [
+      {
+        "name": "STS13",
+        "kind": "STS",
+        "hf_subsets": [
+          "default"
+        ],
+        "eval_splits": [
+          "test"
+        ],
+        "seed": 42,
+        "dataset": {
+          "path": "mteb/sts13-sts",
+          "revision": "7e90230a92c190f1bf69ae9002b8cea547a64cca"
+        },
+        "evaluation_units": 1
+      }
+    ],
+    "runtime_compatibility": null
+  },
+  {
+    "dataset": "STS14",
+    "native_result_sha256": "e1cbea8a12c6ce494bcf7c3309905ae5d11cd2c2dd7105283f4aa1bddb67c64d",
+    "request_sha256": "e097ff7879db450953746a72795c2ba14d76f0975194acf61214fd168080c926",
+    "evaluated_source_sha256": {
+      "exp_mteb/run_paper.py": "437f9804ff005fc4e9794c4de1d7aaff2971a5f40b14bbddbb0ead204e574e5c",
+      "exp_mteb/budgeted_encoding.py": "6ae547eef25c9d492971c1ec44489a3e840c3003cef2305b5e5a4132d9cc6a45",
+      "exp_mteb/classification_auroc.py": "09ade9232efcfc419bc2b2025232e21c893bb4d085966e49e0d591f62b1d4828",
+      "exp_mteb/run_individual.py": "5ad27ca058743bdcf796f03d58119c87706800f1bd64afa6c77e5a03a72ace60",
+      "configs/uec_paper_reporting.json": "0a903b8f1d08ea808467a2bf8575a816f550ba4762e4ee98cbb9d63fcefa5555",
+      "configs/harrier_0_6b_reference_encoding.json": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "requirements.txt": "42220c780806f37d692eabd74e725d504100db80cf0aa0d8fe6910707ae25566",
+      "configs/uec_main_reference.json": "af1ba5c49aa49aa2ef703e724fbec06ef3f617cb28a3f65feed26791b3765e1f"
+    },
+    "encoding": {
+      "profile": "harrier_reference",
+      "dtype": "auto",
+      "prompts": {
+        "STS14": "Instruct: Retrieve semantically similar text\nQuery:"
+      },
+      "model_options": {
+        "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+        "model_kwargs": {
+          "dtype": "auto"
+        }
+      },
+      "source": "configs/harrier_0_6b_reference_encoding.json",
+      "source_sha256": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "source_model_metadata": "https://github.com/embeddings-benchmark/results/blob/4b7e36baa0062362f27801217cb416dbab4b40f0/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/model_meta.json",
+      "actual_dtype": "torch.bfloat16"
+    },
+    "batching": {
+      "max_sentences": 512,
+      "max_tokens": 16384,
+      "max_attention": 64000000,
+      "pad_multiple": 8,
+      "stable_sort": "ascending token length",
+      "candidate_reduction": "integer half",
+      "singleton_budget_exception": true,
+      "oom_reduction": "recursive half; singleton OOM propagates",
+      "physical_order": "stable ascending token length; native character re-sort disabled",
+      "output_assembly": "CPU; MTEB converts retrieval tensors to CPU NumPy",
+      "deduplication": "none; native MTEB encode calls and repetitions retained"
+    },
+    "installed_packages": {
+      "datasets": "2.19.0",
+      "laplace": null,
+      "mteb": "1.38.9",
+      "numpy": "2.3.1",
+      "pec": null,
+      "peft": "0.15.2",
+      "sentence_transformers": "5.2.2",
+      "sympy": "1.13.3",
+      "tabulate": "0.9.0",
+      "tokenizers": "0.22.2",
+      "torch": "2.8.0+cu126",
+      "tqdm": "4.67.1",
+      "transformers": "4.57.6"
+    },
+    "resolved_tasks": [
+      {
+        "name": "STS14",
+        "kind": "STS",
+        "hf_subsets": [
+          "default"
+        ],
+        "eval_splits": [
+          "test"
+        ],
+        "seed": 42,
+        "dataset": {
+          "path": "mteb/sts14-sts",
+          "revision": "6031580fec1f6af667f0bd2da0a551cf4f0b2375"
+        },
+        "evaluation_units": 1
+      }
+    ],
+    "runtime_compatibility": null
+  },
+  {
+    "dataset": "STS15",
+    "native_result_sha256": "069d7d57526258137fb7cd976bb661633c521f19e57e4f7ce827cca52a59ad08",
+    "request_sha256": "730b85c98d4a5074557088f274decfb3255147bc0156dcad004178fc5c75c9f2",
+    "evaluated_source_sha256": {
+      "exp_mteb/run_paper.py": "437f9804ff005fc4e9794c4de1d7aaff2971a5f40b14bbddbb0ead204e574e5c",
+      "exp_mteb/budgeted_encoding.py": "6ae547eef25c9d492971c1ec44489a3e840c3003cef2305b5e5a4132d9cc6a45",
+      "exp_mteb/classification_auroc.py": "09ade9232efcfc419bc2b2025232e21c893bb4d085966e49e0d591f62b1d4828",
+      "exp_mteb/run_individual.py": "5ad27ca058743bdcf796f03d58119c87706800f1bd64afa6c77e5a03a72ace60",
+      "configs/uec_paper_reporting.json": "0a903b8f1d08ea808467a2bf8575a816f550ba4762e4ee98cbb9d63fcefa5555",
+      "configs/harrier_0_6b_reference_encoding.json": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "requirements.txt": "42220c780806f37d692eabd74e725d504100db80cf0aa0d8fe6910707ae25566",
+      "configs/uec_main_reference.json": "af1ba5c49aa49aa2ef703e724fbec06ef3f617cb28a3f65feed26791b3765e1f"
+    },
+    "encoding": {
+      "profile": "harrier_reference",
+      "dtype": "auto",
+      "prompts": {
+        "STS15": "Instruct: Retrieve semantically similar text\nQuery:"
+      },
+      "model_options": {
+        "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+        "model_kwargs": {
+          "dtype": "auto"
+        }
+      },
+      "source": "configs/harrier_0_6b_reference_encoding.json",
+      "source_sha256": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "source_model_metadata": "https://github.com/embeddings-benchmark/results/blob/4b7e36baa0062362f27801217cb416dbab4b40f0/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/model_meta.json",
+      "actual_dtype": "torch.bfloat16"
+    },
+    "batching": {
+      "max_sentences": 512,
+      "max_tokens": 16384,
+      "max_attention": 64000000,
+      "pad_multiple": 8,
+      "stable_sort": "ascending token length",
+      "candidate_reduction": "integer half",
+      "singleton_budget_exception": true,
+      "oom_reduction": "recursive half; singleton OOM propagates",
+      "physical_order": "stable ascending token length; native character re-sort disabled",
+      "output_assembly": "CPU; MTEB converts retrieval tensors to CPU NumPy",
+      "deduplication": "none; native MTEB encode calls and repetitions retained"
+    },
+    "installed_packages": {
+      "datasets": "2.19.0",
+      "laplace": null,
+      "mteb": "1.38.9",
+      "numpy": "2.3.1",
+      "pec": null,
+      "peft": "0.15.2",
+      "sentence_transformers": "5.2.2",
+      "sympy": "1.13.3",
+      "tabulate": "0.9.0",
+      "tokenizers": "0.22.2",
+      "torch": "2.8.0+cu126",
+      "tqdm": "4.67.1",
+      "transformers": "4.57.6"
+    },
+    "resolved_tasks": [
+      {
+        "name": "STS15",
+        "kind": "STS",
+        "hf_subsets": [
+          "default"
+        ],
+        "eval_splits": [
+          "test"
+        ],
+        "seed": 42,
+        "dataset": {
+          "path": "mteb/sts15-sts",
+          "revision": "ae752c7c21bf194d8b67fd573edf7ae58183cbe3"
+        },
+        "evaluation_units": 1
+      }
+    ],
+    "runtime_compatibility": null
+  },
+  {
+    "dataset": "STS17",
+    "native_result_sha256": "c1ec6dabf9266e8f101f946bd91fec7f6a6894e742c2f59c3bd9a5f83b1eb73a",
+    "request_sha256": "c47367106ad9ea5a6ac14ac6ebb81de1c54d385d3c6f1eeafc0dcb3a592860a3",
+    "evaluated_source_sha256": {
+      "exp_mteb/run_paper.py": "437f9804ff005fc4e9794c4de1d7aaff2971a5f40b14bbddbb0ead204e574e5c",
+      "exp_mteb/budgeted_encoding.py": "6ae547eef25c9d492971c1ec44489a3e840c3003cef2305b5e5a4132d9cc6a45",
+      "exp_mteb/classification_auroc.py": "09ade9232efcfc419bc2b2025232e21c893bb4d085966e49e0d591f62b1d4828",
+      "exp_mteb/run_individual.py": "5ad27ca058743bdcf796f03d58119c87706800f1bd64afa6c77e5a03a72ace60",
+      "configs/uec_paper_reporting.json": "0a903b8f1d08ea808467a2bf8575a816f550ba4762e4ee98cbb9d63fcefa5555",
+      "configs/harrier_0_6b_reference_encoding.json": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "requirements.txt": "42220c780806f37d692eabd74e725d504100db80cf0aa0d8fe6910707ae25566",
+      "configs/uec_main_reference.json": "af1ba5c49aa49aa2ef703e724fbec06ef3f617cb28a3f65feed26791b3765e1f"
+    },
+    "encoding": {
+      "profile": "harrier_reference",
+      "dtype": "auto",
+      "prompts": {
+        "STS17": "Instruct: Retrieve semantically similar text\nQuery:"
+      },
+      "model_options": {
+        "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+        "model_kwargs": {
+          "dtype": "auto"
+        }
+      },
+      "source": "configs/harrier_0_6b_reference_encoding.json",
+      "source_sha256": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "source_model_metadata": "https://github.com/embeddings-benchmark/results/blob/4b7e36baa0062362f27801217cb416dbab4b40f0/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/model_meta.json",
+      "actual_dtype": "torch.bfloat16"
+    },
+    "batching": {
+      "max_sentences": 512,
+      "max_tokens": 16384,
+      "max_attention": 64000000,
+      "pad_multiple": 8,
+      "stable_sort": "ascending token length",
+      "candidate_reduction": "integer half",
+      "singleton_budget_exception": true,
+      "oom_reduction": "recursive half; singleton OOM propagates",
+      "physical_order": "stable ascending token length; native character re-sort disabled",
+      "output_assembly": "CPU; MTEB converts retrieval tensors to CPU NumPy",
+      "deduplication": "none; native MTEB encode calls and repetitions retained"
+    },
+    "installed_packages": {
+      "datasets": "2.19.0",
+      "laplace": null,
+      "mteb": "1.38.9",
+      "numpy": "2.3.1",
+      "pec": null,
+      "peft": "0.15.2",
+      "sentence_transformers": "5.2.2",
+      "sympy": "1.13.3",
+      "tabulate": "0.9.0",
+      "tokenizers": "0.22.2",
+      "torch": "2.8.0+cu126",
+      "tqdm": "4.67.1",
+      "transformers": "4.57.6"
+    },
+    "resolved_tasks": [
+      {
+        "name": "STS17",
+        "kind": "STS",
+        "hf_subsets": [
+          "en-en"
+        ],
+        "eval_splits": [
+          "test"
+        ],
+        "seed": 42,
+        "dataset": {
+          "path": "mteb/sts17-crosslingual-sts",
+          "revision": "faeb762787bd10488a50c8b5be4a3b82e411949c"
+        },
+        "evaluation_units": 1
+      }
+    ],
+    "runtime_compatibility": null
+  },
+  {
+    "dataset": "BIOSSES",
+    "native_result_sha256": "0f283b4b6a4b40bef73a26e04148bf843e4d5706bf46fdfccad19067d6c54d71",
+    "request_sha256": "78dbaf70c8a077f18b7f82c49f2894e1a3a4bfcfd6972c7177a2cbfe855af143",
+    "evaluated_source_sha256": {
+      "exp_mteb/run_paper.py": "437f9804ff005fc4e9794c4de1d7aaff2971a5f40b14bbddbb0ead204e574e5c",
+      "exp_mteb/budgeted_encoding.py": "6ae547eef25c9d492971c1ec44489a3e840c3003cef2305b5e5a4132d9cc6a45",
+      "exp_mteb/classification_auroc.py": "09ade9232efcfc419bc2b2025232e21c893bb4d085966e49e0d591f62b1d4828",
+      "exp_mteb/run_individual.py": "5ad27ca058743bdcf796f03d58119c87706800f1bd64afa6c77e5a03a72ace60",
+      "configs/uec_paper_reporting.json": "0a903b8f1d08ea808467a2bf8575a816f550ba4762e4ee98cbb9d63fcefa5555",
+      "configs/harrier_0_6b_reference_encoding.json": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "requirements.txt": "42220c780806f37d692eabd74e725d504100db80cf0aa0d8fe6910707ae25566",
+      "configs/uec_main_reference.json": "af1ba5c49aa49aa2ef703e724fbec06ef3f617cb28a3f65feed26791b3765e1f"
+    },
+    "encoding": {
+      "profile": "harrier_reference",
+      "dtype": "auto",
+      "prompts": {
+        "BIOSSES": "Instruct: Retrieve semantically similar text.\nQuery:"
+      },
+      "model_options": {
+        "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+        "model_kwargs": {
+          "dtype": "auto"
+        }
+      },
+      "source": "configs/harrier_0_6b_reference_encoding.json",
+      "source_sha256": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+      "source_model_metadata": "https://github.com/embeddings-benchmark/results/blob/4b7e36baa0062362f27801217cb416dbab4b40f0/results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/model_meta.json",
+      "actual_dtype": "torch.bfloat16"
+    },
+    "batching": {
+      "max_sentences": 512,
+      "max_tokens": 16384,
+      "max_attention": 64000000,
+      "pad_multiple": 8,
+      "stable_sort": "ascending token length",
+      "candidate_reduction": "integer half",
+      "singleton_budget_exception": true,
+      "oom_reduction": "recursive half; singleton OOM propagates",
+      "physical_order": "stable ascending token length; native character re-sort disabled",
+      "output_assembly": "CPU; MTEB converts retrieval tensors to CPU NumPy",
+      "deduplication": "none; native MTEB encode calls and repetitions retained"
+    },
+    "installed_packages": {
+      "datasets": "2.19.0",
+      "laplace": null,
+      "mteb": "1.38.9",
+      "numpy": "2.3.1",
+      "pec": null,
+      "peft": "0.15.2",
+      "sentence_transformers": "5.2.2",
+      "sympy": "1.13.3",
+      "tabulate": "0.9.0",
+      "tokenizers": "0.22.2",
+      "torch": "2.8.0+cu126",
+      "tqdm": "4.67.1",
+      "transformers": "4.57.6"
+    },
+    "resolved_tasks": [
+      {
+        "name": "BIOSSES",
+        "kind": "STS",
+        "hf_subsets": [
+          "default"
+        ],
+        "eval_splits": [
+          "test"
+        ],
+        "seed": 42,
+        "dataset": {
+          "path": "mteb/biosses-sts",
+          "revision": "d3fb88f8f02e40887cd149695127462bbcf29b4a"
+        },
+        "evaluation_units": 1
+      }
+    ],
+    "runtime_compatibility": null
+  }
+]

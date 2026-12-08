@@ -3,8 +3,10 @@
 ## 현재 평가 방식과 완료 상태 (2026-12-08)
 
 현재 검증한 실행기는 `exp_mteb/run_paper.py`입니다. 23개 선택 subset 평가를
-완료했으며 [결과표와 공개 점수 비교](../reports/harrier-0.6b/2026-12-08/README.md)를
-보관합니다. UA 적용 전 단독 baseline이고, 새 LA fitting·UA 학습은 실행하지
+완료했으며 업그레이드 환경에서도 23개를 모두 재평가했습니다.
+[23개 전체 비교표](../reports/harrier-0.6b/2026-12-08-upgraded/comparison.md)에
+기존·새 환경·공개 점수와 실제 확률 기반 AUROC를 보관합니다.
+UA 적용 전 단독 baseline이고, 새 LA fitting·UA 학습은 실행하지
 않았습니다. 아래의 기존
 `run_individual.py` 고정 배치 128·전체 언어 실행과 결과 경로를 구분합니다.
 동적 배치가 공개 BIOSSES 점수와의 일치를 보장한다는 뜻은 아닙니다.
@@ -17,7 +19,7 @@
 - 단일 문장은 예산 검사에서 제외. GPU OOM은 배치를 절반으로 나누어 재시도하고, 단일 문장 OOM은 실패로 기록.
 - 4,096은 참조 실행의 저장 chunk 크기이며 physical GPU batch가 아님.
 
-Sentence Transformers 3.3.1의 기본 문자 길이 재정렬을 막아, 실제 forward도
+Sentence Transformers의 기본 문자 길이 재정렬을 막아, 실제 forward도
 토큰 안정 정렬을 따릅니다. native forward·last-token pooling·L2 정규화와
 `auto` dtype은 그대로 사용합니다. 모델은 원본 revision으로 고정하고,
 최대 입력 길이를 메모리 때문에 줄이지 않습니다. 검색의 완료 임베딩은 CPU에
@@ -58,9 +60,9 @@ source snapshot·해시·배치 로그·선택한 입력 수를 가지며, 이�
 native skip으로 재사용하지 않습니다.
 
 ```bash
-.venv-harrier/bin/python exp_mteb/run_paper.py --check_protocol
-.venv-harrier/bin/python exp_mteb/run_paper.py --tasks STS22.v2 --gpu_uuid GPU_UUID
-.venv-harrier/bin/python exp_mteb/run_paper.py --tasks BIOSSES --gpu_uuid GPU_UUID
+.venv-harrier-upgraded/bin/python exp_mteb/run_paper.py --check_protocol
+.venv-harrier-upgraded/bin/python exp_mteb/run_paper.py --tasks STS22.v2 --gpu_uuid GPU_UUID
+.venv-harrier-upgraded/bin/python exp_mteb/run_paper.py --tasks BIOSSES --gpu_uuid GPU_UUID
 ```
 
 기준 코드는 UEC `main`의
@@ -103,9 +105,9 @@ task instruction과 MTEB 2.26.20의 세 task fallback을
 `configs/harrier_0_6b_reference_encoding.json`에 보관합니다. 프롬프트는
 테스트 점수를 보고 선택하거나 튜닝한 문구가 아닙니다.
 
-`dtype="auto"`를 사용하며 BF16을 하드코딩하지 않습니다. 공통 환경의
+`dtype="auto"`를 사용하며 BF16을 하드코딩하지 않습니다. 이전 환경의
 Transformers 4.51.3에서는 같은 옵션의 구형 인자명 `torch_dtype="auto"`를
-사용합니다. 격리 검산한 4.57.6에서는 `dtype="auto"`를 사용했고, 둘 다 실제
+사용했습니다. 현재 검증한 4.57.6에서는 `dtype="auto"`를 사용하며, 둘 다 실제
 파라미터가 BF16으로 로딩됐습니다. 실제 선택된 dtype은 실행 요청에 기록합니다.
 
 모델 카드의 generic `sts_query`와 공식 MTEB task wrapper는 문구와 공백이
@@ -120,13 +122,22 @@ fallback으로 연결합니다. 23개에 대한 30개 prompt 키가 native 검�
 
 ## 의존성 파일
 
-기본 설치 파일은 저장소 루트의 **`requirements.txt` 하나**입니다. 완료한
-23개 평가 환경의8개 패키지 버전을 그대로 사용합니다. 그중7개는 UEC main의
-고정 버전과 같고, Qwen3 지원을 위해 Transformers만 다릅니다.
+기본 설치 파일은 저장소 루트의 **`requirements.txt` 하나**입니다. 23개
+재평가를 완료한 업그레이드 환경의 주요 패키지 13개를 고정합니다.
+전체 83개 패키지는 [실제 환경 기록](../reports/harrier-0.6b/2026-12-08-upgraded/upgraded_packages.json)에
+보존하며, [변경 목록](../reports/harrier-0.6b/2026-12-08-upgraded/package_changes.json)에서
+기존 환경과 비교할 수 있습니다. MTEB·datasets·NumPy·scikit-learn·SciPy는
+기존 실행과 같은 버전입니다.
 
-| 패키지 | main | Harrier 실행용 |
-| --- | --- | --- |
-| Transformers | 4.49.0 | 4.51.3 |
+| 패키지 | main | 이전 Harrier | 현재 Harrier |
+| --- | --- | --- | --- |
+| Torch | 2.5.1 | 2.5.1 | 2.8.0+cu126 |
+| Transformers | 4.49.0 | 4.51.3 | 4.57.6 |
+| Sentence Transformers | 3.3.1 | 3.3.1 | 5.2.2 |
+
+PEFT 0.15.2, tokenizers 0.22.2, sympy 1.13.3도 실제 새 환경과 맞춥니다.
+CUDA 12.6 빌드는 RTX A6000/driver 535.230.02에서 BF16 SDPA와 실제 23개
+평가를 확인했습니다. 설치는 아래의 Torch 선행 설치 순서를 따릅니다.
 
 Harrier-0.6B의 [모델 설정](https://huggingface.co/microsoft/harrier-oss-v1-0.6b/blob/main/config.json)은
 `qwen3`인데, [Transformers 4.49.0](https://github.com/huggingface/transformers/blob/v4.49.0/src/transformers/models/auto/configuration_auto.py)에는
@@ -143,10 +154,10 @@ main의 원래10개 버전·원본 commit·파일 해시는
 바꾸지 않았고, 과거 실행 provenance와 source snapshot도 그대로 보존합니다.
 
 `--dry_run`에는 설치된 버전과 요구 버전의 차이가 출력됩니다. 실제 평가
-명령은 위 실행용 8개 버전이 맞지 않으면 모델 로딩 전에 중단합니다.
-CUDA 빌드 표기(예: `torch 2.5.1+cu124`)는 기본 버전 `2.5.1`로 비교하고
-실제 전체 버전 문자열도 기록합니다. 미설치된 두 선택 패키지까지 포함한
-10개 대조 결과는 별도 기록합니다. 명시적으로 기존 BGE 등의 모델을 선택하면
+명령은 위 실행용 13개 버전이 맞지 않으면 모델 로딩 전에 중단합니다.
+CUDA 빌드 표기(예: `torch 2.8.0+cu126`)는 기본 버전 `2.8.0`으로 비교하고
+실제 전체 버전 문자열도 기록합니다. main 원본 버전과 설치된 버전의
+차이는 별도 기록합니다. 명시적으로 기존 BGE 등의 모델을 선택하면
 Transformers는 main의 4.49.0을 기준으로 검사합니다. `--check_protocol`은 MTEB 1.38.9가
 있는 기존 환경으로도 수행할 수 있으며, 그 환경의 버전 차이를 숨기지 않습니다.
 
@@ -187,6 +198,17 @@ test `f1_weighted`가 각각 56.7054/57.3839/53.4078로, 논문의 AUROC
 primary에 넣지 않고 실제 native 분류기의 support·예측 확률만 저장합니다.
 논문 Table 1·2의 정확한 지표 재현 여부는 계속 `false`입니다.
 
+현재 [23개 전체 비교표](../reports/harrier-0.6b/2026-12-08-upgraded/comparison.md)는
+동일한 native 분류기의 저장된 `predict_proba`에서 실제 AUROC를 후처리해
+보고합니다. 이진 분류는 `classes_[1]`을 양성으로, 다중 분류는 클래스별
+One-vs-Rest ROC 면적을 단순 평균하고 native 10회 trial을 평균합니다.
+Poem test에는 4개 중 1개 클래스, Intent en/validation에는 60개 중 1개 클래스가
+없어 전체 클래스 AUROC는 N/A입니다. 표에는 평가에 양성·음성이 모두 있는
+관측 클래스만 평균한 AUROC도 별도 행으로 보존합니다. 원래 확률 열을
+재정규화하지 않고, 제외 정책과 trial별 클래스 수를
+[AUROC 기록](../reports/harrier-0.6b/2026-12-08-upgraded/auroc.json)에 명시합니다.
+weighted F1와 AP는 보조 native 지표로 CSV에 남깁니다.
+
 ## 23개 데이터셋
 
 | 범주 | main의 기존 데이터셋 | 추가 데이터셋 |
@@ -213,12 +235,13 @@ export HF_HOME=/data2/claire/.cache/huggingface
 export XDG_CACHE_HOME=/data1/claire/cache
 export TMPDIR=/data1/claire/tmp
 df -h . "$HF_HOME" "$XDG_CACHE_HOME"
-python3.11 -m venv .venv-harrier
-source .venv-harrier/bin/activate
+python3.11 -m venv .venv-harrier-upgraded
+source .venv-harrier-upgraded/bin/activate
+python -m pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cu126
 python -m pip install -r requirements.txt
 ```
 
-이 `.venv-harrier`는 **23개 데이터셋 전체에 공통으로 쓰는 환경**입니다.
+이 `.venv-harrier-upgraded`는 **23개 데이터셋 전체에 공통으로 쓰는 환경**입니다.
 BIOSSES test 100쌍을 먼저 실행하여 로딩과 평가를 확인한 뒤 같은 환경에서
 아래 task별 loop로 전체 평가를 진행합니다. BIOSSES에 맞춰 설정을 튜닝하거나
 별도의 환경을 만드는 절차가 아닙니다. 설치 오류가 발생하면
@@ -317,7 +340,8 @@ python -m pytest -q tests
 
 CUDA가 없는 환경에서는 실제 CUDA contract 검사가 skip됩니다. 원시 실행
 artifact는 `results/`·`runs/`에 보존하고 Git에서는 제외합니다. 정리된 점수표와
-공개 점수 비교, source hash는 `reports/harrier-0.6b/2026-12-08/`에 게시합니다.
+공개 점수 비교, source hash는 `reports/harrier-0.6b/2026-12-08-upgraded/`에 게시합니다.
+업그레이드 이전 기록은 `reports/harrier-0.6b/2026-12-08/`에 보존합니다.
 실행 후 게시 정리에서는 reporting config의 설명 메타데이터를 실제 사전 subset
 선택 동작에 맞게 바로잡았습니다. 모델·프롬프트·task/subset/split·배치 정책은
 바꾸지 않았으며, provenance의 source hash는 실행 당시 스냅샷을 가리킵니다.

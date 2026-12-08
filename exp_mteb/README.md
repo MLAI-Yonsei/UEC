@@ -8,7 +8,11 @@ The completed 23-subset run uses **`run_paper.py` with token-budgeted batches**,
 plus the Swiss-only `run_paper_numpy_compat.py` adapter. Follow the
 [current Harrier instructions](HARRIER_BASELINE.md) for installation and a
 per-task full-suite loop. Scores and public-result comparisons are in
-[the published report](../reports/harrier-0.6b/2026-12-08/README.md).
+[the full 23-task upgrade comparison](../reports/harrier-0.6b/2026-12-08-upgraded/comparison.md).
+The root requirements now use the verified Torch 2.8.0+cu126 / Transformers 4.57.6 /
+Sentence Transformers 5.2.2 runtime. Classification AUROC is computed from the
+saved probabilities of the same native classifiers (binary or multiclass macro
+OvR, then the mean over 10 trials); exact equivalence to the paper is unconfirmed.
 
 `run_individual.py` is retained for the earlier fixed-batch/native-all-subsets
 profile. The original LA/cache/ensemble/merging scripts described below remain

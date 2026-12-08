@@ -5,21 +5,29 @@ Harrier의 23개 선택 subset 평가는 완료했으며, 이 baseline에 대한
 LA fitting·UA 정렬 학습·UEC 2/3단계 평가는 아직 실행하지 않았습니다.
 
 - [Harrier 실행 환경·선택 subset·지표 정의](exp_mteb/HARRIER_BASELINE.md)
-- [23개 결과표와 공개 Harrier 결과 비교](reports/harrier-0.6b/2026-12-08/README.md)
+- [23개 전체 비교표: 기존 환경 / 새 환경 / 공개 Harrier](reports/harrier-0.6b/2026-12-08-upgraded/comparison.md)
+- [업그레이드 환경과 확률 기반 AUROC 계산 근거](reports/harrier-0.6b/2026-12-08-upgraded/README.md)
 - [UEC 1단계 → UA → UEC 2/3단계의 역할과 수정점](docs/UEC_UA_INTEGRATION_REVIEW.md)
 
 평가는 MTEB 1.38.9, `dtype=auto`(실제 BF16), 토큰 길이에 따른 동적 배치를
-사용합니다. 논문 classification AUROC의 구현 대응과 BIOSSES 공개 점수의
-정확한 재현은 미확정입니다. 기본 설치 파일은 `requirements.txt` 하나이며,
-완료한 Harrier 단독 평가의8개 패키지 버전을 그대로 사용합니다.
+사용합니다. 분류는 Accuracy·macro F1·예측 확률 기반 AUROC를 보고합니다.
+다중 분류 AUROC는 macro OvR이며 원 논문과의 정확한 구현 대응은 미확정입니다.
+BIOSSES 공개 점수의 정확한 재현도 미확정입니다. 기본 설치 파일은
+`requirements.txt` 하나이며, 23개 재평가를 검증한 업그레이드 환경의 주요
+패키지 13개를 고정합니다. 전체 83개 패키지 버전은 보고서에 기록합니다.
 
 ## 설치
 
 Python 3.11 가상환경에서 저장소 루트를 기준으로 실행합니다.
 
 ```bash
+python -m pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cu126
 python -m pip install -r requirements.txt
 ```
+
+Linux NVIDIA GPU에서 검증한 Torch 빌드는 `2.8.0+cu126`입니다. 기존 가상환경을
+유지하려면 새 환경에 설치합니다. 기존 결과·실행 당시 provenance는
+[이전 보고서](reports/harrier-0.6b/2026-12-08/README.md)에 보존합니다.
 
 | 파일 | 용도 |
 | --- | --- |
