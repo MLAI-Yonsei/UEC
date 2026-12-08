@@ -1,0 +1,123 @@
+{
+  "complete": true,
+  "purpose": "actual model precision-option validation only",
+  "physical_gpu": 1,
+  "cuda_visible_devices": "1",
+  "rows": 12,
+  "means_bit_identical": true,
+  "all_12_variances_within_fixed_tolerance": true,
+  "max_abs_error": 2.9119793409264697e-11,
+  "max_relative_error": 4.801755181033483e-07,
+  "producer": {
+    "embedding_export/__init__.py": "068831280bb357cb24c68e80fd885c2dba8ff46f752f3254a5f82d3e37794baf",
+    "embedding_export/__main__.py": "4bdf65f10270e293d5eac2fb3053464b5bc605999b2d4a0172e355f40dabe858",
+    "embedding_export/exporter.py": "9623b9c5ddefbf8d83772b145bde2bf81fa643b252028de7233f832d9f0ed1f0",
+    "embedding_export/precision.py": "76245221b74fdd441ed4bcf218ac94eaa1ea258d44cc10d189bd6d32e68b3c3c",
+    "standalone/__init__.py": "2fb3924801c8defd9a1b4feefff23d4a1aaffb3c89c85cabcd82b1e262426d63",
+    "standalone/models.py": "c8fbfbdc2d499f9decf847b1f1bf94a47f9726ec48c62a48a208cbea35fb575c",
+    "standalone/storage.py": "4462ab5b658bb64fc46c0e6f14e48cdf9df32259bd31a29814608747868f2d78",
+    "standalone/math_qwen.py": "5c4f123b180837894920851399f48a830907c79aceddd46ec0f655f94862398b",
+    "standalone/math_paths.py": "18b12706fe23fce72af009091c6afceb11316b7427a760bc5025cccd909cdbf9",
+    "standalone/math_gte.py": "5f6d091ec0c8636dd03630beb562a021fafa98677b02b596d2b64f740645d3c6"
+  },
+  "producer_fingerprint": "d0f36e9133c10730caab027b775c5c588fac67eb18ff651c62ff964b57cee7c9",
+  "results": {
+    "float64": {
+      "seconds_including_loading_and_hashing": 23.264048672979698,
+      "summary_seconds": 15.844912130851299,
+      "max_encoder_center_abs_error": 2.1592452881247226e-08,
+      "variance_precision": {
+        "requested_gte_variance_dtype": "float64",
+        "float32_chunks": 0,
+        "float64_fallback_chunks": 0,
+        "float64_bit_identity_asserted": true,
+        "mean_compute_dtype": "float64",
+        "output_array_dtype": "float64",
+        "formula": "unchanged standalone.math_paths.gte_diagonal; TF32 disabled for opt-in float32",
+        "chunks": [
+          {
+            "begin": 0,
+            "requested_compute_dtype": "float64",
+            "selected_compute_dtype": "float64",
+            "fallback_to_float64": false,
+            "fallback_reasons": [],
+            "reference_checks": []
+          }
+        ]
+      }
+    },
+    "float32": {
+      "seconds_including_loading_and_hashing": 8.957763181999326,
+      "summary_seconds": 6.775392482988536,
+      "max_encoder_center_abs_error": 2.1592452881247226e-08,
+      "variance_precision": {
+        "requested_gte_variance_dtype": "float32",
+        "float32_chunks": 1,
+        "float64_fallback_chunks": 0,
+        "float64_bit_identity_asserted": false,
+        "mean_compute_dtype": "float64",
+        "output_array_dtype": "float64",
+        "formula": "unchanged standalone.math_paths.gte_diagonal; TF32 disabled for opt-in float32",
+        "chunks": [
+          {
+            "begin": 0,
+            "requested_compute_dtype": "float32",
+            "selected_compute_dtype": "float32",
+            "fallback_to_float64": false,
+            "fallback_reasons": [],
+            "tf32_enabled": false,
+            "absolute_tolerance": 1e-12,
+            "relative_tolerance": 5e-06,
+            "reference_selection": "first, middle, last, and first longest-token row; unique positions",
+            "longest_position": 9,
+            "longest_tokens": 351,
+            "reference_checks": [
+              {
+                "position": 0,
+                "tokens": 24,
+                "passed": true,
+                "max_abs_error": 1.0399371366484351e-11,
+                "max_relative_error": 2.979249488705177e-07,
+                "max_allowed_abs_error": 2.3696264838507926e-10,
+                "finite": true,
+                "nonnegative": true
+              },
+              {
+                "position": 6,
+                "tokens": 128,
+                "passed": true,
+                "max_abs_error": 1.153214480018646e-11,
+                "max_relative_error": 2.691507554829825e-07,
+                "max_allowed_abs_error": 2.9556592852913583e-10,
+                "finite": true,
+                "nonnegative": true
+              },
+              {
+                "position": 9,
+                "tokens": 351,
+                "passed": true,
+                "max_abs_error": 1.968701039727549e-11,
+                "max_relative_error": 4.266615629587225e-07,
+                "max_allowed_abs_error": 3.207530472258473e-10,
+                "finite": true,
+                "nonnegative": true
+              },
+              {
+                "position": 11,
+                "tokens": 170,
+                "passed": true,
+                "max_abs_error": 1.1989100589583114e-11,
+                "max_relative_error": 2.7371370113079736e-07,
+                "max_allowed_abs_error": 3.1642524723869125e-10,
+                "finite": true,
+                "nonnegative": true
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "tf32_disabled_during_fp32_calculation": true,
+  "tf32_restoration_verified_by_cpu_behavior_test": true
+}

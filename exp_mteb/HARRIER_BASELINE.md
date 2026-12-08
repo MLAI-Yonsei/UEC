@@ -318,6 +318,9 @@ python -m pytest -q tests
 CUDA가 없는 환경에서는 실제 CUDA contract 검사가 skip됩니다. 원시 실행
 artifact는 `results/`·`runs/`에 보존하고 Git에서는 제외합니다. 정리된 점수표와
 공개 점수 비교, source hash는 `reports/harrier-0.6b/2026-12-08/`에 게시합니다.
+실행 후 게시 정리에서는 reporting config의 설명 메타데이터를 실제 사전 subset
+선택 동작에 맞게 바로잡았습니다. 모델·프롬프트·task/subset/split·배치 정책은
+바꾸지 않았으며, provenance의 source hash는 실행 당시 스냅샷을 가리킵니다.
 이미 검증한 로컬 campaign의 보고서를 다시 추출하는 명령은 다음과 같습니다.
 
 ```bash

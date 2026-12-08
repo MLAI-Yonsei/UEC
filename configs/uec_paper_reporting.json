@@ -1,7 +1,7 @@
 {
   "paper": "https://arxiv.org/pdf/2507.20718v4",
   "purpose": "Select explicitly identified paper-comparison rows from native per-subset results. Do not average unrelated languages or splits.",
-  "evaluation_sampling": "Preserve original native evaluation order and support draws; reporting filters result records after evaluation.",
+  "evaluation_sampling": "run_paper.py selects the configured subset/split before native loading and scoring, retaining native encode calls and support sampling. The completed campaign uses one task per process with native seed 42.",
   "scale": 100,
   "retrieval": {
     "primary_metrics": ["ndcg_at_10", "recall_at_100", "nauc_ndcg_at_10_max"],

@@ -1,0 +1,2880 @@
+{
+  "schema_version": 1,
+  "mteb_version": "1.38.9",
+  "datasets_version": "2.21.0",
+  "seed": 42,
+  "paper": "https://arxiv.org/html/2507.20718v3",
+  "scope": "All official MTEB 1.38.9 language subsets and evaluation splits for the paper Tables 1–3 tasks, plus MedicalQARetrieval, NFCorpus and BIOSSES.",
+  "tasks": [
+    {
+      "name": "SCIDOCS",
+      "kind": "Retrieval",
+      "dataset": {
+        "path": "mteb/scidocs",
+        "revision": "f8c2fcf00f625baaa80f62ec5bd9e1fff3b8ae88"
+      },
+      "subsets": [
+        "default"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "languages": [
+        "eng-Latn"
+      ],
+      "prompt": {
+        "query": "Given a scientific paper title, retrieve paper abstracts that are cited by the given paper"
+      },
+      "abstask_prompt": "Retrieve text based on user query.",
+      "task_class": "SCIDOCS",
+      "task_source_sha256": "2ff39ae2dc02734b7752f4e9ad4d6662afcec536510a546d493f0c4436021bef",
+      "shard_count": 1,
+      "group": "paper_tables_1_3"
+    },
+    {
+      "name": "LegalBenchCorporateLobbying",
+      "kind": "Retrieval",
+      "dataset": {
+        "path": "mteb/legalbench_corporate_lobbying",
+        "revision": "f69691c650464e62546d7f2a4536f8f87c891e38"
+      },
+      "subsets": [
+        "default"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "languages": [
+        "eng-Latn"
+      ],
+      "prompt": null,
+      "abstask_prompt": "Retrieve text based on user query.",
+      "task_class": "LegalBenchCorporateLobbying",
+      "task_source_sha256": "0379ba4a665c48841160a1786351393c2be5b55c41180b5731aa4fd3929091c1",
+      "shard_count": 1,
+      "group": "paper_tables_1_3"
+    },
+    {
+      "name": "BelebeleRetrieval",
+      "kind": "Retrieval",
+      "dataset": {
+        "path": "facebook/belebele",
+        "revision": "75b399394a9803252cfec289d103de462763db7c"
+      },
+      "subsets": [
+        "acm_Arab-acm_Arab",
+        "acm_Arab-eng_Latn",
+        "eng_Latn-acm_Arab",
+        "afr_Latn-afr_Latn",
+        "afr_Latn-eng_Latn",
+        "eng_Latn-afr_Latn",
+        "als_Latn-als_Latn",
+        "als_Latn-eng_Latn",
+        "eng_Latn-als_Latn",
+        "amh_Ethi-amh_Ethi",
+        "amh_Ethi-eng_Latn",
+        "eng_Latn-amh_Ethi",
+        "apc_Arab-apc_Arab",
+        "apc_Arab-eng_Latn",
+        "eng_Latn-apc_Arab",
+        "arb_Arab-arb_Arab",
+        "arb_Arab-eng_Latn",
+        "eng_Latn-arb_Arab",
+        "arb_Latn-arb_Latn",
+        "arb_Latn-eng_Latn",
+        "eng_Latn-arb_Latn",
+        "ars_Arab-ars_Arab",
+        "ars_Arab-eng_Latn",
+        "eng_Latn-ars_Arab",
+        "ary_Arab-ary_Arab",
+        "ary_Arab-eng_Latn",
+        "eng_Latn-ary_Arab",
+        "arz_Arab-arz_Arab",
+        "arz_Arab-eng_Latn",
+        "eng_Latn-arz_Arab",
+        "asm_Beng-asm_Beng",
+        "asm_Beng-eng_Latn",
+        "eng_Latn-asm_Beng",
+        "azj_Latn-azj_Latn",
+        "azj_Latn-eng_Latn",
+        "eng_Latn-azj_Latn",
+        "bam_Latn-bam_Latn",
+        "bam_Latn-eng_Latn",
+        "eng_Latn-bam_Latn",
+        "ben_Beng-ben_Beng",
+        "ben_Beng-eng_Latn",
+        "eng_Latn-ben_Beng",
+        "ben_Latn-ben_Latn",
+        "ben_Latn-eng_Latn",
+        "eng_Latn-ben_Latn",
+        "bod_Tibt-bod_Tibt",
+        "bod_Tibt-eng_Latn",
+        "eng_Latn-bod_Tibt",
+        "bul_Cyrl-bul_Cyrl",
+        "bul_Cyrl-eng_Latn",
+        "eng_Latn-bul_Cyrl",
+        "cat_Latn-cat_Latn",
+        "cat_Latn-eng_Latn",
+        "eng_Latn-cat_Latn",
+        "ceb_Latn-ceb_Latn",
+        "ceb_Latn-eng_Latn",
+        "eng_Latn-ceb_Latn",
+        "ces_Latn-ces_Latn",
+        "ces_Latn-eng_Latn",
+        "eng_Latn-ces_Latn",
+        "ckb_Arab-ckb_Arab",
+        "ckb_Arab-eng_Latn",
+        "eng_Latn-ckb_Arab",
+        "dan_Latn-dan_Latn",
+        "dan_Latn-eng_Latn",
+        "eng_Latn-dan_Latn",
+        "deu_Latn-deu_Latn",
+        "deu_Latn-eng_Latn",
+        "eng_Latn-deu_Latn",
+        "ell_Grek-ell_Grek",
+        "ell_Grek-eng_Latn",
+        "eng_Latn-ell_Grek",
+        "eng_Latn-eng_Latn",
+        "est_Latn-est_Latn",
+        "est_Latn-eng_Latn",
+        "eng_Latn-est_Latn",
+        "eus_Latn-eus_Latn",
+        "eus_Latn-eng_Latn",
+        "eng_Latn-eus_Latn",
+        "fin_Latn-fin_Latn",
+        "fin_Latn-eng_Latn",
+        "eng_Latn-fin_Latn",
+        "fra_Latn-fra_Latn",
+        "fra_Latn-eng_Latn",
+        "eng_Latn-fra_Latn",
+        "fuv_Latn-fuv_Latn",
+        "fuv_Latn-eng_Latn",
+        "eng_Latn-fuv_Latn",
+        "gaz_Latn-gaz_Latn",
+        "gaz_Latn-eng_Latn",
+        "eng_Latn-gaz_Latn",
+        "grn_Latn-grn_Latn",
+        "grn_Latn-eng_Latn",
+        "eng_Latn-grn_Latn",
+        "guj_Gujr-guj_Gujr",
+        "guj_Gujr-eng_Latn",
+        "eng_Latn-guj_Gujr",
+        "hat_Latn-hat_Latn",
+        "hat_Latn-eng_Latn",
+        "eng_Latn-hat_Latn",
+        "hau_Latn-hau_Latn",
+        "hau_Latn-eng_Latn",
+        "eng_Latn-hau_Latn",
+        "heb_Hebr-heb_Hebr",
+        "heb_Hebr-eng_Latn",
+        "eng_Latn-heb_Hebr",
+        "hin_Deva-hin_Deva",
+        "hin_Deva-eng_Latn",
+        "eng_Latn-hin_Deva",
+        "hin_Latn-hin_Latn",
+        "hin_Latn-eng_Latn",
+        "eng_Latn-hin_Latn",
+        "hrv_Latn-hrv_Latn",
+        "hrv_Latn-eng_Latn",
+        "eng_Latn-hrv_Latn",
+        "hun_Latn-hun_Latn",
+        "hun_Latn-eng_Latn",
+        "eng_Latn-hun_Latn",
+        "hye_Armn-hye_Armn",
+        "hye_Armn-eng_Latn",
+        "eng_Latn-hye_Armn",
+        "ibo_Latn-ibo_Latn",
+        "ibo_Latn-eng_Latn",
+        "eng_Latn-ibo_Latn",
+        "ilo_Latn-ilo_Latn",
+        "ilo_Latn-eng_Latn",
+        "eng_Latn-ilo_Latn",
+        "ind_Latn-ind_Latn",
+        "ind_Latn-eng_Latn",
+        "eng_Latn-ind_Latn",
+        "isl_Latn-isl_Latn",
+        "isl_Latn-eng_Latn",
+        "eng_Latn-isl_Latn",
+        "ita_Latn-ita_Latn",
+        "ita_Latn-eng_Latn",
+        "eng_Latn-ita_Latn",
+        "jav_Latn-jav_Latn",
+        "jav_Latn-eng_Latn",
+        "eng_Latn-jav_Latn",
+        "jpn_Jpan-jpn_Jpan",
+        "jpn_Jpan-eng_Latn",
+        "eng_Latn-jpn_Jpan",
+        "kac_Latn-kac_Latn",
+        "kac_Latn-eng_Latn",
+        "eng_Latn-kac_Latn",
+        "kan_Knda-kan_Knda",
+        "kan_Knda-eng_Latn",
+        "eng_Latn-kan_Knda",
+        "kat_Geor-kat_Geor",
+        "kat_Geor-eng_Latn",
+        "eng_Latn-kat_Geor",
+        "kaz_Cyrl-kaz_Cyrl",
+        "kaz_Cyrl-eng_Latn",
+        "eng_Latn-kaz_Cyrl",
+        "kea_Latn-kea_Latn",
+        "kea_Latn-eng_Latn",
+        "eng_Latn-kea_Latn",
+        "khk_Cyrl-khk_Cyrl",
+        "khk_Cyrl-eng_Latn",
+        "eng_Latn-khk_Cyrl",
+        "khm_Khmr-khm_Khmr",
+        "khm_Khmr-eng_Latn",
+        "eng_Latn-khm_Khmr",
+        "kin_Latn-kin_Latn",
+        "kin_Latn-eng_Latn",
+        "eng_Latn-kin_Latn",
+        "kir_Cyrl-kir_Cyrl",
+        "kir_Cyrl-eng_Latn",
+        "eng_Latn-kir_Cyrl",
+        "kor_Hang-kor_Hang",
+        "kor_Hang-eng_Latn",
+        "eng_Latn-kor_Hang",
+        "lao_Laoo-lao_Laoo",
+        "lao_Laoo-eng_Latn",
+        "eng_Latn-lao_Laoo",
+        "lin_Latn-lin_Latn",
+        "lin_Latn-eng_Latn",
+        "eng_Latn-lin_Latn",
+        "lit_Latn-lit_Latn",
+        "lit_Latn-eng_Latn",
+        "eng_Latn-lit_Latn",
+        "lug_Latn-lug_Latn",
+        "lug_Latn-eng_Latn",
+        "eng_Latn-lug_Latn",
+        "luo_Latn-luo_Latn",
+        "luo_Latn-eng_Latn",
+        "eng_Latn-luo_Latn",
+        "lvs_Latn-lvs_Latn",
+        "lvs_Latn-eng_Latn",
+        "eng_Latn-lvs_Latn",
+        "mal_Mlym-mal_Mlym",
+        "mal_Mlym-eng_Latn",
+        "eng_Latn-mal_Mlym",
+        "mar_Deva-mar_Deva",
+        "mar_Deva-eng_Latn",
+        "eng_Latn-mar_Deva",
+        "mkd_Cyrl-mkd_Cyrl",
+        "mkd_Cyrl-eng_Latn",
+        "eng_Latn-mkd_Cyrl",
+        "mlt_Latn-mlt_Latn",
+        "mlt_Latn-eng_Latn",
+        "eng_Latn-mlt_Latn",
+        "mri_Latn-mri_Latn",
+        "mri_Latn-eng_Latn",
+        "eng_Latn-mri_Latn",
+        "mya_Mymr-mya_Mymr",
+        "mya_Mymr-eng_Latn",
+        "eng_Latn-mya_Mymr",
+        "nld_Latn-nld_Latn",
+        "nld_Latn-eng_Latn",
+        "eng_Latn-nld_Latn",
+        "nob_Latn-nob_Latn",
+        "nob_Latn-eng_Latn",
+        "eng_Latn-nob_Latn",
+        "npi_Deva-npi_Deva",
+        "npi_Deva-eng_Latn",
+        "eng_Latn-npi_Deva",
+        "npi_Latn-npi_Latn",
+        "npi_Latn-eng_Latn",
+        "eng_Latn-npi_Latn",
+        "nso_Latn-nso_Latn",
+        "nso_Latn-eng_Latn",
+        "eng_Latn-nso_Latn",
+        "nya_Latn-nya_Latn",
+        "nya_Latn-eng_Latn",
+        "eng_Latn-nya_Latn",
+        "ory_Orya-ory_Orya",
+        "ory_Orya-eng_Latn",
+        "eng_Latn-ory_Orya",
+        "pan_Guru-pan_Guru",
+        "pan_Guru-eng_Latn",
+        "eng_Latn-pan_Guru",
+        "pbt_Arab-pbt_Arab",
+        "pbt_Arab-eng_Latn",
+        "eng_Latn-pbt_Arab",
+        "pes_Arab-pes_Arab",
+        "pes_Arab-eng_Latn",
+        "eng_Latn-pes_Arab",
+        "plt_Latn-plt_Latn",
+        "plt_Latn-eng_Latn",
+        "eng_Latn-plt_Latn",
+        "pol_Latn-pol_Latn",
+        "pol_Latn-eng_Latn",
+        "eng_Latn-pol_Latn",
+        "por_Latn-por_Latn",
+        "por_Latn-eng_Latn",
+        "eng_Latn-por_Latn",
+        "ron_Latn-ron_Latn",
+        "ron_Latn-eng_Latn",
+        "eng_Latn-ron_Latn",
+        "rus_Cyrl-rus_Cyrl",
+        "rus_Cyrl-eng_Latn",
+        "eng_Latn-rus_Cyrl",
+        "shn_Mymr-shn_Mymr",
+        "shn_Mymr-eng_Latn",
+        "eng_Latn-shn_Mymr",
+        "sin_Latn-sin_Latn",
+        "sin_Latn-eng_Latn",
+        "eng_Latn-sin_Latn",
+        "sin_Sinh-sin_Sinh",
+        "sin_Sinh-eng_Latn",
+        "eng_Latn-sin_Sinh",
+        "slk_Latn-slk_Latn",
+        "slk_Latn-eng_Latn",
+        "eng_Latn-slk_Latn",
+        "slv_Latn-slv_Latn",
+        "slv_Latn-eng_Latn",
+        "eng_Latn-slv_Latn",
+        "sna_Latn-sna_Latn",
+        "sna_Latn-eng_Latn",
+        "eng_Latn-sna_Latn",
+        "snd_Arab-snd_Arab",
+        "snd_Arab-eng_Latn",
+        "eng_Latn-snd_Arab",
+        "som_Latn-som_Latn",
+        "som_Latn-eng_Latn",
+        "eng_Latn-som_Latn",
+        "sot_Latn-sot_Latn",
+        "sot_Latn-eng_Latn",
+        "eng_Latn-sot_Latn",
+        "spa_Latn-spa_Latn",
+        "spa_Latn-eng_Latn",
+        "eng_Latn-spa_Latn",
+        "srp_Cyrl-srp_Cyrl",
+        "srp_Cyrl-eng_Latn",
+        "eng_Latn-srp_Cyrl",
+        "ssw_Latn-ssw_Latn",
+        "ssw_Latn-eng_Latn",
+        "eng_Latn-ssw_Latn",
+        "sun_Latn-sun_Latn",
+        "sun_Latn-eng_Latn",
+        "eng_Latn-sun_Latn",
+        "swe_Latn-swe_Latn",
+        "swe_Latn-eng_Latn",
+        "eng_Latn-swe_Latn",
+        "swh_Latn-swh_Latn",
+        "swh_Latn-eng_Latn",
+        "eng_Latn-swh_Latn",
+        "tam_Taml-tam_Taml",
+        "tam_Taml-eng_Latn",
+        "eng_Latn-tam_Taml",
+        "tel_Telu-tel_Telu",
+        "tel_Telu-eng_Latn",
+        "eng_Latn-tel_Telu",
+        "tgk_Cyrl-tgk_Cyrl",
+        "tgk_Cyrl-eng_Latn",
+        "eng_Latn-tgk_Cyrl",
+        "tgl_Latn-tgl_Latn",
+        "tgl_Latn-eng_Latn",
+        "eng_Latn-tgl_Latn",
+        "tha_Thai-tha_Thai",
+        "tha_Thai-eng_Latn",
+        "eng_Latn-tha_Thai",
+        "tir_Ethi-tir_Ethi",
+        "tir_Ethi-eng_Latn",
+        "eng_Latn-tir_Ethi",
+        "tsn_Latn-tsn_Latn",
+        "tsn_Latn-eng_Latn",
+        "eng_Latn-tsn_Latn",
+        "tso_Latn-tso_Latn",
+        "tso_Latn-eng_Latn",
+        "eng_Latn-tso_Latn",
+        "tur_Latn-tur_Latn",
+        "tur_Latn-eng_Latn",
+        "eng_Latn-tur_Latn",
+        "ukr_Cyrl-ukr_Cyrl",
+        "ukr_Cyrl-eng_Latn",
+        "eng_Latn-ukr_Cyrl",
+        "urd_Arab-urd_Arab",
+        "urd_Arab-eng_Latn",
+        "eng_Latn-urd_Arab",
+        "urd_Latn-urd_Latn",
+        "urd_Latn-eng_Latn",
+        "eng_Latn-urd_Latn",
+        "uzn_Latn-uzn_Latn",
+        "uzn_Latn-eng_Latn",
+        "eng_Latn-uzn_Latn",
+        "vie_Latn-vie_Latn",
+        "vie_Latn-eng_Latn",
+        "eng_Latn-vie_Latn",
+        "war_Latn-war_Latn",
+        "war_Latn-eng_Latn",
+        "eng_Latn-war_Latn",
+        "wol_Latn-wol_Latn",
+        "wol_Latn-eng_Latn",
+        "eng_Latn-wol_Latn",
+        "xho_Latn-xho_Latn",
+        "xho_Latn-eng_Latn",
+        "eng_Latn-xho_Latn",
+        "yor_Latn-yor_Latn",
+        "yor_Latn-eng_Latn",
+        "eng_Latn-yor_Latn",
+        "zho_Hans-zho_Hans",
+        "zho_Hans-eng_Latn",
+        "eng_Latn-zho_Hans",
+        "zho_Hant-zho_Hant",
+        "zho_Hant-eng_Latn",
+        "eng_Latn-zho_Hant",
+        "zsm_Latn-zsm_Latn",
+        "zsm_Latn-eng_Latn",
+        "eng_Latn-zsm_Latn",
+        "zul_Latn-zul_Latn",
+        "zul_Latn-eng_Latn",
+        "eng_Latn-zul_Latn",
+        "arb_Arab-arb_Latn",
+        "arb_Latn-arb_Arab",
+        "ben_Beng-ben_Latn",
+        "ben_Latn-ben_Beng",
+        "hin_Deva-hin_Latn",
+        "hin_Latn-hin_Deva",
+        "npi_Deva-npi_Latn",
+        "npi_Latn-npi_Deva",
+        "sin_Sinh-sin_Latn",
+        "sin_Latn-sin_Sinh",
+        "urd_Arab-urd_Latn",
+        "urd_Latn-urd_Arab"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "languages": {
+        "acm_Arab-acm_Arab": [
+          "acm-Arab",
+          "acm-Arab"
+        ],
+        "acm_Arab-eng_Latn": [
+          "acm-Arab",
+          "eng-Latn"
+        ],
+        "eng_Latn-acm_Arab": [
+          "eng-Latn",
+          "acm-Arab"
+        ],
+        "afr_Latn-afr_Latn": [
+          "afr-Latn",
+          "afr-Latn"
+        ],
+        "afr_Latn-eng_Latn": [
+          "afr-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-afr_Latn": [
+          "eng-Latn",
+          "afr-Latn"
+        ],
+        "als_Latn-als_Latn": [
+          "als-Latn",
+          "als-Latn"
+        ],
+        "als_Latn-eng_Latn": [
+          "als-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-als_Latn": [
+          "eng-Latn",
+          "als-Latn"
+        ],
+        "amh_Ethi-amh_Ethi": [
+          "amh-Ethi",
+          "amh-Ethi"
+        ],
+        "amh_Ethi-eng_Latn": [
+          "amh-Ethi",
+          "eng-Latn"
+        ],
+        "eng_Latn-amh_Ethi": [
+          "eng-Latn",
+          "amh-Ethi"
+        ],
+        "apc_Arab-apc_Arab": [
+          "apc-Arab",
+          "apc-Arab"
+        ],
+        "apc_Arab-eng_Latn": [
+          "apc-Arab",
+          "eng-Latn"
+        ],
+        "eng_Latn-apc_Arab": [
+          "eng-Latn",
+          "apc-Arab"
+        ],
+        "arb_Arab-arb_Arab": [
+          "arb-Arab",
+          "arb-Arab"
+        ],
+        "arb_Arab-eng_Latn": [
+          "arb-Arab",
+          "eng-Latn"
+        ],
+        "eng_Latn-arb_Arab": [
+          "eng-Latn",
+          "arb-Arab"
+        ],
+        "arb_Latn-arb_Latn": [
+          "arb-Latn",
+          "arb-Latn"
+        ],
+        "arb_Latn-eng_Latn": [
+          "arb-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-arb_Latn": [
+          "eng-Latn",
+          "arb-Latn"
+        ],
+        "ars_Arab-ars_Arab": [
+          "ars-Arab",
+          "ars-Arab"
+        ],
+        "ars_Arab-eng_Latn": [
+          "ars-Arab",
+          "eng-Latn"
+        ],
+        "eng_Latn-ars_Arab": [
+          "eng-Latn",
+          "ars-Arab"
+        ],
+        "ary_Arab-ary_Arab": [
+          "ary-Arab",
+          "ary-Arab"
+        ],
+        "ary_Arab-eng_Latn": [
+          "ary-Arab",
+          "eng-Latn"
+        ],
+        "eng_Latn-ary_Arab": [
+          "eng-Latn",
+          "ary-Arab"
+        ],
+        "arz_Arab-arz_Arab": [
+          "arz-Arab",
+          "arz-Arab"
+        ],
+        "arz_Arab-eng_Latn": [
+          "arz-Arab",
+          "eng-Latn"
+        ],
+        "eng_Latn-arz_Arab": [
+          "eng-Latn",
+          "arz-Arab"
+        ],
+        "asm_Beng-asm_Beng": [
+          "asm-Beng",
+          "asm-Beng"
+        ],
+        "asm_Beng-eng_Latn": [
+          "asm-Beng",
+          "eng-Latn"
+        ],
+        "eng_Latn-asm_Beng": [
+          "eng-Latn",
+          "asm-Beng"
+        ],
+        "azj_Latn-azj_Latn": [
+          "azj-Latn",
+          "azj-Latn"
+        ],
+        "azj_Latn-eng_Latn": [
+          "azj-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-azj_Latn": [
+          "eng-Latn",
+          "azj-Latn"
+        ],
+        "bam_Latn-bam_Latn": [
+          "bam-Latn",
+          "bam-Latn"
+        ],
+        "bam_Latn-eng_Latn": [
+          "bam-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-bam_Latn": [
+          "eng-Latn",
+          "bam-Latn"
+        ],
+        "ben_Beng-ben_Beng": [
+          "ben-Beng",
+          "ben-Beng"
+        ],
+        "ben_Beng-eng_Latn": [
+          "ben-Beng",
+          "eng-Latn"
+        ],
+        "eng_Latn-ben_Beng": [
+          "eng-Latn",
+          "ben-Beng"
+        ],
+        "ben_Latn-ben_Latn": [
+          "ben-Latn",
+          "ben-Latn"
+        ],
+        "ben_Latn-eng_Latn": [
+          "ben-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-ben_Latn": [
+          "eng-Latn",
+          "ben-Latn"
+        ],
+        "bod_Tibt-bod_Tibt": [
+          "bod-Tibt",
+          "bod-Tibt"
+        ],
+        "bod_Tibt-eng_Latn": [
+          "bod-Tibt",
+          "eng-Latn"
+        ],
+        "eng_Latn-bod_Tibt": [
+          "eng-Latn",
+          "bod-Tibt"
+        ],
+        "bul_Cyrl-bul_Cyrl": [
+          "bul-Cyrl",
+          "bul-Cyrl"
+        ],
+        "bul_Cyrl-eng_Latn": [
+          "bul-Cyrl",
+          "eng-Latn"
+        ],
+        "eng_Latn-bul_Cyrl": [
+          "eng-Latn",
+          "bul-Cyrl"
+        ],
+        "cat_Latn-cat_Latn": [
+          "cat-Latn",
+          "cat-Latn"
+        ],
+        "cat_Latn-eng_Latn": [
+          "cat-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-cat_Latn": [
+          "eng-Latn",
+          "cat-Latn"
+        ],
+        "ceb_Latn-ceb_Latn": [
+          "ceb-Latn",
+          "ceb-Latn"
+        ],
+        "ceb_Latn-eng_Latn": [
+          "ceb-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-ceb_Latn": [
+          "eng-Latn",
+          "ceb-Latn"
+        ],
+        "ces_Latn-ces_Latn": [
+          "ces-Latn",
+          "ces-Latn"
+        ],
+        "ces_Latn-eng_Latn": [
+          "ces-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-ces_Latn": [
+          "eng-Latn",
+          "ces-Latn"
+        ],
+        "ckb_Arab-ckb_Arab": [
+          "ckb-Arab",
+          "ckb-Arab"
+        ],
+        "ckb_Arab-eng_Latn": [
+          "ckb-Arab",
+          "eng-Latn"
+        ],
+        "eng_Latn-ckb_Arab": [
+          "eng-Latn",
+          "ckb-Arab"
+        ],
+        "dan_Latn-dan_Latn": [
+          "dan-Latn",
+          "dan-Latn"
+        ],
+        "dan_Latn-eng_Latn": [
+          "dan-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-dan_Latn": [
+          "eng-Latn",
+          "dan-Latn"
+        ],
+        "deu_Latn-deu_Latn": [
+          "deu-Latn",
+          "deu-Latn"
+        ],
+        "deu_Latn-eng_Latn": [
+          "deu-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-deu_Latn": [
+          "eng-Latn",
+          "deu-Latn"
+        ],
+        "ell_Grek-ell_Grek": [
+          "ell-Grek",
+          "ell-Grek"
+        ],
+        "ell_Grek-eng_Latn": [
+          "ell-Grek",
+          "eng-Latn"
+        ],
+        "eng_Latn-ell_Grek": [
+          "eng-Latn",
+          "ell-Grek"
+        ],
+        "eng_Latn-eng_Latn": [
+          "eng-Latn",
+          "eng-Latn"
+        ],
+        "est_Latn-est_Latn": [
+          "est-Latn",
+          "est-Latn"
+        ],
+        "est_Latn-eng_Latn": [
+          "est-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-est_Latn": [
+          "eng-Latn",
+          "est-Latn"
+        ],
+        "eus_Latn-eus_Latn": [
+          "eus-Latn",
+          "eus-Latn"
+        ],
+        "eus_Latn-eng_Latn": [
+          "eus-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-eus_Latn": [
+          "eng-Latn",
+          "eus-Latn"
+        ],
+        "fin_Latn-fin_Latn": [
+          "fin-Latn",
+          "fin-Latn"
+        ],
+        "fin_Latn-eng_Latn": [
+          "fin-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-fin_Latn": [
+          "eng-Latn",
+          "fin-Latn"
+        ],
+        "fra_Latn-fra_Latn": [
+          "fra-Latn",
+          "fra-Latn"
+        ],
+        "fra_Latn-eng_Latn": [
+          "fra-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-fra_Latn": [
+          "eng-Latn",
+          "fra-Latn"
+        ],
+        "fuv_Latn-fuv_Latn": [
+          "fuv-Latn",
+          "fuv-Latn"
+        ],
+        "fuv_Latn-eng_Latn": [
+          "fuv-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-fuv_Latn": [
+          "eng-Latn",
+          "fuv-Latn"
+        ],
+        "gaz_Latn-gaz_Latn": [
+          "gaz-Latn",
+          "gaz-Latn"
+        ],
+        "gaz_Latn-eng_Latn": [
+          "gaz-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-gaz_Latn": [
+          "eng-Latn",
+          "gaz-Latn"
+        ],
+        "grn_Latn-grn_Latn": [
+          "grn-Latn",
+          "grn-Latn"
+        ],
+        "grn_Latn-eng_Latn": [
+          "grn-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-grn_Latn": [
+          "eng-Latn",
+          "grn-Latn"
+        ],
+        "guj_Gujr-guj_Gujr": [
+          "guj-Gujr",
+          "guj-Gujr"
+        ],
+        "guj_Gujr-eng_Latn": [
+          "guj-Gujr",
+          "eng-Latn"
+        ],
+        "eng_Latn-guj_Gujr": [
+          "eng-Latn",
+          "guj-Gujr"
+        ],
+        "hat_Latn-hat_Latn": [
+          "hat-Latn",
+          "hat-Latn"
+        ],
+        "hat_Latn-eng_Latn": [
+          "hat-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-hat_Latn": [
+          "eng-Latn",
+          "hat-Latn"
+        ],
+        "hau_Latn-hau_Latn": [
+          "hau-Latn",
+          "hau-Latn"
+        ],
+        "hau_Latn-eng_Latn": [
+          "hau-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-hau_Latn": [
+          "eng-Latn",
+          "hau-Latn"
+        ],
+        "heb_Hebr-heb_Hebr": [
+          "heb-Hebr",
+          "heb-Hebr"
+        ],
+        "heb_Hebr-eng_Latn": [
+          "heb-Hebr",
+          "eng-Latn"
+        ],
+        "eng_Latn-heb_Hebr": [
+          "eng-Latn",
+          "heb-Hebr"
+        ],
+        "hin_Deva-hin_Deva": [
+          "hin-Deva",
+          "hin-Deva"
+        ],
+        "hin_Deva-eng_Latn": [
+          "hin-Deva",
+          "eng-Latn"
+        ],
+        "eng_Latn-hin_Deva": [
+          "eng-Latn",
+          "hin-Deva"
+        ],
+        "hin_Latn-hin_Latn": [
+          "hin-Latn",
+          "hin-Latn"
+        ],
+        "hin_Latn-eng_Latn": [
+          "hin-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-hin_Latn": [
+          "eng-Latn",
+          "hin-Latn"
+        ],
+        "hrv_Latn-hrv_Latn": [
+          "hrv-Latn",
+          "hrv-Latn"
+        ],
+        "hrv_Latn-eng_Latn": [
+          "hrv-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-hrv_Latn": [
+          "eng-Latn",
+          "hrv-Latn"
+        ],
+        "hun_Latn-hun_Latn": [
+          "hun-Latn",
+          "hun-Latn"
+        ],
+        "hun_Latn-eng_Latn": [
+          "hun-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-hun_Latn": [
+          "eng-Latn",
+          "hun-Latn"
+        ],
+        "hye_Armn-hye_Armn": [
+          "hye-Armn",
+          "hye-Armn"
+        ],
+        "hye_Armn-eng_Latn": [
+          "hye-Armn",
+          "eng-Latn"
+        ],
+        "eng_Latn-hye_Armn": [
+          "eng-Latn",
+          "hye-Armn"
+        ],
+        "ibo_Latn-ibo_Latn": [
+          "ibo-Latn",
+          "ibo-Latn"
+        ],
+        "ibo_Latn-eng_Latn": [
+          "ibo-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-ibo_Latn": [
+          "eng-Latn",
+          "ibo-Latn"
+        ],
+        "ilo_Latn-ilo_Latn": [
+          "ilo-Latn",
+          "ilo-Latn"
+        ],
+        "ilo_Latn-eng_Latn": [
+          "ilo-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-ilo_Latn": [
+          "eng-Latn",
+          "ilo-Latn"
+        ],
+        "ind_Latn-ind_Latn": [
+          "ind-Latn",
+          "ind-Latn"
+        ],
+        "ind_Latn-eng_Latn": [
+          "ind-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-ind_Latn": [
+          "eng-Latn",
+          "ind-Latn"
+        ],
+        "isl_Latn-isl_Latn": [
+          "isl-Latn",
+          "isl-Latn"
+        ],
+        "isl_Latn-eng_Latn": [
+          "isl-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-isl_Latn": [
+          "eng-Latn",
+          "isl-Latn"
+        ],
+        "ita_Latn-ita_Latn": [
+          "ita-Latn",
+          "ita-Latn"
+        ],
+        "ita_Latn-eng_Latn": [
+          "ita-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-ita_Latn": [
+          "eng-Latn",
+          "ita-Latn"
+        ],
+        "jav_Latn-jav_Latn": [
+          "jav-Latn",
+          "jav-Latn"
+        ],
+        "jav_Latn-eng_Latn": [
+          "jav-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-jav_Latn": [
+          "eng-Latn",
+          "jav-Latn"
+        ],
+        "jpn_Jpan-jpn_Jpan": [
+          "jpn-Jpan",
+          "jpn-Jpan"
+        ],
+        "jpn_Jpan-eng_Latn": [
+          "jpn-Jpan",
+          "eng-Latn"
+        ],
+        "eng_Latn-jpn_Jpan": [
+          "eng-Latn",
+          "jpn-Jpan"
+        ],
+        "kac_Latn-kac_Latn": [
+          "kac-Latn",
+          "kac-Latn"
+        ],
+        "kac_Latn-eng_Latn": [
+          "kac-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-kac_Latn": [
+          "eng-Latn",
+          "kac-Latn"
+        ],
+        "kan_Knda-kan_Knda": [
+          "kan-Knda",
+          "kan-Knda"
+        ],
+        "kan_Knda-eng_Latn": [
+          "kan-Knda",
+          "eng-Latn"
+        ],
+        "eng_Latn-kan_Knda": [
+          "eng-Latn",
+          "kan-Knda"
+        ],
+        "kat_Geor-kat_Geor": [
+          "kat-Geor",
+          "kat-Geor"
+        ],
+        "kat_Geor-eng_Latn": [
+          "kat-Geor",
+          "eng-Latn"
+        ],
+        "eng_Latn-kat_Geor": [
+          "eng-Latn",
+          "kat-Geor"
+        ],
+        "kaz_Cyrl-kaz_Cyrl": [
+          "kaz-Cyrl",
+          "kaz-Cyrl"
+        ],
+        "kaz_Cyrl-eng_Latn": [
+          "kaz-Cyrl",
+          "eng-Latn"
+        ],
+        "eng_Latn-kaz_Cyrl": [
+          "eng-Latn",
+          "kaz-Cyrl"
+        ],
+        "kea_Latn-kea_Latn": [
+          "kea-Latn",
+          "kea-Latn"
+        ],
+        "kea_Latn-eng_Latn": [
+          "kea-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-kea_Latn": [
+          "eng-Latn",
+          "kea-Latn"
+        ],
+        "khk_Cyrl-khk_Cyrl": [
+          "khk-Cyrl",
+          "khk-Cyrl"
+        ],
+        "khk_Cyrl-eng_Latn": [
+          "khk-Cyrl",
+          "eng-Latn"
+        ],
+        "eng_Latn-khk_Cyrl": [
+          "eng-Latn",
+          "khk-Cyrl"
+        ],
+        "khm_Khmr-khm_Khmr": [
+          "khm-Khmr",
+          "khm-Khmr"
+        ],
+        "khm_Khmr-eng_Latn": [
+          "khm-Khmr",
+          "eng-Latn"
+        ],
+        "eng_Latn-khm_Khmr": [
+          "eng-Latn",
+          "khm-Khmr"
+        ],
+        "kin_Latn-kin_Latn": [
+          "kin-Latn",
+          "kin-Latn"
+        ],
+        "kin_Latn-eng_Latn": [
+          "kin-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-kin_Latn": [
+          "eng-Latn",
+          "kin-Latn"
+        ],
+        "kir_Cyrl-kir_Cyrl": [
+          "kir-Cyrl",
+          "kir-Cyrl"
+        ],
+        "kir_Cyrl-eng_Latn": [
+          "kir-Cyrl",
+          "eng-Latn"
+        ],
+        "eng_Latn-kir_Cyrl": [
+          "eng-Latn",
+          "kir-Cyrl"
+        ],
+        "kor_Hang-kor_Hang": [
+          "kor-Hang",
+          "kor-Hang"
+        ],
+        "kor_Hang-eng_Latn": [
+          "kor-Hang",
+          "eng-Latn"
+        ],
+        "eng_Latn-kor_Hang": [
+          "eng-Latn",
+          "kor-Hang"
+        ],
+        "lao_Laoo-lao_Laoo": [
+          "lao-Laoo",
+          "lao-Laoo"
+        ],
+        "lao_Laoo-eng_Latn": [
+          "lao-Laoo",
+          "eng-Latn"
+        ],
+        "eng_Latn-lao_Laoo": [
+          "eng-Latn",
+          "lao-Laoo"
+        ],
+        "lin_Latn-lin_Latn": [
+          "lin-Latn",
+          "lin-Latn"
+        ],
+        "lin_Latn-eng_Latn": [
+          "lin-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-lin_Latn": [
+          "eng-Latn",
+          "lin-Latn"
+        ],
+        "lit_Latn-lit_Latn": [
+          "lit-Latn",
+          "lit-Latn"
+        ],
+        "lit_Latn-eng_Latn": [
+          "lit-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-lit_Latn": [
+          "eng-Latn",
+          "lit-Latn"
+        ],
+        "lug_Latn-lug_Latn": [
+          "lug-Latn",
+          "lug-Latn"
+        ],
+        "lug_Latn-eng_Latn": [
+          "lug-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-lug_Latn": [
+          "eng-Latn",
+          "lug-Latn"
+        ],
+        "luo_Latn-luo_Latn": [
+          "luo-Latn",
+          "luo-Latn"
+        ],
+        "luo_Latn-eng_Latn": [
+          "luo-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-luo_Latn": [
+          "eng-Latn",
+          "luo-Latn"
+        ],
+        "lvs_Latn-lvs_Latn": [
+          "lvs-Latn",
+          "lvs-Latn"
+        ],
+        "lvs_Latn-eng_Latn": [
+          "lvs-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-lvs_Latn": [
+          "eng-Latn",
+          "lvs-Latn"
+        ],
+        "mal_Mlym-mal_Mlym": [
+          "mal-Mlym",
+          "mal-Mlym"
+        ],
+        "mal_Mlym-eng_Latn": [
+          "mal-Mlym",
+          "eng-Latn"
+        ],
+        "eng_Latn-mal_Mlym": [
+          "eng-Latn",
+          "mal-Mlym"
+        ],
+        "mar_Deva-mar_Deva": [
+          "mar-Deva",
+          "mar-Deva"
+        ],
+        "mar_Deva-eng_Latn": [
+          "mar-Deva",
+          "eng-Latn"
+        ],
+        "eng_Latn-mar_Deva": [
+          "eng-Latn",
+          "mar-Deva"
+        ],
+        "mkd_Cyrl-mkd_Cyrl": [
+          "mkd-Cyrl",
+          "mkd-Cyrl"
+        ],
+        "mkd_Cyrl-eng_Latn": [
+          "mkd-Cyrl",
+          "eng-Latn"
+        ],
+        "eng_Latn-mkd_Cyrl": [
+          "eng-Latn",
+          "mkd-Cyrl"
+        ],
+        "mlt_Latn-mlt_Latn": [
+          "mlt-Latn",
+          "mlt-Latn"
+        ],
+        "mlt_Latn-eng_Latn": [
+          "mlt-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-mlt_Latn": [
+          "eng-Latn",
+          "mlt-Latn"
+        ],
+        "mri_Latn-mri_Latn": [
+          "mri-Latn",
+          "mri-Latn"
+        ],
+        "mri_Latn-eng_Latn": [
+          "mri-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-mri_Latn": [
+          "eng-Latn",
+          "mri-Latn"
+        ],
+        "mya_Mymr-mya_Mymr": [
+          "mya-Mymr",
+          "mya-Mymr"
+        ],
+        "mya_Mymr-eng_Latn": [
+          "mya-Mymr",
+          "eng-Latn"
+        ],
+        "eng_Latn-mya_Mymr": [
+          "eng-Latn",
+          "mya-Mymr"
+        ],
+        "nld_Latn-nld_Latn": [
+          "nld-Latn",
+          "nld-Latn"
+        ],
+        "nld_Latn-eng_Latn": [
+          "nld-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-nld_Latn": [
+          "eng-Latn",
+          "nld-Latn"
+        ],
+        "nob_Latn-nob_Latn": [
+          "nob-Latn",
+          "nob-Latn"
+        ],
+        "nob_Latn-eng_Latn": [
+          "nob-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-nob_Latn": [
+          "eng-Latn",
+          "nob-Latn"
+        ],
+        "npi_Deva-npi_Deva": [
+          "npi-Deva",
+          "npi-Deva"
+        ],
+        "npi_Deva-eng_Latn": [
+          "npi-Deva",
+          "eng-Latn"
+        ],
+        "eng_Latn-npi_Deva": [
+          "eng-Latn",
+          "npi-Deva"
+        ],
+        "npi_Latn-npi_Latn": [
+          "npi-Latn",
+          "npi-Latn"
+        ],
+        "npi_Latn-eng_Latn": [
+          "npi-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-npi_Latn": [
+          "eng-Latn",
+          "npi-Latn"
+        ],
+        "nso_Latn-nso_Latn": [
+          "nso-Latn",
+          "nso-Latn"
+        ],
+        "nso_Latn-eng_Latn": [
+          "nso-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-nso_Latn": [
+          "eng-Latn",
+          "nso-Latn"
+        ],
+        "nya_Latn-nya_Latn": [
+          "nya-Latn",
+          "nya-Latn"
+        ],
+        "nya_Latn-eng_Latn": [
+          "nya-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-nya_Latn": [
+          "eng-Latn",
+          "nya-Latn"
+        ],
+        "ory_Orya-ory_Orya": [
+          "ory-Orya",
+          "ory-Orya"
+        ],
+        "ory_Orya-eng_Latn": [
+          "ory-Orya",
+          "eng-Latn"
+        ],
+        "eng_Latn-ory_Orya": [
+          "eng-Latn",
+          "ory-Orya"
+        ],
+        "pan_Guru-pan_Guru": [
+          "pan-Guru",
+          "pan-Guru"
+        ],
+        "pan_Guru-eng_Latn": [
+          "pan-Guru",
+          "eng-Latn"
+        ],
+        "eng_Latn-pan_Guru": [
+          "eng-Latn",
+          "pan-Guru"
+        ],
+        "pbt_Arab-pbt_Arab": [
+          "pbt-Arab",
+          "pbt-Arab"
+        ],
+        "pbt_Arab-eng_Latn": [
+          "pbt-Arab",
+          "eng-Latn"
+        ],
+        "eng_Latn-pbt_Arab": [
+          "eng-Latn",
+          "pbt-Arab"
+        ],
+        "pes_Arab-pes_Arab": [
+          "pes-Arab",
+          "pes-Arab"
+        ],
+        "pes_Arab-eng_Latn": [
+          "pes-Arab",
+          "eng-Latn"
+        ],
+        "eng_Latn-pes_Arab": [
+          "eng-Latn",
+          "pes-Arab"
+        ],
+        "plt_Latn-plt_Latn": [
+          "plt-Latn",
+          "plt-Latn"
+        ],
+        "plt_Latn-eng_Latn": [
+          "plt-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-plt_Latn": [
+          "eng-Latn",
+          "plt-Latn"
+        ],
+        "pol_Latn-pol_Latn": [
+          "pol-Latn",
+          "pol-Latn"
+        ],
+        "pol_Latn-eng_Latn": [
+          "pol-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-pol_Latn": [
+          "eng-Latn",
+          "pol-Latn"
+        ],
+        "por_Latn-por_Latn": [
+          "por-Latn",
+          "por-Latn"
+        ],
+        "por_Latn-eng_Latn": [
+          "por-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-por_Latn": [
+          "eng-Latn",
+          "por-Latn"
+        ],
+        "ron_Latn-ron_Latn": [
+          "ron-Latn",
+          "ron-Latn"
+        ],
+        "ron_Latn-eng_Latn": [
+          "ron-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-ron_Latn": [
+          "eng-Latn",
+          "ron-Latn"
+        ],
+        "rus_Cyrl-rus_Cyrl": [
+          "rus-Cyrl",
+          "rus-Cyrl"
+        ],
+        "rus_Cyrl-eng_Latn": [
+          "rus-Cyrl",
+          "eng-Latn"
+        ],
+        "eng_Latn-rus_Cyrl": [
+          "eng-Latn",
+          "rus-Cyrl"
+        ],
+        "shn_Mymr-shn_Mymr": [
+          "shn-Mymr",
+          "shn-Mymr"
+        ],
+        "shn_Mymr-eng_Latn": [
+          "shn-Mymr",
+          "eng-Latn"
+        ],
+        "eng_Latn-shn_Mymr": [
+          "eng-Latn",
+          "shn-Mymr"
+        ],
+        "sin_Latn-sin_Latn": [
+          "sin-Latn",
+          "sin-Latn"
+        ],
+        "sin_Latn-eng_Latn": [
+          "sin-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-sin_Latn": [
+          "eng-Latn",
+          "sin-Latn"
+        ],
+        "sin_Sinh-sin_Sinh": [
+          "sin-Sinh",
+          "sin-Sinh"
+        ],
+        "sin_Sinh-eng_Latn": [
+          "sin-Sinh",
+          "eng-Latn"
+        ],
+        "eng_Latn-sin_Sinh": [
+          "eng-Latn",
+          "sin-Sinh"
+        ],
+        "slk_Latn-slk_Latn": [
+          "slk-Latn",
+          "slk-Latn"
+        ],
+        "slk_Latn-eng_Latn": [
+          "slk-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-slk_Latn": [
+          "eng-Latn",
+          "slk-Latn"
+        ],
+        "slv_Latn-slv_Latn": [
+          "slv-Latn",
+          "slv-Latn"
+        ],
+        "slv_Latn-eng_Latn": [
+          "slv-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-slv_Latn": [
+          "eng-Latn",
+          "slv-Latn"
+        ],
+        "sna_Latn-sna_Latn": [
+          "sna-Latn",
+          "sna-Latn"
+        ],
+        "sna_Latn-eng_Latn": [
+          "sna-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-sna_Latn": [
+          "eng-Latn",
+          "sna-Latn"
+        ],
+        "snd_Arab-snd_Arab": [
+          "snd-Arab",
+          "snd-Arab"
+        ],
+        "snd_Arab-eng_Latn": [
+          "snd-Arab",
+          "eng-Latn"
+        ],
+        "eng_Latn-snd_Arab": [
+          "eng-Latn",
+          "snd-Arab"
+        ],
+        "som_Latn-som_Latn": [
+          "som-Latn",
+          "som-Latn"
+        ],
+        "som_Latn-eng_Latn": [
+          "som-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-som_Latn": [
+          "eng-Latn",
+          "som-Latn"
+        ],
+        "sot_Latn-sot_Latn": [
+          "sot-Latn",
+          "sot-Latn"
+        ],
+        "sot_Latn-eng_Latn": [
+          "sot-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-sot_Latn": [
+          "eng-Latn",
+          "sot-Latn"
+        ],
+        "spa_Latn-spa_Latn": [
+          "spa-Latn",
+          "spa-Latn"
+        ],
+        "spa_Latn-eng_Latn": [
+          "spa-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-spa_Latn": [
+          "eng-Latn",
+          "spa-Latn"
+        ],
+        "srp_Cyrl-srp_Cyrl": [
+          "srp-Cyrl",
+          "srp-Cyrl"
+        ],
+        "srp_Cyrl-eng_Latn": [
+          "srp-Cyrl",
+          "eng-Latn"
+        ],
+        "eng_Latn-srp_Cyrl": [
+          "eng-Latn",
+          "srp-Cyrl"
+        ],
+        "ssw_Latn-ssw_Latn": [
+          "ssw-Latn",
+          "ssw-Latn"
+        ],
+        "ssw_Latn-eng_Latn": [
+          "ssw-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-ssw_Latn": [
+          "eng-Latn",
+          "ssw-Latn"
+        ],
+        "sun_Latn-sun_Latn": [
+          "sun-Latn",
+          "sun-Latn"
+        ],
+        "sun_Latn-eng_Latn": [
+          "sun-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-sun_Latn": [
+          "eng-Latn",
+          "sun-Latn"
+        ],
+        "swe_Latn-swe_Latn": [
+          "swe-Latn",
+          "swe-Latn"
+        ],
+        "swe_Latn-eng_Latn": [
+          "swe-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-swe_Latn": [
+          "eng-Latn",
+          "swe-Latn"
+        ],
+        "swh_Latn-swh_Latn": [
+          "swh-Latn",
+          "swh-Latn"
+        ],
+        "swh_Latn-eng_Latn": [
+          "swh-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-swh_Latn": [
+          "eng-Latn",
+          "swh-Latn"
+        ],
+        "tam_Taml-tam_Taml": [
+          "tam-Taml",
+          "tam-Taml"
+        ],
+        "tam_Taml-eng_Latn": [
+          "tam-Taml",
+          "eng-Latn"
+        ],
+        "eng_Latn-tam_Taml": [
+          "eng-Latn",
+          "tam-Taml"
+        ],
+        "tel_Telu-tel_Telu": [
+          "tel-Telu",
+          "tel-Telu"
+        ],
+        "tel_Telu-eng_Latn": [
+          "tel-Telu",
+          "eng-Latn"
+        ],
+        "eng_Latn-tel_Telu": [
+          "eng-Latn",
+          "tel-Telu"
+        ],
+        "tgk_Cyrl-tgk_Cyrl": [
+          "tgk-Cyrl",
+          "tgk-Cyrl"
+        ],
+        "tgk_Cyrl-eng_Latn": [
+          "tgk-Cyrl",
+          "eng-Latn"
+        ],
+        "eng_Latn-tgk_Cyrl": [
+          "eng-Latn",
+          "tgk-Cyrl"
+        ],
+        "tgl_Latn-tgl_Latn": [
+          "tgl-Latn",
+          "tgl-Latn"
+        ],
+        "tgl_Latn-eng_Latn": [
+          "tgl-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-tgl_Latn": [
+          "eng-Latn",
+          "tgl-Latn"
+        ],
+        "tha_Thai-tha_Thai": [
+          "tha-Thai",
+          "tha-Thai"
+        ],
+        "tha_Thai-eng_Latn": [
+          "tha-Thai",
+          "eng-Latn"
+        ],
+        "eng_Latn-tha_Thai": [
+          "eng-Latn",
+          "tha-Thai"
+        ],
+        "tir_Ethi-tir_Ethi": [
+          "tir-Ethi",
+          "tir-Ethi"
+        ],
+        "tir_Ethi-eng_Latn": [
+          "tir-Ethi",
+          "eng-Latn"
+        ],
+        "eng_Latn-tir_Ethi": [
+          "eng-Latn",
+          "tir-Ethi"
+        ],
+        "tsn_Latn-tsn_Latn": [
+          "tsn-Latn",
+          "tsn-Latn"
+        ],
+        "tsn_Latn-eng_Latn": [
+          "tsn-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-tsn_Latn": [
+          "eng-Latn",
+          "tsn-Latn"
+        ],
+        "tso_Latn-tso_Latn": [
+          "tso-Latn",
+          "tso-Latn"
+        ],
+        "tso_Latn-eng_Latn": [
+          "tso-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-tso_Latn": [
+          "eng-Latn",
+          "tso-Latn"
+        ],
+        "tur_Latn-tur_Latn": [
+          "tur-Latn",
+          "tur-Latn"
+        ],
+        "tur_Latn-eng_Latn": [
+          "tur-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-tur_Latn": [
+          "eng-Latn",
+          "tur-Latn"
+        ],
+        "ukr_Cyrl-ukr_Cyrl": [
+          "ukr-Cyrl",
+          "ukr-Cyrl"
+        ],
+        "ukr_Cyrl-eng_Latn": [
+          "ukr-Cyrl",
+          "eng-Latn"
+        ],
+        "eng_Latn-ukr_Cyrl": [
+          "eng-Latn",
+          "ukr-Cyrl"
+        ],
+        "urd_Arab-urd_Arab": [
+          "urd-Arab",
+          "urd-Arab"
+        ],
+        "urd_Arab-eng_Latn": [
+          "urd-Arab",
+          "eng-Latn"
+        ],
+        "eng_Latn-urd_Arab": [
+          "eng-Latn",
+          "urd-Arab"
+        ],
+        "urd_Latn-urd_Latn": [
+          "urd-Latn",
+          "urd-Latn"
+        ],
+        "urd_Latn-eng_Latn": [
+          "urd-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-urd_Latn": [
+          "eng-Latn",
+          "urd-Latn"
+        ],
+        "uzn_Latn-uzn_Latn": [
+          "uzn-Latn",
+          "uzn-Latn"
+        ],
+        "uzn_Latn-eng_Latn": [
+          "uzn-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-uzn_Latn": [
+          "eng-Latn",
+          "uzn-Latn"
+        ],
+        "vie_Latn-vie_Latn": [
+          "vie-Latn",
+          "vie-Latn"
+        ],
+        "vie_Latn-eng_Latn": [
+          "vie-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-vie_Latn": [
+          "eng-Latn",
+          "vie-Latn"
+        ],
+        "war_Latn-war_Latn": [
+          "war-Latn",
+          "war-Latn"
+        ],
+        "war_Latn-eng_Latn": [
+          "war-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-war_Latn": [
+          "eng-Latn",
+          "war-Latn"
+        ],
+        "wol_Latn-wol_Latn": [
+          "wol-Latn",
+          "wol-Latn"
+        ],
+        "wol_Latn-eng_Latn": [
+          "wol-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-wol_Latn": [
+          "eng-Latn",
+          "wol-Latn"
+        ],
+        "xho_Latn-xho_Latn": [
+          "xho-Latn",
+          "xho-Latn"
+        ],
+        "xho_Latn-eng_Latn": [
+          "xho-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-xho_Latn": [
+          "eng-Latn",
+          "xho-Latn"
+        ],
+        "yor_Latn-yor_Latn": [
+          "yor-Latn",
+          "yor-Latn"
+        ],
+        "yor_Latn-eng_Latn": [
+          "yor-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-yor_Latn": [
+          "eng-Latn",
+          "yor-Latn"
+        ],
+        "zho_Hans-zho_Hans": [
+          "zho-Hans",
+          "zho-Hans"
+        ],
+        "zho_Hans-eng_Latn": [
+          "zho-Hans",
+          "eng-Latn"
+        ],
+        "eng_Latn-zho_Hans": [
+          "eng-Latn",
+          "zho-Hans"
+        ],
+        "zho_Hant-zho_Hant": [
+          "zho-Hant",
+          "zho-Hant"
+        ],
+        "zho_Hant-eng_Latn": [
+          "zho-Hant",
+          "eng-Latn"
+        ],
+        "eng_Latn-zho_Hant": [
+          "eng-Latn",
+          "zho-Hant"
+        ],
+        "zsm_Latn-zsm_Latn": [
+          "zsm-Latn",
+          "zsm-Latn"
+        ],
+        "zsm_Latn-eng_Latn": [
+          "zsm-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-zsm_Latn": [
+          "eng-Latn",
+          "zsm-Latn"
+        ],
+        "zul_Latn-zul_Latn": [
+          "zul-Latn",
+          "zul-Latn"
+        ],
+        "zul_Latn-eng_Latn": [
+          "zul-Latn",
+          "eng-Latn"
+        ],
+        "eng_Latn-zul_Latn": [
+          "eng-Latn",
+          "zul-Latn"
+        ],
+        "arb_Arab-arb_Latn": [
+          "arb-Arab",
+          "arb-Latn"
+        ],
+        "arb_Latn-arb_Arab": [
+          "arb-Latn",
+          "arb-Arab"
+        ],
+        "ben_Beng-ben_Latn": [
+          "ben-Beng",
+          "ben-Latn"
+        ],
+        "ben_Latn-ben_Beng": [
+          "ben-Latn",
+          "ben-Beng"
+        ],
+        "hin_Deva-hin_Latn": [
+          "hin-Deva",
+          "hin-Latn"
+        ],
+        "hin_Latn-hin_Deva": [
+          "hin-Latn",
+          "hin-Deva"
+        ],
+        "npi_Deva-npi_Latn": [
+          "npi-Deva",
+          "npi-Latn"
+        ],
+        "npi_Latn-npi_Deva": [
+          "npi-Latn",
+          "npi-Deva"
+        ],
+        "sin_Sinh-sin_Latn": [
+          "sin-Sinh",
+          "sin-Latn"
+        ],
+        "sin_Latn-sin_Sinh": [
+          "sin-Latn",
+          "sin-Sinh"
+        ],
+        "urd_Arab-urd_Latn": [
+          "urd-Arab",
+          "urd-Latn"
+        ],
+        "urd_Latn-urd_Arab": [
+          "urd-Latn",
+          "urd-Arab"
+        ]
+      },
+      "prompt": null,
+      "abstask_prompt": "Retrieve text based on user query.",
+      "task_class": "BelebeleRetrieval",
+      "task_source_sha256": "ffe3ad1ca74e05a2c87f123745e95af73510ac8b29a02eb06d117cbe8e8e3552",
+      "shard_count": 376,
+      "group": "paper_tables_1_3"
+    },
+    {
+      "name": "WikipediaRetrievalMultilingual",
+      "kind": "Retrieval",
+      "dataset": {
+        "path": "ellamind/wikipedia-2023-11-retrieval-multilingual-queries",
+        "revision": "3b6ea595c94bac3448a2ad167ca2e06abd340d6e",
+        "revision_corpus": "f20ac0c449c85358d3d5c72a95f92f1eddc98aa5",
+        "revision_qrels": "ec88a7bb2da034d538e98e3122d2c98530ca1c8d"
+      },
+      "subsets": [
+        "bg",
+        "bn",
+        "cs",
+        "da",
+        "de",
+        "en",
+        "fa",
+        "fi",
+        "hi",
+        "it",
+        "nl",
+        "pt",
+        "ro",
+        "sr",
+        "no",
+        "sv"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "languages": {
+        "bg": [
+          "bul-Cyrl"
+        ],
+        "bn": [
+          "ben-Beng"
+        ],
+        "cs": [
+          "ces-Latn"
+        ],
+        "da": [
+          "dan-Latn"
+        ],
+        "de": [
+          "deu-Latn"
+        ],
+        "en": [
+          "eng-Latn"
+        ],
+        "fa": [
+          "fas-Arab"
+        ],
+        "fi": [
+          "fin-Latn"
+        ],
+        "hi": [
+          "hin-Deva"
+        ],
+        "it": [
+          "ita-Latn"
+        ],
+        "nl": [
+          "nld-Latn"
+        ],
+        "pt": [
+          "por-Latn"
+        ],
+        "ro": [
+          "ron-Latn"
+        ],
+        "sr": [
+          "srp-Cyrl"
+        ],
+        "no": [
+          "nor-Latn"
+        ],
+        "sv": [
+          "swe-Latn"
+        ]
+      },
+      "prompt": null,
+      "abstask_prompt": "Retrieve text based on user query.",
+      "task_class": "WikipediaRetrievalMultilingual",
+      "task_source_sha256": "4cf084108aea6910719023e72cfec529ad6cf62f34fd987322d89e2e172e9137",
+      "shard_count": 16,
+      "group": "paper_tables_1_3"
+    },
+    {
+      "name": "StackOverflowQA",
+      "kind": "Retrieval",
+      "dataset": {
+        "path": "CoIR-Retrieval/stackoverflow-qa",
+        "revision": "db8f169f3894c14a00251061f957b2063eef2bd5"
+      },
+      "subsets": [
+        "default"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "languages": [
+        "eng-Latn"
+      ],
+      "prompt": null,
+      "abstask_prompt": "Retrieve text based on user query.",
+      "task_class": "StackOverflowQARetrieval",
+      "task_source_sha256": "9ef07b5c71eebb3afe6e538eaee8231dddbe537a76f418d6e5aec0d0383a8b78",
+      "shard_count": 1,
+      "group": "paper_tables_1_3"
+    },
+    {
+      "name": "FinancialPhrasebankClassification",
+      "kind": "Classification",
+      "dataset": {
+        "path": "takala/financial_phrasebank",
+        "revision": "1484d06fe7af23030c7c977b12556108d1f67039",
+        "name": "sentences_allagree",
+        "trust_remote_code": true
+      },
+      "subsets": [
+        "default"
+      ],
+      "eval_splits": [
+        "train"
+      ],
+      "languages": [
+        "eng-Latn"
+      ],
+      "prompt": null,
+      "abstask_prompt": "Classify user passages.",
+      "task_class": "FinancialPhrasebankClassification",
+      "task_source_sha256": "39d674bf755f2de7978bcf692989259a4e9d8e7fa325ef23f27ae0b2eb7ddaab",
+      "shard_count": 1,
+      "group": "paper_tables_1_3"
+    },
+    {
+      "name": "SwissJudgementClassification",
+      "kind": "Classification",
+      "dataset": {
+        "path": "rcds/swiss_judgment_prediction",
+        "revision": "29806f87bba4f23d0707d3b6d9ea5432afefbe2f",
+        "trust_remote_code": true
+      },
+      "subsets": [
+        "de",
+        "fr",
+        "it"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "languages": {
+        "de": [
+          "deu-Latn"
+        ],
+        "fr": [
+          "fra-Latn"
+        ],
+        "it": [
+          "ita-Latn"
+        ]
+      },
+      "prompt": null,
+      "abstask_prompt": "Classify user passages.",
+      "task_class": "SwissJudgementClassification",
+      "task_source_sha256": "177bbca02e6e047d84a43c0c1df72030fbcea91676f996f68cf0c4dce6e7f9d8",
+      "shard_count": 3,
+      "group": "paper_tables_1_3"
+    },
+    {
+      "name": "PoemSentimentClassification",
+      "kind": "Classification",
+      "dataset": {
+        "path": "google-research-datasets/poem_sentiment",
+        "revision": "329d529d875a00c47ec71954a1a96ae167584770",
+        "trust_remote_code": true
+      },
+      "subsets": [
+        "default"
+      ],
+      "eval_splits": [
+        "validation",
+        "test"
+      ],
+      "languages": [
+        "eng-Latn"
+      ],
+      "prompt": null,
+      "abstask_prompt": "Classify user passages.",
+      "task_class": "PoemSentimentClassification",
+      "task_source_sha256": "ce765670a1daf8bfa47890b4ed96abf3da24f4086fe96f880dc6d235eb401529",
+      "shard_count": 2,
+      "group": "paper_tables_1_3"
+    },
+    {
+      "name": "MassiveIntentClassification",
+      "kind": "Classification",
+      "dataset": {
+        "path": "mteb/amazon_massive_intent",
+        "revision": "4672e20407010da34463acc759c162ca9734bca6"
+      },
+      "subsets": [
+        "af",
+        "am",
+        "ar",
+        "az",
+        "bn",
+        "cy",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "fa",
+        "fi",
+        "fr",
+        "he",
+        "hi",
+        "hu",
+        "hy",
+        "id",
+        "is",
+        "it",
+        "ja",
+        "jv",
+        "ka",
+        "km",
+        "kn",
+        "ko",
+        "lv",
+        "ml",
+        "mn",
+        "ms",
+        "my",
+        "nb",
+        "nl",
+        "pl",
+        "pt",
+        "ro",
+        "ru",
+        "sl",
+        "sq",
+        "sv",
+        "sw",
+        "ta",
+        "te",
+        "th",
+        "tl",
+        "tr",
+        "ur",
+        "vi",
+        "zh-CN",
+        "zh-TW"
+      ],
+      "eval_splits": [
+        "validation",
+        "test"
+      ],
+      "languages": {
+        "af": [
+          "afr-Latn"
+        ],
+        "am": [
+          "amh-Ethi"
+        ],
+        "ar": [
+          "ara-Arab"
+        ],
+        "az": [
+          "aze-Latn"
+        ],
+        "bn": [
+          "ben-Beng"
+        ],
+        "cy": [
+          "cym-Latn"
+        ],
+        "da": [
+          "dan-Latn"
+        ],
+        "de": [
+          "deu-Latn"
+        ],
+        "el": [
+          "ell-Grek"
+        ],
+        "en": [
+          "eng-Latn"
+        ],
+        "es": [
+          "spa-Latn"
+        ],
+        "fa": [
+          "fas-Arab"
+        ],
+        "fi": [
+          "fin-Latn"
+        ],
+        "fr": [
+          "fra-Latn"
+        ],
+        "he": [
+          "heb-Hebr"
+        ],
+        "hi": [
+          "hin-Deva"
+        ],
+        "hu": [
+          "hun-Latn"
+        ],
+        "hy": [
+          "hye-Armn"
+        ],
+        "id": [
+          "ind-Latn"
+        ],
+        "is": [
+          "isl-Latn"
+        ],
+        "it": [
+          "ita-Latn"
+        ],
+        "ja": [
+          "jpn-Jpan"
+        ],
+        "jv": [
+          "jav-Latn"
+        ],
+        "ka": [
+          "kat-Geor"
+        ],
+        "km": [
+          "khm-Khmr"
+        ],
+        "kn": [
+          "kan-Knda"
+        ],
+        "ko": [
+          "kor-Kore"
+        ],
+        "lv": [
+          "lav-Latn"
+        ],
+        "ml": [
+          "mal-Mlym"
+        ],
+        "mn": [
+          "mon-Cyrl"
+        ],
+        "ms": [
+          "msa-Latn"
+        ],
+        "my": [
+          "mya-Mymr"
+        ],
+        "nb": [
+          "nob-Latn"
+        ],
+        "nl": [
+          "nld-Latn"
+        ],
+        "pl": [
+          "pol-Latn"
+        ],
+        "pt": [
+          "por-Latn"
+        ],
+        "ro": [
+          "ron-Latn"
+        ],
+        "ru": [
+          "rus-Cyrl"
+        ],
+        "sl": [
+          "slv-Latn"
+        ],
+        "sq": [
+          "sqi-Latn"
+        ],
+        "sv": [
+          "swe-Latn"
+        ],
+        "sw": [
+          "swa-Latn"
+        ],
+        "ta": [
+          "tam-Taml"
+        ],
+        "te": [
+          "tel-Telu"
+        ],
+        "th": [
+          "tha-Thai"
+        ],
+        "tl": [
+          "tgl-Latn"
+        ],
+        "tr": [
+          "tur-Latn"
+        ],
+        "ur": [
+          "urd-Arab"
+        ],
+        "vi": [
+          "vie-Latn"
+        ],
+        "zh-CN": [
+          "cmo-Hans"
+        ],
+        "zh-TW": [
+          "cmo-Hant"
+        ]
+      },
+      "prompt": "Given a user utterance as query, find the user intents",
+      "abstask_prompt": "Classify user passages.",
+      "task_class": "MassiveIntentClassification",
+      "task_source_sha256": "5f41310ada49b7d2188d93a83a6eb71ead14e57407e94faf826bc4ce8c7a79a4",
+      "shard_count": 102,
+      "group": "paper_tables_1_3"
+    },
+    {
+      "name": "TweetTopicSingleClassification",
+      "kind": "Classification",
+      "dataset": {
+        "path": "cardiffnlp/tweet_topic_single",
+        "revision": "87b7a0d1c402dbb481db649569c556d9aa27ac05",
+        "trust_remote_code": true
+      },
+      "subsets": [
+        "default"
+      ],
+      "eval_splits": [
+        "test_2021"
+      ],
+      "languages": [
+        "eng-Latn"
+      ],
+      "prompt": null,
+      "abstask_prompt": "Classify user passages.",
+      "task_class": "TweetTopicSingleClassification",
+      "task_source_sha256": "7da93bb5eccc8d3f442af3fa74925fea99c4b800087c508170f3a993ebda9fa0",
+      "shard_count": 1,
+      "group": "paper_tables_1_3"
+    },
+    {
+      "name": "STSBenchmark",
+      "kind": "STS",
+      "dataset": {
+        "path": "mteb/stsbenchmark-sts",
+        "revision": "b0fddb56ed78048fa8b90373c8a3cfc37b684831"
+      },
+      "subsets": [
+        "default"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "languages": [
+        "eng-Latn"
+      ],
+      "prompt": null,
+      "abstask_prompt": "Retrieve semantically similar text.",
+      "task_class": "STSBenchmarkSTS",
+      "task_source_sha256": "4175dee4f7b8d569ae7b11635e7e9bba80456bdf3fd6b8e360abd822daec4878",
+      "shard_count": 1,
+      "group": "paper_tables_1_3"
+    },
+    {
+      "name": "FinParaSTS",
+      "kind": "STS",
+      "dataset": {
+        "path": "TurkuNLP/turku_paraphrase_corpus",
+        "revision": "e4428e399de70a21b8857464e76f0fe859cabe05",
+        "name": "plain",
+        "trust_remote_code": true
+      },
+      "subsets": [
+        "default"
+      ],
+      "eval_splits": [
+        "validation",
+        "test"
+      ],
+      "languages": [
+        "fin-Latn"
+      ],
+      "prompt": null,
+      "abstask_prompt": "Retrieve semantically similar text.",
+      "task_class": "FinParaSTS",
+      "task_source_sha256": "e52d66212ccaa9f2e8ea388be6f65c298419bbfb768905021e4045a0675a2914",
+      "shard_count": 2,
+      "group": "paper_tables_1_3"
+    },
+    {
+      "name": "SICK-R",
+      "kind": "STS",
+      "dataset": {
+        "path": "mteb/sickr-sts",
+        "revision": "20a6d6f312dd54037fe07a32d58e5e168867909d"
+      },
+      "subsets": [
+        "default"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "languages": [
+        "eng-Latn"
+      ],
+      "prompt": null,
+      "abstask_prompt": "Retrieve semantically similar text.",
+      "task_class": "SickrSTS",
+      "task_source_sha256": "71677c8ce55f48bd900c59c34d11ddbf40d9ead8142e32f99160cee48fc9ef7a",
+      "shard_count": 1,
+      "group": "paper_tables_1_3"
+    },
+    {
+      "name": "STS22.v2",
+      "kind": "STS",
+      "dataset": {
+        "path": "mteb/sts22-crosslingual-sts",
+        "revision": "d31f33a128469b20e357535c39b82fb3c3f6f2bd"
+      },
+      "subsets": [
+        "en",
+        "de",
+        "es",
+        "pl",
+        "tr",
+        "ar",
+        "ru",
+        "zh",
+        "fr",
+        "de-en",
+        "es-en",
+        "it",
+        "pl-en",
+        "zh-en",
+        "es-it",
+        "de-fr",
+        "de-pl",
+        "fr-pl"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "languages": {
+        "en": [
+          "eng-Latn"
+        ],
+        "de": [
+          "deu-Latn"
+        ],
+        "es": [
+          "spa-Latn"
+        ],
+        "pl": [
+          "pol-Latn"
+        ],
+        "tr": [
+          "tur-Latn"
+        ],
+        "ar": [
+          "ara-Arab"
+        ],
+        "ru": [
+          "rus-Cyrl"
+        ],
+        "zh": [
+          "cmn-Hans"
+        ],
+        "fr": [
+          "fra-Latn"
+        ],
+        "de-en": [
+          "deu-Latn",
+          "eng-Latn"
+        ],
+        "es-en": [
+          "spa-Latn",
+          "eng-Latn"
+        ],
+        "it": [
+          "ita-Latn"
+        ],
+        "pl-en": [
+          "pol-Latn",
+          "eng-Latn"
+        ],
+        "zh-en": [
+          "cmn-Hans",
+          "eng-Latn"
+        ],
+        "es-it": [
+          "spa-Latn",
+          "ita-Latn"
+        ],
+        "de-fr": [
+          "deu-Latn",
+          "fra-Latn"
+        ],
+        "de-pl": [
+          "deu-Latn",
+          "pol-Latn"
+        ],
+        "fr-pl": [
+          "fra-Latn",
+          "pol-Latn"
+        ]
+      },
+      "prompt": null,
+      "abstask_prompt": "Retrieve semantically similar text.",
+      "task_class": "STS22CrosslingualSTSv2",
+      "task_source_sha256": "f5445612f7afa763a0a6f12a3353230aa39514f6afacb3e5e170971b580a5276",
+      "shard_count": 18,
+      "group": "paper_tables_1_3"
+    },
+    {
+      "name": "SemRel24STS",
+      "kind": "STS",
+      "dataset": {
+        "path": "SemRel/SemRel2024",
+        "revision": "ef5c383d1b87eb8feccde3dfb7f95e42b1b050dd"
+      },
+      "subsets": [
+        "afr",
+        "amh",
+        "arb",
+        "arq",
+        "ary",
+        "eng",
+        "hau",
+        "hin",
+        "ind",
+        "kin",
+        "mar",
+        "tel"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "languages": {
+        "afr": [
+          "afr-Latn"
+        ],
+        "amh": [
+          "amh-Ethi"
+        ],
+        "arb": [
+          "arb-Arab"
+        ],
+        "arq": [
+          "arq-Arab"
+        ],
+        "ary": [
+          "ary-Arab"
+        ],
+        "eng": [
+          "eng-Latn"
+        ],
+        "hau": [
+          "hau-Latn"
+        ],
+        "hin": [
+          "hin-Deva"
+        ],
+        "ind": [
+          "ind-Latn"
+        ],
+        "kin": [
+          "kin-Latn"
+        ],
+        "mar": [
+          "mar-Deva"
+        ],
+        "tel": [
+          "tel-Telu"
+        ]
+      },
+      "prompt": null,
+      "abstask_prompt": "Retrieve semantically similar text.",
+      "task_class": "SemRel24STS",
+      "task_source_sha256": "4a5319ddebce7158404f77a977fe8e37e9970410f9a081c601b935a08f0fb71e",
+      "shard_count": 12,
+      "group": "paper_tables_1_3"
+    },
+    {
+      "name": "STS12",
+      "kind": "STS",
+      "dataset": {
+        "path": "mteb/sts12-sts",
+        "revision": "a0d554a64d88156834ff5ae9920b964011b16384"
+      },
+      "subsets": [
+        "default"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "languages": [
+        "eng-Latn"
+      ],
+      "prompt": null,
+      "abstask_prompt": "Retrieve semantically similar text.",
+      "task_class": "STS12STS",
+      "task_source_sha256": "19083db793336bb8df3bb68d6285c24250758ea59e0e1ac22ab076e91e06df12",
+      "shard_count": 1,
+      "group": "paper_tables_1_3"
+    },
+    {
+      "name": "STS13",
+      "kind": "STS",
+      "dataset": {
+        "path": "mteb/sts13-sts",
+        "revision": "7e90230a92c190f1bf69ae9002b8cea547a64cca"
+      },
+      "subsets": [
+        "default"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "languages": [
+        "eng-Latn"
+      ],
+      "prompt": null,
+      "abstask_prompt": "Retrieve semantically similar text.",
+      "task_class": "STS13STS",
+      "task_source_sha256": "b45b182eb6d0859e36c0d414481a95303edac351113c33838ca76166aff5392e",
+      "shard_count": 1,
+      "group": "paper_tables_1_3"
+    },
+    {
+      "name": "STS14",
+      "kind": "STS",
+      "dataset": {
+        "path": "mteb/sts14-sts",
+        "revision": "6031580fec1f6af667f0bd2da0a551cf4f0b2375"
+      },
+      "subsets": [
+        "default"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "languages": [
+        "eng-Latn"
+      ],
+      "prompt": null,
+      "abstask_prompt": "Retrieve semantically similar text.",
+      "task_class": "STS14STS",
+      "task_source_sha256": "0a78f1ac508c43fe05a8168be3bb83d12eafdc997ec735af6b306dd28a147fca",
+      "shard_count": 1,
+      "group": "paper_tables_1_3"
+    },
+    {
+      "name": "STS15",
+      "kind": "STS",
+      "dataset": {
+        "path": "mteb/sts15-sts",
+        "revision": "ae752c7c21bf194d8b67fd573edf7ae58183cbe3"
+      },
+      "subsets": [
+        "default"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "languages": [
+        "eng-Latn"
+      ],
+      "prompt": null,
+      "abstask_prompt": "Retrieve semantically similar text.",
+      "task_class": "STS15STS",
+      "task_source_sha256": "a8010ac43413b22ef7e5c7ee8e8a3756088bb04dbc5819b4353a626c3cb1989d",
+      "shard_count": 1,
+      "group": "paper_tables_1_3"
+    },
+    {
+      "name": "STS17",
+      "kind": "STS",
+      "dataset": {
+        "path": "mteb/sts17-crosslingual-sts",
+        "revision": "faeb762787bd10488a50c8b5be4a3b82e411949c"
+      },
+      "subsets": [
+        "ko-ko",
+        "ar-ar",
+        "en-ar",
+        "en-de",
+        "en-en",
+        "en-tr",
+        "es-en",
+        "es-es",
+        "fr-en",
+        "it-en",
+        "nl-en"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "languages": {
+        "ko-ko": [
+          "kor-Hang"
+        ],
+        "ar-ar": [
+          "ara-Arab"
+        ],
+        "en-ar": [
+          "eng-Latn",
+          "ara-Arab"
+        ],
+        "en-de": [
+          "eng-Latn",
+          "deu-Latn"
+        ],
+        "en-en": [
+          "eng-Latn"
+        ],
+        "en-tr": [
+          "eng-Latn",
+          "tur-Latn"
+        ],
+        "es-en": [
+          "spa-Latn",
+          "eng-Latn"
+        ],
+        "es-es": [
+          "spa-Latn"
+        ],
+        "fr-en": [
+          "fra-Latn",
+          "eng-Latn"
+        ],
+        "it-en": [
+          "ita-Latn",
+          "eng-Latn"
+        ],
+        "nl-en": [
+          "nld-Latn",
+          "eng-Latn"
+        ]
+      },
+      "prompt": null,
+      "abstask_prompt": "Retrieve semantically similar text.",
+      "task_class": "STS17Crosslingual",
+      "task_source_sha256": "920cc6d9decc148d2bb7931b5ad4a32f381c2a8dbd8a213d2cd3a34abcff02e7",
+      "shard_count": 11,
+      "group": "paper_tables_1_3"
+    },
+    {
+      "name": "MedicalQARetrieval",
+      "kind": "Retrieval",
+      "dataset": {
+        "path": "mteb/medical_qa",
+        "revision": "ae763399273d8b20506b80cf6f6f9a31a6a2b238"
+      },
+      "subsets": [
+        "default"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "languages": [
+        "eng-Latn"
+      ],
+      "prompt": null,
+      "abstask_prompt": "Retrieve text based on user query.",
+      "task_class": "MedicalQARetrieval",
+      "task_source_sha256": "b9492daa953e6dbddf8cf4a21b805e1b430d0b21b2b175ab6d00e7c9c778425c",
+      "shard_count": 1,
+      "group": "medical_generalization"
+    },
+    {
+      "name": "NFCorpus",
+      "kind": "Retrieval",
+      "dataset": {
+        "path": "mteb/nfcorpus",
+        "revision": "ec0fa4fe99da2ff19ca1214b7966684033a58814"
+      },
+      "subsets": [
+        "default"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "languages": [
+        "eng-Latn"
+      ],
+      "prompt": {
+        "query": "Given a question, retrieve relevant documents that best answer the question"
+      },
+      "abstask_prompt": "Retrieve text based on user query.",
+      "task_class": "NFCorpus",
+      "task_source_sha256": "54d8498a7729148e2d3653bc019b52816529308fcb502e4cb5036261f89e82b1",
+      "shard_count": 1,
+      "group": "medical_generalization"
+    },
+    {
+      "name": "BIOSSES",
+      "kind": "STS",
+      "dataset": {
+        "path": "mteb/biosses-sts",
+        "revision": "d3fb88f8f02e40887cd149695127462bbcf29b4a"
+      },
+      "subsets": [
+        "default"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "languages": [
+        "eng-Latn"
+      ],
+      "prompt": null,
+      "abstask_prompt": "Retrieve semantically similar text.",
+      "task_class": "BiossesSTS",
+      "task_source_sha256": "9d47fd000d56f4f4d1165d050a3640d4d8b6469ff7564912842388a96cece71e",
+      "shard_count": 1,
+      "group": "medical_generalization"
+    }
+  ]
+}
