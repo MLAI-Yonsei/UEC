@@ -59,7 +59,7 @@ def main():
     if args.gpu_uuid:
         os.environ['CUDA_VISIBLE_DEVICES']=args.gpu_uuid
     storage=native.configure_storage()
-    runtime=native.runtime_report(MODEL)
+    runtime=native.runtime_report(MODEL,target_mteb='1.38.9')
     policy_file=native.PROJECT_ROOT/'configs/uec_paper_reporting.json'
     policy=json.loads(policy_file.read_text())
     selections={name:policy['tasks'][name] for name in dict.fromkeys(args.tasks)}
@@ -79,7 +79,7 @@ def main():
         print(json.dumps(request,indent=2,ensure_ascii=False))
         return
     if runtime['evaluation_mismatches']:
-        parser.error('Use the pinned shared requirements.txt runtime')
+        parser.error('Legacy MTEB 1.38.9 runner: use the archived environment in exp_mteb/HARRIER_BASELINE.md; current root requirements use run_paper_v2.py')
     import mteb
     if args.check_protocol:
         tasks=[mteb.get_task(name,hf_subsets=[s['hf_subset']],eval_splits=[s['split']])

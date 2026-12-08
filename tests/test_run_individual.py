@@ -234,6 +234,7 @@ def test_default_install_preserves_the_completed_harrier_runtime():
                      "sentence_transformers", "sympy", "tabulate", "tokenizers",
                      "torch", "tqdm", "transformers"]
     expected = {name: normalized[name.replace("-", "_")] for name in package_names}
+    expected['mteb'] = json.loads((root/'configs/mteb_2_28_0_reference.json').read_text())['target_version']
     assert actual == expected
 
 

@@ -63,7 +63,7 @@ def configure_storage():
             for key in keys if key in os.environ}
 
 
-def runtime_report(model_name="microsoft/harrier-oss-v1-0.6b"):
+def runtime_report(model_name="microsoft/harrier-oss-v1-0.6b", *, target_mteb=None):
     evaluation_file = PROJECT_ROOT / "requirements.txt"
     main_reference = json.loads((PROJECT_ROOT / "configs/uec_main_reference.json").read_text())
 
@@ -74,6 +74,8 @@ def runtime_report(model_name="microsoft/harrier-oss-v1-0.6b"):
 
     main_pins = main_reference["pins"]
     expected = read_pins("requirements.txt")
+    if target_mteb is not None:
+        expected['mteb'] = target_mteb
     harrier_reference = dict(main_pins)
     harrier_reference["transformers"] = expected["transformers"]
     is_harrier = model_name.lower().rstrip("/") == "microsoft/harrier-oss-v1-0.6b"
@@ -186,7 +188,7 @@ def main():
     try:
         output_root = data_path(args.output_folder, "output_folder")
         storage = configure_storage()
-        runtime = runtime_report(args.model_name)
+        runtime = runtime_report(args.model_name, target_mteb='1.38.9')
         encoding = encoding_report(args.encoder_profile, args.model_name, names,
             runtime["installed"]["transformers"] or runtime["evaluation_pins"]["transformers"])
         prefix = output_root if encoding["profile"] == "main" else output_root / encoding["profile"]
@@ -237,9 +239,9 @@ def main():
     # Inspection may use the existing reproduction environment; evaluation
     # requires the declared pins rather than silently mixing runtimes.
     if request["runtime"]["installed"]["mteb"] != "1.38.9":
-        parser.error("MTEB 1.38.9 is required; install requirements.txt")
+        parser.error("Legacy runner requires MTEB 1.38.9; use the archived environment in exp_mteb/HARRIER_BASELINE.md. Current root requirements use run_paper_v2.py.")
     if not args.check_protocol and request["runtime"]["evaluation_mismatches"]:
-        parser.error("Evaluation runtime differs from its declared pins; inspect --dry_run and requirements.txt")
+        parser.error("Legacy runtime differs from its declared pins; inspect --dry_run and the archived environment in exp_mteb/HARRIER_BASELINE.md")
 
     import mteb
 

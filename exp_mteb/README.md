@@ -4,20 +4,24 @@ This document outlines the workflow for running various [Massive Text Embedding 
 
 ## Current Harrier-0.6B baseline
 
-The completed 23-subset run uses **`run_paper.py` with token-budgeted batches**,
-plus the Swiss-only `run_paper_numpy_compat.py` adapter. Follow the
-[current Harrier instructions](HARRIER_BASELINE.md) for installation and a
-per-task full-suite loop. Scores and public-result comparisons are in
-[the full 23-task upgrade comparison](../reports/harrier-0.6b/2026-12-08-upgraded/comparison.md).
-The root requirements now use the verified Torch 2.8.0+cu126 / Transformers 4.57.6 /
-Sentence Transformers 5.2.2 runtime. Classification AUROC is computed from the
-saved probabilities of the same native classifiers (binary or multiclass macro
-OvR, then the mean over 10 trials); exact equivalence to the paper is unconfirmed.
+The current single-model runner is **`run_paper_v2.py` with MTEB 2.28.0**,
+explicit subset/split selection and token-budgeted batches. Follow the
+[Harrier instructions](HARRIER_BASELINE.md). Results and evaluator differences
+are in the [23-task comparison](../reports/harrier-0.6b/2026-12-08-mteb-2.28.0/comparison.md).
+The root requirements pin the current single-model environment. Classification
+AUROC is computed from the probabilities of the same native classifiers and is
+reported separately from native keys; exact paper equivalence is unconfirmed.
 
-`run_individual.py` is retained for the earlier fixed-batch/native-all-subsets
-profile. The original LA/cache/ensemble/merging scripts described below remain
-available, but their Harrier Stage1/UA integration is not implemented or verified
-by this single-model evaluation. See the [UA review](../docs/UEC_UA_INTEGRATION_REVIEW.md).
+`run_paper.py`, `run_paper_numpy_compat.py` and `run_individual.py` preserve the
+MTEB 1.38.9 profiles. Use their archived environment described in the Harrier
+instructions; root requirements now install MTEB 2.28.0.
+
+The original LA/cache/ensemble/merging scripts below describe the legacy MTEB
+1.38.9 workflow; they have not been ported to the new evaluator. The new
+[Notion UA implementation](../x_uec/ua/README.md) accepts validated Stage1 Gaussian
+artifacts and preserves covariance for UEC stages 2/3. New Harrier LA fitting,
+UA training and ensemble evaluations have not been run. See the
+[integration review](../docs/UEC_UA_INTEGRATION_REVIEW.md).
 
 ### Workflow Overview
 
@@ -67,7 +71,7 @@ This script runs native MTEB evaluation for a single model and saves task result
 **Example Usage:**
 
 ```bash
-# Run from the repository root in the environment described in HARRIER_BASELINE.md
+# Legacy MTEB 1.38.9 environment only; see HARRIER_BASELINE.md
 python exp_mteb/run_individual.py \
     --model_name "microsoft/harrier-oss-v1-0.6b" \
     --task all \

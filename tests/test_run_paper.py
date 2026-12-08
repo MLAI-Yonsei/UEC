@@ -43,6 +43,8 @@ def test_paper_runner_filters_exact_subset_before_evaluation_and_isolates_result
         install_budgeted_encoding=lambda model,*args,**kwargs:model))
     spec=importlib.util.spec_from_file_location('run_paper_test',SOURCE)
     module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
+    monkeypatch.setattr(module.native,'runtime_report',lambda *a,**kw:
+                        {'evaluation_mismatches':{},'installed':{'transformers':'4.57.6'}})
     monkeypatch.setattr(sys,'argv',[str(SOURCE),'--tasks','STS22.v2','--output_folder',str(tmp_path)])
     module.main()
     assert trace[0][0]=='model'

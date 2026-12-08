@@ -1,6 +1,7 @@
 """Check probability AUROC and preservation of real native MTEB classification."""
 import importlib
 import importlib.util
+from importlib import metadata
 from pathlib import Path
 
 import numpy as np
@@ -8,6 +9,8 @@ import pytest
 
 
 SOURCE = Path(__file__).resolve().parents[1] / 'exp_mteb/classification_auroc.py'
+requires_v1 = pytest.mark.skipif(metadata.version('mteb') != '1.38.9',
+                                 reason='Archived MTEB1 native hook; the MTEB2 hook has its own tests')
 
 
 def supplement():
@@ -64,6 +67,7 @@ def evaluator(cls):
                task_name='PoemSentimentClassification', seed=42)
 
 
+@requires_v1
 def test_observer_preserves_native_scores_and_test_cache_and_restores_classes(tmp_path):
     native = importlib.import_module('mteb.evaluation.evaluators.ClassificationEvaluator')
     task = importlib.import_module('mteb.abstasks.AbsTaskClassification')
@@ -88,6 +92,7 @@ def test_observer_preserves_native_scores_and_test_cache_and_restores_classes(tm
     assert saved['probabilities'].shape == (4,2)
 
 
+@requires_v1
 def test_native_classes_are_restored_when_model_inference_fails(tmp_path):
     native = importlib.import_module('mteb.evaluation.evaluators.ClassificationEvaluator')
     task = importlib.import_module('mteb.abstasks.AbsTaskClassification')
@@ -114,6 +119,7 @@ def test_supplement_cannot_reuse_native_output_tree(tmp_path, monkeypatch):
     assert module.supplement_output(first) == first
 
 
+@requires_v1
 def test_observer_accepts_actual_massive_string_class_labels(tmp_path):
     task = importlib.import_module('mteb.abstasks.AbsTaskClassification')
     with supplement().observe_native_auroc(tmp_path):
@@ -128,6 +134,7 @@ def test_observer_accepts_actual_massive_string_class_labels(tmp_path):
     assert audit['y_train'].tolist() == ['alarm_set','audio_volume_mute','weather_query']
 
 
+@requires_v1
 def test_native_subset_artifacts_have_unit_identity_and_strict_json(tmp_path):
     import mteb
     from datasets import Dataset, DatasetDict

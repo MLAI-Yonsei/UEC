@@ -1,9 +1,9 @@
 # Harrier-0.6B single-model evaluation (Python 3.11).
-# Verified upgrade: reports/harrier-0.6b/2026-12-08-upgraded/README.md.
+# MTEB upgrade: reports/harrier-0.6b/2026-12-08-mteb-2.28.0/README.md.
 # Install Torch's tested CUDA 12.6 build first; see exp_mteb/HARRIER_BASELINE.md.
 # Upstream main's original pins are recorded in configs/uec_main_reference.json.
 datasets==2.19.0
-mteb==1.38.9
+mteb==2.28.0
 numpy==2.3.1
 peft==0.15.2
 scikit-learn==1.9.1

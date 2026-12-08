@@ -1,0 +1,827 @@
+{
+  "target_version": "2.28.0",
+  "checked_at": "2026-12-08",
+  "latest_stable_verified": true,
+  "latest_release_url": "https://github.com/embeddings-benchmark/mteb/releases/tag/2.28.0",
+  "published_at": "2026-12-07T23:11:21Z",
+  "wheels": {
+    "1.38.9": {
+      "sha256": "e1354a44023fab832efea0dbee6d0fa7d1866af9343c1a17a31f486180eeeda5",
+      "url": "https://files.pythonhosted.org/packages/58/85/be6cc84dbb584b88fa278b4283f39722561a0a050eb28d118f4c86de5b89/mteb-1.38.9-py3-none-any.whl"
+    },
+    "2.26.20": {
+      "sha256": "60a234a877126a054fa3007e88801b672d9118744b7d23bf945a74ee12b6c1ee",
+      "url": "https://files.pythonhosted.org/packages/0c/dd/5cef8947438ec521353fb731da16ea074ad7a237bc43f18667e6166f0161/mteb-2.26.20-py3-none-any.whl"
+    },
+    "2.28.0": {
+      "sha256": "7ed1fcdf34f364a28265b42599e061cd36afef57f62fc19c96aa51cb81663fd3",
+      "url": "https://files.pythonhosted.org/packages/28/28/cc0cba3329721b22cc0d6c06cd88e830dc9e4d490d2cacfc905892424a07/mteb-2.28.0-py3-none-any.whl"
+    }
+  },
+  "selected_tasks": 23,
+  "changed_from_1_38_9": 9,
+  "changed_2_26_20_to_2_28_0": 0,
+  "tasks": [
+    {
+      "task": "SCIDOCS",
+      "selection": {
+        "split": "test",
+        "hf_subset": "default"
+      },
+      "changed_from_1_38_9": false,
+      "versions": {
+        "1.38.9": {
+          "dataset": {
+            "path": "mteb/scidocs",
+            "revision": "f8c2fcf00f625baaa80f62ec5bd9e1fff3b8ae88"
+          },
+          "file": "mteb/tasks/Retrieval/eng/SCIDOCSRetrieval.py",
+          "source_sha256": "2ff39ae2dc02734b7752f4e9ad4d6662afcec536510a546d493f0c4436021bef"
+        },
+        "2.26.20": {
+          "dataset": {
+            "path": "mteb/scidocs",
+            "revision": "f8c2fcf00f625baaa80f62ec5bd9e1fff3b8ae88"
+          },
+          "file": "mteb/tasks/retrieval/eng/scidocs_retrieval.py",
+          "source_sha256": "91ffd6345e5ab7ae6e2525d8799998dc0b893e35a562b976beb87a2f705d8cb0"
+        },
+        "2.28.0": {
+          "dataset": {
+            "path": "mteb/scidocs",
+            "revision": "f8c2fcf00f625baaa80f62ec5bd9e1fff3b8ae88"
+          },
+          "file": "mteb/tasks/retrieval/eng/scidocs_retrieval.py",
+          "source_sha256": "bd3e370ea12d6f9e70e528b8da48fe06a6b537eaf71f48b90e266ac7611375f1"
+        }
+      }
+    },
+    {
+      "task": "LegalBenchCorporateLobbying",
+      "selection": {
+        "split": "test",
+        "hf_subset": "default"
+      },
+      "changed_from_1_38_9": false,
+      "versions": {
+        "1.38.9": {
+          "dataset": {
+            "path": "mteb/legalbench_corporate_lobbying",
+            "revision": "f69691c650464e62546d7f2a4536f8f87c891e38"
+          },
+          "file": "mteb/tasks/Retrieval/eng/LegalBenchCorporateLobbyingRetrieval.py",
+          "source_sha256": "0379ba4a665c48841160a1786351393c2be5b55c41180b5731aa4fd3929091c1"
+        },
+        "2.26.20": {
+          "dataset": {
+            "path": "mteb/legalbench_corporate_lobbying",
+            "revision": "f69691c650464e62546d7f2a4536f8f87c891e38"
+          },
+          "file": "mteb/tasks/retrieval/eng/legal_bench_corporate_lobbying_retrieval.py",
+          "source_sha256": "d81cfb24637601f2c06ec9ce8f3ecf6acdd076267f34841cda2338e57f1fb43a"
+        },
+        "2.28.0": {
+          "dataset": {
+            "path": "mteb/legalbench_corporate_lobbying",
+            "revision": "f69691c650464e62546d7f2a4536f8f87c891e38"
+          },
+          "file": "mteb/tasks/retrieval/eng/legal_bench_corporate_lobbying_retrieval.py",
+          "source_sha256": "2e9726e321eda5f0459a6024053f0ac0079befb0ee4b8934c8f395c2d826cdcc"
+        }
+      }
+    },
+    {
+      "task": "BelebeleRetrieval",
+      "selection": {
+        "split": "test",
+        "hf_subset": "eng_Latn-eng_Latn",
+        "evidence": "GTE public English-English nDCG@10/Recall@100 correspond to Table 1"
+      },
+      "changed_from_1_38_9": true,
+      "versions": {
+        "1.38.9": {
+          "dataset": {
+            "path": "facebook/belebele",
+            "revision": "75b399394a9803252cfec289d103de462763db7c"
+          },
+          "file": "mteb/tasks/Retrieval/multilingual/BelebeleRetrieval.py",
+          "source_sha256": "ffe3ad1ca74e05a2c87f123745e95af73510ac8b29a02eb06d117cbe8e8e3552"
+        },
+        "2.26.20": {
+          "dataset": {
+            "path": "mteb/belebele",
+            "revision": "979a211276faa22f671e69d096634193567cfd05"
+          },
+          "file": "mteb/tasks/retrieval/multilingual/belebele_retrieval.py",
+          "source_sha256": "d1a55de423f206567cd3a58dd55de2b4edd63a552527e7481a3c468889756ac5"
+        },
+        "2.28.0": {
+          "dataset": {
+            "path": "mteb/belebele",
+            "revision": "979a211276faa22f671e69d096634193567cfd05"
+          },
+          "file": "mteb/tasks/retrieval/multilingual/belebele_retrieval.py",
+          "source_sha256": "6d47308ed9a7df7cefe1f3dff87cff26f9ee0d3504f3e049d44c97d4061bfd9b"
+        }
+      }
+    },
+    {
+      "task": "WikipediaRetrievalMultilingual",
+      "selection": {
+        "split": "test",
+        "hf_subset": "en",
+        "evidence": "GTE public English nDCG@10/Recall@100/max nAUC correspond to Table 1"
+      },
+      "changed_from_1_38_9": true,
+      "versions": {
+        "1.38.9": {
+          "dataset": {
+            "path": "ellamind/wikipedia-2023-11-retrieval-multilingual-queries",
+            "revision": "3b6ea595c94bac3448a2ad167ca2e06abd340d6e",
+            "revision_corpus": "f20ac0c449c85358d3d5c72a95f92f1eddc98aa5",
+            "revision_qrels": "ec88a7bb2da034d538e98e3122d2c98530ca1c8d"
+          },
+          "file": "mteb/tasks/Retrieval/multilingual/WikipediaRetrievalMultilingual.py",
+          "source_sha256": "4cf084108aea6910719023e72cfec529ad6cf62f34fd987322d89e2e172e9137"
+        },
+        "2.26.20": {
+          "dataset": {
+            "path": "mteb/WikipediaRetrievalMultilingual",
+            "revision": "5f6c91d21f2f5b9afb663858d19848fbd223c775"
+          },
+          "file": "mteb/tasks/retrieval/multilingual/wikipedia_retrieval_multilingual.py",
+          "source_sha256": "cf2a80b7addb1d7354fc8dfb8dbf3dd69c165321b36541a45c2ca15a545b79df"
+        },
+        "2.28.0": {
+          "dataset": {
+            "path": "mteb/WikipediaRetrievalMultilingual",
+            "revision": "5f6c91d21f2f5b9afb663858d19848fbd223c775"
+          },
+          "file": "mteb/tasks/retrieval/multilingual/wikipedia_retrieval_multilingual.py",
+          "source_sha256": "2a4f5a00cdf5059a14829405f5da4f641d83c72f48907c239fc5ff069e9c4a4d"
+        }
+      }
+    },
+    {
+      "task": "StackOverflowQA",
+      "selection": {
+        "split": "test",
+        "hf_subset": "default"
+      },
+      "changed_from_1_38_9": true,
+      "versions": {
+        "1.38.9": {
+          "dataset": {
+            "path": "CoIR-Retrieval/stackoverflow-qa",
+            "revision": "db8f169f3894c14a00251061f957b2063eef2bd5"
+          },
+          "file": "mteb/tasks/Retrieval/code/StackOverflowQARetrieval.py",
+          "source_sha256": "9ef07b5c71eebb3afe6e538eaee8231dddbe537a76f418d6e5aec0d0383a8b78"
+        },
+        "2.26.20": {
+          "dataset": {
+            "path": "mteb/StackOverflowQA",
+            "revision": "7b46f5ebd2365278c1bb025986dda2fee893bbf5"
+          },
+          "file": "mteb/tasks/retrieval/code/stack_overflow_qa_retrieval.py",
+          "source_sha256": "de7a6c6ca5846fa12eba29a6fdc296ab68aa10074d982100042c1921fe1f4c30"
+        },
+        "2.28.0": {
+          "dataset": {
+            "path": "mteb/StackOverflowQA",
+            "revision": "7b46f5ebd2365278c1bb025986dda2fee893bbf5"
+          },
+          "file": "mteb/tasks/retrieval/code/stack_overflow_qa_retrieval.py",
+          "source_sha256": "438b1e4341763297e5bc332d31cd94f6b79fe59d8d89f69572623aa632ee98df"
+        }
+      }
+    },
+    {
+      "task": "MedicalQARetrieval",
+      "selection": {
+        "split": "test",
+        "hf_subset": "default",
+        "evidence": "user-added task; no original paper row"
+      },
+      "changed_from_1_38_9": false,
+      "versions": {
+        "1.38.9": {
+          "dataset": {
+            "path": "mteb/medical_qa",
+            "revision": "ae763399273d8b20506b80cf6f6f9a31a6a2b238"
+          },
+          "file": "mteb/tasks/Retrieval/eng/MedicalQARetrieval.py",
+          "source_sha256": "b9492daa953e6dbddf8cf4a21b805e1b430d0b21b2b175ab6d00e7c9c778425c"
+        },
+        "2.26.20": {
+          "dataset": {
+            "path": "mteb/medical_qa",
+            "revision": "ae763399273d8b20506b80cf6f6f9a31a6a2b238"
+          },
+          "file": "mteb/tasks/retrieval/eng/medical_qa_retrieval.py",
+          "source_sha256": "79880c3e251492ff72d06137639120ec77ebb609d3ccd71d34e7e1c55069342f"
+        },
+        "2.28.0": {
+          "dataset": {
+            "path": "mteb/medical_qa",
+            "revision": "ae763399273d8b20506b80cf6f6f9a31a6a2b238"
+          },
+          "file": "mteb/tasks/retrieval/eng/medical_qa_retrieval.py",
+          "source_sha256": "1e537411dae2f94be5c47583fbbedab2c91c90e9abfcab511a35bcfe497cc5e0"
+        }
+      }
+    },
+    {
+      "task": "NFCorpus",
+      "selection": {
+        "split": "test",
+        "hf_subset": "default",
+        "evidence": "user-added task; no original paper row"
+      },
+      "changed_from_1_38_9": false,
+      "versions": {
+        "1.38.9": {
+          "dataset": {
+            "path": "mteb/nfcorpus",
+            "revision": "ec0fa4fe99da2ff19ca1214b7966684033a58814"
+          },
+          "file": "mteb/tasks/Retrieval/eng/NFCorpusRetrieval.py",
+          "source_sha256": "54d8498a7729148e2d3653bc019b52816529308fcb502e4cb5036261f89e82b1"
+        },
+        "2.26.20": {
+          "dataset": {
+            "path": "mteb/nfcorpus",
+            "revision": "ec0fa4fe99da2ff19ca1214b7966684033a58814"
+          },
+          "file": "mteb/tasks/retrieval/eng/nf_corpus_retrieval.py",
+          "source_sha256": "a55cfcc381f839d2b797b24d1f3c37d50b01053206ef87ab6dad63c2f3ece83a"
+        },
+        "2.28.0": {
+          "dataset": {
+            "path": "mteb/nfcorpus",
+            "revision": "ec0fa4fe99da2ff19ca1214b7966684033a58814"
+          },
+          "file": "mteb/tasks/retrieval/eng/nf_corpus_retrieval.py",
+          "source_sha256": "d894386cd507db4844b2c75e49106366cfe9290d2f9ccad1884f814609198933"
+        }
+      }
+    },
+    {
+      "task": "FinancialPhrasebankClassification",
+      "selection": {
+        "split": "train",
+        "hf_subset": "default"
+      },
+      "changed_from_1_38_9": true,
+      "versions": {
+        "1.38.9": {
+          "dataset": {
+            "path": "takala/financial_phrasebank",
+            "revision": "1484d06fe7af23030c7c977b12556108d1f67039",
+            "name": "sentences_allagree",
+            "trust_remote_code": true
+          },
+          "file": "mteb/tasks/Classification/eng/FinancialPhrasebankClassification.py",
+          "source_sha256": "39d674bf755f2de7978bcf692989259a4e9d8e7fa325ef23f27ae0b2eb7ddaab"
+        },
+        "2.26.20": {
+          "dataset": {
+            "path": "mteb/FinancialPhrasebankClassification",
+            "revision": "44023d2ee430a3be2d2ee573801616d9e1392fbd"
+          },
+          "file": "mteb/tasks/classification/eng/financial_phrasebank_classification.py",
+          "source_sha256": "afb0a0b9965cd28c47f865f014aeb576b0d11f7c583094f5af75789abaa31bb4"
+        },
+        "2.28.0": {
+          "dataset": {
+            "path": "mteb/FinancialPhrasebankClassification",
+            "revision": "44023d2ee430a3be2d2ee573801616d9e1392fbd"
+          },
+          "file": "mteb/tasks/classification/eng/financial_phrasebank_classification.py",
+          "source_sha256": "c528a7be35532e07a00aeffe30c3bce61e0d22188bd0c69e14b3c208ac1d1294"
+        }
+      }
+    },
+    {
+      "task": "SwissJudgementClassification",
+      "selection": {
+        "split": "test",
+        "hf_subset": "fr",
+        "evidence": "Table 15 French GTE row equals Table 2 GTE accuracy/F1/AUROC"
+      },
+      "changed_from_1_38_9": true,
+      "versions": {
+        "1.38.9": {
+          "dataset": {
+            "path": "rcds/swiss_judgment_prediction",
+            "revision": "29806f87bba4f23d0707d3b6d9ea5432afefbe2f",
+            "trust_remote_code": true
+          },
+          "file": "mteb/tasks/Classification/multilingual/SwissJudgementClassification.py",
+          "source_sha256": "177bbca02e6e047d84a43c0c1df72030fbcea91676f996f68cf0c4dce6e7f9d8"
+        },
+        "2.26.20": {
+          "dataset": {
+            "path": "mteb/SwissJudgementClassification",
+            "revision": "2541705ce837c495e85aa3c44b41a92fa4bd12a8"
+          },
+          "file": "mteb/tasks/classification/multilingual/swiss_judgement_classification.py",
+          "source_sha256": "bdc3d230b76ec26bedd15a4014dd1d940d839e86d396a474c2a2356712cdeeb5"
+        },
+        "2.28.0": {
+          "dataset": {
+            "path": "mteb/SwissJudgementClassification",
+            "revision": "2541705ce837c495e85aa3c44b41a92fa4bd12a8"
+          },
+          "file": "mteb/tasks/classification/multilingual/swiss_judgement_classification.py",
+          "source_sha256": "06115213736d0cc0d2a9c8b47f9ebcd9ee9574c52e31fb048311237bf5cb97a5"
+        }
+      }
+    },
+    {
+      "task": "PoemSentimentClassification",
+      "selection": {
+        "split": "test",
+        "hf_subset": "default"
+      },
+      "changed_from_1_38_9": true,
+      "versions": {
+        "1.38.9": {
+          "dataset": {
+            "path": "google-research-datasets/poem_sentiment",
+            "revision": "329d529d875a00c47ec71954a1a96ae167584770",
+            "trust_remote_code": true
+          },
+          "file": "mteb/tasks/Classification/eng/PoemSentimentClassification.py",
+          "source_sha256": "ce765670a1daf8bfa47890b4ed96abf3da24f4086fe96f880dc6d235eb401529"
+        },
+        "2.26.20": {
+          "dataset": {
+            "path": "mteb/PoemSentimentClassification",
+            "revision": "84af4753ebb04ca836fb54ce89a339839b03b748"
+          },
+          "file": "mteb/tasks/classification/eng/poem_sentiment_classification.py",
+          "source_sha256": "867303905002d35f8febb4d29eba8a70919fed81fb7e047cd8e3cdbfe90e55a7"
+        },
+        "2.28.0": {
+          "dataset": {
+            "path": "mteb/PoemSentimentClassification",
+            "revision": "84af4753ebb04ca836fb54ce89a339839b03b748"
+          },
+          "file": "mteb/tasks/classification/eng/poem_sentiment_classification.py",
+          "source_sha256": "cfe1960631e4d35ea9079a1274a94ee7b2915008b7ad58c95f896c24be79efbd"
+        }
+      }
+    },
+    {
+      "task": "MassiveIntentClassification",
+      "selection": {
+        "split": "validation",
+        "hf_subset": "en",
+        "evidence": "Public GTE/BGE/E5 English validation accuracy/F1 correspond to Table 2; test is retained separately and never mixed into this row"
+      },
+      "changed_from_1_38_9": false,
+      "versions": {
+        "1.38.9": {
+          "dataset": {
+            "path": "mteb/amazon_massive_intent",
+            "revision": "4672e20407010da34463acc759c162ca9734bca6"
+          },
+          "file": "mteb/tasks/Classification/multilingual/MassiveIntentClassification.py",
+          "source_sha256": "5f41310ada49b7d2188d93a83a6eb71ead14e57407e94faf826bc4ce8c7a79a4"
+        },
+        "2.26.20": {
+          "dataset": {
+            "path": "mteb/amazon_massive_intent",
+            "revision": "4672e20407010da34463acc759c162ca9734bca6"
+          },
+          "file": "mteb/tasks/classification/multilingual/massive_intent_classification.py",
+          "source_sha256": "45ecdefb73ee42f08a83ab7b57c9fd59c5a822e535d0d7bd72efd79b4a718546"
+        },
+        "2.28.0": {
+          "dataset": {
+            "path": "mteb/amazon_massive_intent",
+            "revision": "4672e20407010da34463acc759c162ca9734bca6"
+          },
+          "file": "mteb/tasks/classification/multilingual/massive_intent_classification.py",
+          "source_sha256": "92ed418460db30bd6225b249e310c092c09d4fdc164c8ae7da0df0fa4f64058f"
+        }
+      }
+    },
+    {
+      "task": "TweetTopicSingleClassification",
+      "selection": {
+        "split": "test_2021",
+        "hf_subset": "default"
+      },
+      "changed_from_1_38_9": true,
+      "versions": {
+        "1.38.9": {
+          "dataset": {
+            "path": "cardiffnlp/tweet_topic_single",
+            "revision": "87b7a0d1c402dbb481db649569c556d9aa27ac05",
+            "trust_remote_code": true
+          },
+          "file": "mteb/tasks/Classification/eng/TweetTopicSingleClassification.py",
+          "source_sha256": "7da93bb5eccc8d3f442af3fa74925fea99c4b800087c508170f3a993ebda9fa0"
+        },
+        "2.26.20": {
+          "dataset": {
+            "path": "mteb/TweetTopicSingleClassification",
+            "revision": "b4280e921a2760ce34d2dd80a9e5dc8bcbf61785"
+          },
+          "file": "mteb/tasks/classification/eng/tweet_topic_single_classification.py",
+          "source_sha256": "20eabab4b13ffa214e4070469b447fb847339c2f3b310ace14f2794f22d69e86"
+        },
+        "2.28.0": {
+          "dataset": {
+            "path": "mteb/TweetTopicSingleClassification",
+            "revision": "b4280e921a2760ce34d2dd80a9e5dc8bcbf61785"
+          },
+          "file": "mteb/tasks/classification/eng/tweet_topic_single_classification.py",
+          "source_sha256": "c9e111af3251dc309de128077e0f6aaee879a4f66a141728cdf5cc887fc4dc33"
+        }
+      }
+    },
+    {
+      "task": "STSBenchmark",
+      "selection": {
+        "split": "test",
+        "hf_subset": "default"
+      },
+      "changed_from_1_38_9": false,
+      "versions": {
+        "1.38.9": {
+          "dataset": {
+            "path": "mteb/stsbenchmark-sts",
+            "revision": "b0fddb56ed78048fa8b90373c8a3cfc37b684831"
+          },
+          "file": "mteb/tasks/STS/eng/STSBenchmarkSTS.py",
+          "source_sha256": "4175dee4f7b8d569ae7b11635e7e9bba80456bdf3fd6b8e360abd822daec4878"
+        },
+        "2.26.20": {
+          "dataset": {
+            "path": "mteb/stsbenchmark-sts",
+            "revision": "b0fddb56ed78048fa8b90373c8a3cfc37b684831"
+          },
+          "file": "mteb/tasks/sts/eng/sts_benchmark_sts.py",
+          "source_sha256": "7c11239c2783b55cf0321812748c22fb38aaa9e2194dadf2f2e498992a287e4e"
+        },
+        "2.28.0": {
+          "dataset": {
+            "path": "mteb/stsbenchmark-sts",
+            "revision": "b0fddb56ed78048fa8b90373c8a3cfc37b684831"
+          },
+          "file": "mteb/tasks/sts/eng/sts_benchmark_sts.py",
+          "source_sha256": "47fc79f6cb9e1c5275728e91f4da85fdf4d4a944b4a5328f565cb14e56d4aba9"
+        }
+      }
+    },
+    {
+      "task": "FinParaSTS",
+      "selection": {
+        "split": "test",
+        "hf_subset": "default"
+      },
+      "changed_from_1_38_9": true,
+      "versions": {
+        "1.38.9": {
+          "dataset": {
+            "path": "TurkuNLP/turku_paraphrase_corpus",
+            "revision": "e4428e399de70a21b8857464e76f0fe859cabe05",
+            "name": "plain",
+            "trust_remote_code": true
+          },
+          "file": "mteb/tasks/STS/fin/FinParaSTS.py",
+          "source_sha256": "e52d66212ccaa9f2e8ea388be6f65c298419bbfb768905021e4045a0675a2914"
+        },
+        "2.26.20": {
+          "dataset": {
+            "path": "mteb/FinParaSTS",
+            "revision": "16d3834e2eb7f9faedbae0cf25df4b0962c97e71"
+          },
+          "file": "mteb/tasks/sts/fin/fin_para_sts.py",
+          "source_sha256": "c4630e8091415271812e70c596be228dbbd0a2fcd5be8e7b00c756232bba2def"
+        },
+        "2.28.0": {
+          "dataset": {
+            "path": "mteb/FinParaSTS",
+            "revision": "16d3834e2eb7f9faedbae0cf25df4b0962c97e71"
+          },
+          "file": "mteb/tasks/sts/fin/fin_para_sts.py",
+          "source_sha256": "33999c7e5f9715861e8b046127a4753f78f8c44a7dd7e3c9338553caa6bc3d5f"
+        }
+      }
+    },
+    {
+      "task": "SICK-R",
+      "selection": {
+        "split": "test",
+        "hf_subset": "default"
+      },
+      "changed_from_1_38_9": false,
+      "versions": {
+        "1.38.9": {
+          "dataset": {
+            "path": "mteb/sickr-sts",
+            "revision": "20a6d6f312dd54037fe07a32d58e5e168867909d"
+          },
+          "file": "mteb/tasks/STS/eng/SickrSTS.py",
+          "source_sha256": "71677c8ce55f48bd900c59c34d11ddbf40d9ead8142e32f99160cee48fc9ef7a"
+        },
+        "2.26.20": {
+          "dataset": {
+            "path": "mteb/sickr-sts",
+            "revision": "20a6d6f312dd54037fe07a32d58e5e168867909d"
+          },
+          "file": "mteb/tasks/sts/eng/sickr_sts.py",
+          "source_sha256": "6bb4f08b3531495a260448a6afc7a3ae06fee3b26e5733d581f910766aee8790"
+        },
+        "2.28.0": {
+          "dataset": {
+            "path": "mteb/sickr-sts",
+            "revision": "20a6d6f312dd54037fe07a32d58e5e168867909d"
+          },
+          "file": "mteb/tasks/sts/eng/sickr_sts.py",
+          "source_sha256": "271bd39f064d04375cf080386bfe49d4aed65963a905c25a444dd24bdefee434"
+        }
+      }
+    },
+    {
+      "task": "STS22.v2",
+      "selection": {
+        "split": "test",
+        "hf_subset": "en",
+        "evidence": "Public GTE en cosine Spearman corresponds to Table 3 67.65"
+      },
+      "changed_from_1_38_9": false,
+      "versions": {
+        "1.38.9": {
+          "dataset": {
+            "path": "mteb/sts22-crosslingual-sts",
+            "revision": "d31f33a128469b20e357535c39b82fb3c3f6f2bd"
+          },
+          "file": "mteb/tasks/STS/multilingual/STS22CrosslingualSTS.py",
+          "source_sha256": "f5445612f7afa763a0a6f12a3353230aa39514f6afacb3e5e170971b580a5276"
+        },
+        "2.26.20": {
+          "dataset": {
+            "path": "mteb/sts22-crosslingual-sts",
+            "revision": "d31f33a128469b20e357535c39b82fb3c3f6f2bd"
+          },
+          "file": "mteb/tasks/sts/multilingual/sts22_crosslingual_sts.py",
+          "source_sha256": "cdfe7499d00a29964dfec53919af036288a15a6a3cf5e3136045505eddfb0fe8"
+        },
+        "2.28.0": {
+          "dataset": {
+            "path": "mteb/sts22-crosslingual-sts",
+            "revision": "d31f33a128469b20e357535c39b82fb3c3f6f2bd"
+          },
+          "file": "mteb/tasks/sts/multilingual/sts22_crosslingual_sts.py",
+          "source_sha256": "d5d078087280285893967d06ea6a8b982904a386a7de376b7992383c2e06cd09"
+        }
+      }
+    },
+    {
+      "task": "SemRel24STS",
+      "selection": {
+        "split": "test",
+        "hf_subset": "eng",
+        "evidence": "Table 16 English GTE 77.79 equals Table 3; public result confirms"
+      },
+      "changed_from_1_38_9": true,
+      "versions": {
+        "1.38.9": {
+          "dataset": {
+            "path": "SemRel/SemRel2024",
+            "revision": "ef5c383d1b87eb8feccde3dfb7f95e42b1b050dd"
+          },
+          "file": "mteb/tasks/STS/multilingual/SemRel24STS.py",
+          "source_sha256": "4a5319ddebce7158404f77a977fe8e37e9970410f9a081c601b935a08f0fb71e"
+        },
+        "2.26.20": {
+          "dataset": {
+            "path": "mteb/SemRel24STS",
+            "revision": "f5146bf724c55899ca20502851dc98c5405b67f9"
+          },
+          "file": "mteb/tasks/sts/multilingual/sem_rel24_sts.py",
+          "source_sha256": "25af77d358b684e24795276bd1dcbb83ffa9b35a9cb90113e233806b3388792e"
+        },
+        "2.28.0": {
+          "dataset": {
+            "path": "mteb/SemRel24STS",
+            "revision": "f5146bf724c55899ca20502851dc98c5405b67f9"
+          },
+          "file": "mteb/tasks/sts/multilingual/sem_rel24_sts.py",
+          "source_sha256": "5910206ead0c5848ee2d84bbeb2e673e749db58734c92c2b626391ffe7980099"
+        }
+      }
+    },
+    {
+      "task": "STS12",
+      "selection": {
+        "split": "test",
+        "hf_subset": "default"
+      },
+      "changed_from_1_38_9": false,
+      "versions": {
+        "1.38.9": {
+          "dataset": {
+            "path": "mteb/sts12-sts",
+            "revision": "a0d554a64d88156834ff5ae9920b964011b16384"
+          },
+          "file": "mteb/tasks/STS/eng/STS12STS.py",
+          "source_sha256": "19083db793336bb8df3bb68d6285c24250758ea59e0e1ac22ab076e91e06df12"
+        },
+        "2.26.20": {
+          "dataset": {
+            "path": "mteb/sts12-sts",
+            "revision": "a0d554a64d88156834ff5ae9920b964011b16384"
+          },
+          "file": "mteb/tasks/sts/eng/sts12_sts.py",
+          "source_sha256": "9911e2b02952d3c75bc33276808d111bb1573810d72817d606dafea82803a3c9"
+        },
+        "2.28.0": {
+          "dataset": {
+            "path": "mteb/sts12-sts",
+            "revision": "a0d554a64d88156834ff5ae9920b964011b16384"
+          },
+          "file": "mteb/tasks/sts/eng/sts12_sts.py",
+          "source_sha256": "e45af6889bea12086ce6724c4a7092050708a0da75799bfa89108db0f49d4b50"
+        }
+      }
+    },
+    {
+      "task": "STS13",
+      "selection": {
+        "split": "test",
+        "hf_subset": "default"
+      },
+      "changed_from_1_38_9": false,
+      "versions": {
+        "1.38.9": {
+          "dataset": {
+            "path": "mteb/sts13-sts",
+            "revision": "7e90230a92c190f1bf69ae9002b8cea547a64cca"
+          },
+          "file": "mteb/tasks/STS/eng/STS13STS.py",
+          "source_sha256": "b45b182eb6d0859e36c0d414481a95303edac351113c33838ca76166aff5392e"
+        },
+        "2.26.20": {
+          "dataset": {
+            "path": "mteb/sts13-sts",
+            "revision": "7e90230a92c190f1bf69ae9002b8cea547a64cca"
+          },
+          "file": "mteb/tasks/sts/eng/sts13_sts.py",
+          "source_sha256": "8494d1c7dda8bbb4f463521b6192c8015bcade61f7f94e5516ff20aeff2c72ec"
+        },
+        "2.28.0": {
+          "dataset": {
+            "path": "mteb/sts13-sts",
+            "revision": "7e90230a92c190f1bf69ae9002b8cea547a64cca"
+          },
+          "file": "mteb/tasks/sts/eng/sts13_sts.py",
+          "source_sha256": "aeb8e7cad43655ec2c249e847367670a725c045bee8846c49813a0293f3cbf52"
+        }
+      }
+    },
+    {
+      "task": "STS14",
+      "selection": {
+        "split": "test",
+        "hf_subset": "default"
+      },
+      "changed_from_1_38_9": false,
+      "versions": {
+        "1.38.9": {
+          "dataset": {
+            "path": "mteb/sts14-sts",
+            "revision": "6031580fec1f6af667f0bd2da0a551cf4f0b2375"
+          },
+          "file": "mteb/tasks/STS/eng/STS14STS.py",
+          "source_sha256": "0a78f1ac508c43fe05a8168be3bb83d12eafdc997ec735af6b306dd28a147fca"
+        },
+        "2.26.20": {
+          "dataset": {
+            "path": "mteb/sts14-sts",
+            "revision": "6031580fec1f6af667f0bd2da0a551cf4f0b2375"
+          },
+          "file": "mteb/tasks/sts/eng/sts14_sts.py",
+          "source_sha256": "2607f394d303f98bd427c5900126e3f8262329970e85b44794c5ebef9944f06e"
+        },
+        "2.28.0": {
+          "dataset": {
+            "path": "mteb/sts14-sts",
+            "revision": "6031580fec1f6af667f0bd2da0a551cf4f0b2375"
+          },
+          "file": "mteb/tasks/sts/eng/sts14_sts.py",
+          "source_sha256": "a1a885121c335f9324683fe4d67eb75e63e088ee76b65d9df7b5ec9c54d5af20"
+        }
+      }
+    },
+    {
+      "task": "STS15",
+      "selection": {
+        "split": "test",
+        "hf_subset": "default"
+      },
+      "changed_from_1_38_9": false,
+      "versions": {
+        "1.38.9": {
+          "dataset": {
+            "path": "mteb/sts15-sts",
+            "revision": "ae752c7c21bf194d8b67fd573edf7ae58183cbe3"
+          },
+          "file": "mteb/tasks/STS/eng/STS15STS.py",
+          "source_sha256": "a8010ac43413b22ef7e5c7ee8e8a3756088bb04dbc5819b4353a626c3cb1989d"
+        },
+        "2.26.20": {
+          "dataset": {
+            "path": "mteb/sts15-sts",
+            "revision": "ae752c7c21bf194d8b67fd573edf7ae58183cbe3"
+          },
+          "file": "mteb/tasks/sts/eng/sts15_sts.py",
+          "source_sha256": "a1ede289a32e388f61b249fb663d20ddab388b64196c596397eaedfc37929755"
+        },
+        "2.28.0": {
+          "dataset": {
+            "path": "mteb/sts15-sts",
+            "revision": "ae752c7c21bf194d8b67fd573edf7ae58183cbe3"
+          },
+          "file": "mteb/tasks/sts/eng/sts15_sts.py",
+          "source_sha256": "c9a97489ca6d646418e3c5e408d98762a726456a8f176c6a37db3c2f59cf1c07"
+        }
+      }
+    },
+    {
+      "task": "STS17",
+      "selection": {
+        "split": "test",
+        "hf_subset": "en-en",
+        "evidence": "English-English comparison selection; original GTE source record for 87.88 not yet located"
+      },
+      "changed_from_1_38_9": false,
+      "versions": {
+        "1.38.9": {
+          "dataset": {
+            "path": "mteb/sts17-crosslingual-sts",
+            "revision": "faeb762787bd10488a50c8b5be4a3b82e411949c"
+          },
+          "file": "mteb/tasks/STS/multilingual/STS17CrosslingualSTS.py",
+          "source_sha256": "920cc6d9decc148d2bb7931b5ad4a32f381c2a8dbd8a213d2cd3a34abcff02e7"
+        },
+        "2.26.20": {
+          "dataset": {
+            "path": "mteb/sts17-crosslingual-sts",
+            "revision": "faeb762787bd10488a50c8b5be4a3b82e411949c"
+          },
+          "file": "mteb/tasks/sts/multilingual/sts17_crosslingual_sts.py",
+          "source_sha256": "0bcebcf467a804b99c0c87e0bb1904d93cd22be11871bdbe351b71ebf58c66eb"
+        },
+        "2.28.0": {
+          "dataset": {
+            "path": "mteb/sts17-crosslingual-sts",
+            "revision": "faeb762787bd10488a50c8b5be4a3b82e411949c"
+          },
+          "file": "mteb/tasks/sts/multilingual/sts17_crosslingual_sts.py",
+          "source_sha256": "4627d33043eaae9d8d536c2f5f49b55a2f0ee4648ebf5dc5c5f844beaf5bc0a5"
+        }
+      }
+    },
+    {
+      "task": "BIOSSES",
+      "selection": {
+        "split": "test",
+        "hf_subset": "default",
+        "evidence": "user-added task; no original paper row"
+      },
+      "changed_from_1_38_9": false,
+      "versions": {
+        "1.38.9": {
+          "dataset": {
+            "path": "mteb/biosses-sts",
+            "revision": "d3fb88f8f02e40887cd149695127462bbcf29b4a"
+          },
+          "file": "mteb/tasks/STS/eng/BiossesSTS.py",
+          "source_sha256": "9d47fd000d56f4f4d1165d050a3640d4d8b6469ff7564912842388a96cece71e"
+        },
+        "2.26.20": {
+          "dataset": {
+            "path": "mteb/biosses-sts",
+            "revision": "d3fb88f8f02e40887cd149695127462bbcf29b4a"
+          },
+          "file": "mteb/tasks/sts/eng/biosses_sts.py",
+          "source_sha256": "d0cbc9f61434940742ea38ecbd59ca1b1047dd7c884ff1b00cb62f8c0d8b3525"
+        },
+        "2.28.0": {
+          "dataset": {
+            "path": "mteb/biosses-sts",
+            "revision": "d3fb88f8f02e40887cd149695127462bbcf29b4a"
+          },
+          "file": "mteb/tasks/sts/eng/biosses_sts.py",
+          "source_sha256": "69fe755956dde43e585d732613fbed68f64591af09a40cfb5c280bf6e0b2c718"
+        }
+      }
+    }
+  ]
+}

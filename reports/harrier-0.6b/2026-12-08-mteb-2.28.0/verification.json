@@ -1,0 +1,88 @@
+{
+  "state": "complete",
+  "tasks": 23,
+  "selected_units": 23,
+  "native_mteb_version": "2.28.0",
+  "wheel_source_hashes_verified": 69,
+  "data_references_same_2_26_20_to_2_28_0": 23,
+  "data_references_changed_from_1_38_9": 9,
+  "verified_classification_trials_current": 50,
+  "reverified_classification_trials_previous": 50,
+  "old_artifacts_preserved": 59,
+  "constructor_seed_record_corrected_only_in_publication": true,
+  "effective_native_classifier_seed": 42,
+  "classification_support_match_counts": {
+    "FinancialPhrasebankClassification": 10,
+    "SwissJudgementClassification": 10,
+    "PoemSentimentClassification": 10,
+    "MassiveIntentClassification": 10,
+    "TweetTopicSingleClassification": 10
+  },
+  "oom_retries": 0,
+  "peak_allocated_bytes": 2883872256,
+  "coverage_adapter_fix": {
+    "changed_functions": [
+      "input_coverage"
+    ],
+    "old_sha256": "82a8c7501a5ff54bc2d18c87dcb25df1f04d03da04dc75f2f950d4d12a9c3735",
+    "new_sha256": "2387474cc4fc41deaf9986f9720ef5afb712a758c5b3d45d70d524734dd55fa9",
+    "behavior": "Retrieval metadata: native TypedDict field access replaces attribute access. Encoder, sampling and metric code unchanged.",
+    "successful_prior_results_preserved": true
+  },
+  "frozen_execution_snapshot": {
+    "exp_mteb/run_paper_v2.py": "16fd74f1068f9b29974844061a529a115a952b5e8f3266fe5fa7a86615a1c0e4",
+    "exp_mteb/mteb_v2.py": "2387474cc4fc41deaf9986f9720ef5afb712a758c5b3d45d70d524734dd55fa9",
+    "exp_mteb/run_individual.py": "c6cc578e76aaea62940a5d9082ead6ec58383e5078bfc1330adb50066e0eb236",
+    "exp_mteb/budgeted_encoding.py": "6ae547eef25c9d492971c1ec44489a3e840c3003cef2305b5e5a4132d9cc6a45",
+    "exp_mteb/classification_auroc.py": "09ade9232efcfc419bc2b2025232e21c893bb4d085966e49e0d591f62b1d4828",
+    "configs/uec_paper_reporting.json": "0a903b8f1d08ea808467a2bf8575a816f550ba4762e4ee98cbb9d63fcefa5555",
+    "configs/harrier_0_6b_reference_encoding.json": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+    "configs/uec_main_reference.json": "af1ba5c49aa49aa2ef703e724fbec06ef3f617cb28a3f65feed26791b3765e1f",
+    "configs/mteb_2_28_0_reference.json": "556771cf1aa2b272f35a1d598e29a4ab694eaf91247dbedb815024cfa93dab53",
+    "requirements.txt": "a314bd809da08d9b4097772f077295e010481ab748747e21d47e743a3b55577a"
+  },
+  "frozen_initial_snapshot": {
+    "exp_mteb/run_paper_v2.py": "16fd74f1068f9b29974844061a529a115a952b5e8f3266fe5fa7a86615a1c0e4",
+    "exp_mteb/mteb_v2.py": "82a8c7501a5ff54bc2d18c87dcb25df1f04d03da04dc75f2f950d4d12a9c3735",
+    "exp_mteb/run_individual.py": "c6cc578e76aaea62940a5d9082ead6ec58383e5078bfc1330adb50066e0eb236",
+    "exp_mteb/budgeted_encoding.py": "6ae547eef25c9d492971c1ec44489a3e840c3003cef2305b5e5a4132d9cc6a45",
+    "exp_mteb/classification_auroc.py": "09ade9232efcfc419bc2b2025232e21c893bb4d085966e49e0d591f62b1d4828",
+    "configs/uec_paper_reporting.json": "0a903b8f1d08ea808467a2bf8575a816f550ba4762e4ee98cbb9d63fcefa5555",
+    "configs/harrier_0_6b_reference_encoding.json": "e5c82c25c2ff88ff939f63ac864fda2ea707ff1f2380be7cdfa6ffb6b9e99b63",
+    "configs/uec_main_reference.json": "af1ba5c49aa49aa2ef703e724fbec06ef3f617cb28a3f65feed26791b3765e1f",
+    "configs/mteb_2_28_0_reference.json": "556771cf1aa2b272f35a1d598e29a4ab694eaf91247dbedb815024cfa93dab53",
+    "requirements.txt": "a314bd809da08d9b4097772f077295e010481ab748747e21d47e743a3b55577a"
+  },
+  "exporter_sha256": "9459bb3c69c3945c8e83def65d0b89beef72246668fc0efd3606b6506bf4ca16",
+  "validator_sha256": "9c090fb0a2183537026c2d1d9968b4b474a82e31d388b3df7a2831c46fead803",
+  "exact_paper_protocol_verified": false,
+  "exact_official_harrier_protocol_verified": false,
+  "tests": {
+    "modern": {
+      "result": "80 passed, 5 skipped",
+      "log_sha256": "f671df18c5f3f2c1420267c58e7d2c87e402a8a998c04aba4975e60c9110b9f4"
+    },
+    "legacy": {
+      "result": "83 passed, 2 skipped",
+      "log_sha256": "006795e1e4bb5666a8f712e2da303acd442574a0fead047820b8e9100cddb183"
+    }
+  },
+  "packages_verified_from_live_environment": 83,
+  "publication_contains_local_paths_or_raw_inputs": false,
+  "reported_primary_cells": 47,
+  "defined_primary_cells": 45,
+  "undefined_primary_cells": 2,
+  "identical_primary_cells": 29,
+  "changed_primary_cells": 16,
+  "identical_sts_spearman_tasks": 11,
+  "post_review_changed_functions": {
+    "exp_mteb/mteb_v2.py": [
+      "validate_result",
+      "selected_protocol",
+      "observe_classification"
+    ],
+    "exp_mteb/run_paper_v2.py": [
+      "main"
+    ]
+  }
+}

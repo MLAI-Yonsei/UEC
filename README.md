@@ -1,16 +1,16 @@
 # UEC · X-UEC branch
 
-현재 작업은 **UEC main 기반 Harrier-0.6B 단독 평가와 UA 통합 검토**입니다.
+현재 작업은 **Harrier-0.6B의 MTEB 2.28.0 평가와 UA 통합**입니다.
 Harrier의 23개 선택 subset 평가는 완료했으며, 이 baseline에 대한 새로운
 LA fitting·UA 정렬 학습·UEC 2/3단계 평가는 아직 실행하지 않았습니다.
 
 - [Harrier 실행 환경·선택 subset·지표 정의](exp_mteb/HARRIER_BASELINE.md)
-- [23개 전체 비교표: 기존 환경 / 새 환경 / 공개 Harrier](reports/harrier-0.6b/2026-12-08-upgraded/comparison.md)
-- [업그레이드 환경과 확률 기반 AUROC 계산 근거](reports/harrier-0.6b/2026-12-08-upgraded/README.md)
+- [23개 전체 비교표: MTEB 1.38.9 / 2.28.0 / 공개 Harrier](reports/harrier-0.6b/2026-12-08-mteb-2.28.0/comparison.md)
+- [데이터 리비전·평가기 변경·확률 기반 AUROC 검증](reports/harrier-0.6b/2026-12-08-mteb-2.28.0/README.md)
 - [UEC 1단계 → UA → UEC 2/3단계의 역할과 수정점](docs/UEC_UA_INTEGRATION_REVIEW.md)
 - [Notion UA 구현·Stage1 입력 계약·UEC 2/3단계 연결](x_uec/ua/README.md)
 
-평가는 MTEB 1.38.9, `dtype=auto`(실제 BF16), 토큰 길이에 따른 동적 배치를
+평가는 **MTEB 2.28.0으로 고정**하고, `dtype=auto`(실제 BF16), 토큰 길이에 따른 동적 배치를
 사용합니다. 분류는 Accuracy·macro F1·예측 확률 기반 AUROC를 보고합니다.
 다중 분류 AUROC는 macro OvR이며 원 논문과의 정확한 구현 대응은 미확정입니다.
 BIOSSES 공개 점수의 정확한 재현도 미확정입니다. 기본 설치 파일은
@@ -27,8 +27,11 @@ python -m pip install -r requirements.txt
 ```
 
 Linux NVIDIA GPU에서 검증한 Torch 빌드는 `2.8.0+cu126`입니다. 기존 가상환경을
-유지하려면 새 환경에 설치합니다. 기존 결과·실행 당시 provenance는
-[이전 보고서](reports/harrier-0.6b/2026-12-08/README.md)에 보존합니다.
+유지하려면 새 환경에 설치합니다. 기존 MTEB 1.38.9 결과·실행 당시 provenance는
+[이전 보고서](reports/harrier-0.6b/2026-12-08-upgraded/README.md)에 보존합니다.
+현재 실행기는 `exp_mteb/run_paper_v2.py`입니다. 2.26.20과 2.28.0의 데이터
+참조는 선택한 23개 모두 같고, 1.38.9 대비 9개가 바뀝니다. 데이터 참조와
+평가 코드의 일치는 별도로 확인합니다.
 
 | 파일 | 용도 |
 | --- | --- |
